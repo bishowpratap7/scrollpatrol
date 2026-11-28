@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T22:36:02.683619+00:00",
+ "generated_at": "2026-11-28T23:06:09.063948+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,28 +89,35 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-28T22:35:58.759228+00:00",
+   "fetched_at": "2026-11-28T23:06:05.156824+00:00",
    "stale": false,
    "items": [
     {
-     "title": "commentsInJson",
-     "image": "https://i.redd.it/qpbfr7yx6x2i1.png",
-     "url": "https://redd.it/1y1rd5z",
-     "ups": 5979,
+     "title": "getsBetterEveryHourIRefresh",
+     "image": "https://i.redd.it/sj3zl7x8wq3i1.png",
+     "url": "https://redd.it/1y557cw",
+     "ups": 8792,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "nothingIsMorePermanentThanATemporaryFix",
-     "image": "https://i.redd.it/unfdlds1sr3i1.png",
-     "url": "https://redd.it/1y58vju",
-     "ups": 1637,
+     "title": "technicallyCorrect",
+     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
+     "url": "https://redd.it/1y5vntt",
+     "ups": 1379,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "thanksWebSphere",
-     "image": "https://i.redd.it/oern6i93ki2i1.png",
-     "url": "https://redd.it/1y02ivk",
-     "ups": 491,
+     "title": "pythonSlow",
+     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
+     "url": "https://redd.it/1y2krvn",
+     "ups": 11974,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "theNumberOfAiSlopAppsCloggingAppStoreIsTooDamnHigh",
+     "image": "https://i.redd.it/ivyre6s2xr3i1.png",
+     "url": "https://redd.it/1y59j8p",
+     "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -121,52 +128,31 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "diffVsCodeReviewNowadaysDotMD",
-     "image": "https://i.redd.it/ts8yatkr6r3i1.png",
-     "url": "https://redd.it/1y56a13",
-     "ups": 247,
+     "title": "doesPEqualNp",
+     "image": "https://i.redd.it/2ypi9rxyw74i1.png",
+     "url": "https://redd.it/1y73qx9",
+     "ups": 1054,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "weAllHaveThisAbility",
-     "image": "https://i.redd.it/0t8l11pa053i1.png",
-     "url": "https://redd.it/1y2lttc",
-     "ups": 302,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "Seems like 90% of child names in fiction are either Timmy or Jimmy.",
-     "image": "https://i.redd.it/94nnk5iow84i1.png",
-     "url": "https://redd.it/1y785vm",
-     "ups": 3456,
+     "title": "Kindred of my car.",
+     "image": "https://i.redd.it/zx9xylzxw54i1.gif",
+     "url": "https://redd.it/1y6u3ho",
+     "ups": 3807,
      "sub": "r/memes"
     },
     {
-     "title": "You either die a Chrome user or live long enough to install Firefox",
-     "image": "https://i.redd.it/yqoq0p9m7f4i1.png",
-     "url": "https://redd.it/1y7wygs",
-     "ups": 307,
+     "title": "Screwed the pooch",
+     "image": "https://i.redd.it/1z293322s74i1.png",
+     "url": "https://redd.it/1y7348f",
+     "ups": 54,
      "sub": "r/memes"
     },
     {
-     "title": "Trying to manyfist it",
-     "image": "https://i.redd.it/e8vm3zeyac4i1.png",
-     "url": "https://redd.it/1y7k2xy",
-     "ups": 254,
-     "sub": "r/memes"
-    },
-    {
-     "title": "I mean... It's only a matter of time right?",
-     "image": "https://i.redd.it/qz9c7p9g914i1.png",
-     "url": "https://redd.it/1y6dh1d",
-     "ups": 2301,
-     "sub": "r/memes"
-    },
-    {
-     "title": "It was always the same",
-     "image": "https://i.redd.it/0egmffra0e4i1.png",
-     "url": "https://redd.it/1y7rakh",
-     "ups": 181,
+     "title": "Gotta answer the bat signal",
+     "image": "https://i.redd.it/cub3b0a3cf4i1.png",
+     "url": "https://redd.it/1y7xi5f",
+     "ups": 22,
      "sub": "r/memes"
     },
     {
@@ -175,26 +161,40 @@
      "url": "https://redd.it/1y71xlo",
      "ups": 32,
      "sub": "r/memes"
+    },
+    {
+     "title": "They will never see him coming.",
+     "image": "https://i.redd.it/xjcwdgvcw94i1.png",
+     "url": "https://redd.it/1y7c0k3",
+     "ups": 25,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Who didn't cry for this?",
+     "image": "https://i.redd.it/6m0x2fter84i1.png",
+     "url": "https://redd.it/1y77gxl",
+     "ups": 1946,
+     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-28T22:36:01.037688+00:00",
+   "fetched_at": "2026-11-28T23:06:07.684347+00:00",
    "stale": false,
    "items": [
     {
      "kind": "Bluesky trend",
-     "text": "Iran Starlink use allegations",
+     "text": "Victoria holds state election",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8cafa36f19d8",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
+     "text": "Iran Starlink use allegations",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8cafa36f19d8",
      "likes": 0,
      "image": ""
     },
@@ -208,17 +208,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Death of WWE's Bronson Reed",
+     "text": "Macy's Thanksgiving Day Parade",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2cc52c572630",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Ohio State vs. Michigan",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fefc92426496",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe",
      "likes": 0,
      "image": ""
     },
@@ -232,41 +224,49 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Macy's Thanksgiving Day Parade",
+     "text": "NBA Cup group play games",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2f489236c392",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "GTA 6's Jason and Lucia",
+     "text": "Nvidia reinstates Jensen Huang",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Thanksgiving storm knocks out power",
+     "text": "Spurs vs. Lakers NBA Cup game",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ce4371e3feb9",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a1e07afe7f36",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Banned Nvidia chips reported in Shanghai",
+     "text": "Riemann hypothesis proof claimed",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fba11daf4901",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Netanyahu offers Eisenkot rotation deal",
+     "text": "Ohio State vs. Michigan",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8afc6d1e25ea",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fefc92426496",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Trump family crypto token crash",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
      "likes": 0,
      "image": ""
     },
@@ -280,60 +280,44 @@
     },
     {
      "kind": "Lemmy post",
-     "text": "My experience as somebody from post-communist country on Lemmy so far ...",
+     "text": "PSA",
      "author": "Lemmy Shitpost",
-     "url": "https://lemmy.world/post/54969979",
-     "likes": 42,
-     "image": "https://lemmy.world/pictrs/image/13bda9d4-511d-43fa-b072-3f3441f87a9e.jpeg"
+     "url": "https://lemmy.ca/post/74510909",
+     "likes": 38,
+     "image": "https://lemmy.world/pictrs/image/4c4614a8-ce67-4f6b-b032-dfd2355ba7c8.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Nearly 1.8 million children could lose automatic access to free school meals under new Trump administration proposal",
+     "author": "politics ",
+     "url": "https://lemmy.world/post/54971095",
+     "likes": 22,
+     "image": "https://people.com/thmb/3xXA_7oKtBzfH-RIO7DTB0C9YGI=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/children-eating-school-lunch-112726-a62c1be333524c399b11ec4127229fb2.jpg"
     },
     {
      "kind": "Lemmy post",
      "text": "Sometimes I Hate Having Hair",
      "author": "Lemmy Shitpost",
      "url": "https://lemmy.world/post/54970273",
-     "likes": 27,
+     "likes": 56,
      "image": "https://lemmy.world/pictrs/image/75522200-ce54-48fd-aaed-7e922a98d203.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "The Hookup",
-     "author": "Comic Strips",
-     "url": "https://sh.itjust.works/post/70631583",
-     "likes": 66,
-     "image": "https://lemmy.world/pictrs/image/c393c887-7463-4e76-8fc6-41df6fcf3620.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "'I Will Take Him to Where the Graves Are': Journalist Reveals What Musk\u2019s USAID Cuts Did to South Sudan",
-     "author": "World News",
-     "url": "https://lemmy.ca/post/74507862",
-     "likes": 50,
-     "image": "https://lemmy.world/pictrs/image/07625369-63a0-4b31-8317-ab1eeed58803.jpeg"
+     "text": "I got them all in the center ring of my daughters toy",
+     "author": "Dull Men's Club",
+     "url": "https://lemmy.world/post/54971727",
+     "likes": 14,
+     "image": "https://lemmy.world/pictrs/image/26332105-a332-4082-9ee8-b8db7695be67.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-28T22:36:01.920637+00:00",
+   "fetched_at": "2026-11-28T23:06:08.439307+00:00",
    "stale": false,
    "items": [
     {
-     "text": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "I've got a really good UDP joke to tell you but I don\u2019t know if you'll get it.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "\"We messed up the keming again guys.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "I'd tell you a joke about NAT but I would have to translate.",
+     "text": "Debugging: Removing the needles from the haystack.",
      "source": "Programming joke"
     },
     {
@@ -341,24 +325,40 @@
      "source": "Programming joke"
     },
     {
-     "text": "What do you call a snake who builds houses? A boa constructor!",
+     "text": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Why did the house go to the doctor? It was having window panes.",
      "source": "Dad joke"
     },
     {
-     "text": "Have you ever heard of a music group called Cellophane? They mostly wrap.",
+     "text": "What do you call a pig with three eyes? Piiig",
      "source": "Dad joke"
     },
     {
-     "text": "What did one snowman say to the other snow man? Do you smell carrot?",
+     "text": "How come a man driving a train got struck by lightning? He was a good conductor.",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "Booked for excessive virality. No bail.",
-  "meme_stash": "Contraband humor, seized hourly.",
-  "elsewhere": "Witness reports from across the social streets.",
-  "interrogation": "We asked the jokes nicely. They confessed."
+  "most_wanted": "Caught red-handed farming engagement.",
+  "meme_stash": "The stash grows. Nobody snitches.",
+  "elsewhere": "They post there. The party, however, is on X.",
+  "interrogation": "No dad joke survives interrogation."
  }
 }
