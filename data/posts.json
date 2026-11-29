@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T01:06:36.266537+00:00",
+ "generated_at": "2026-11-29T01:36:42.940067+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,21 +89,35 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-29T01:06:32.323781+00:00",
+   "fetched_at": "2026-11-29T01:36:39.132297+00:00",
    "stale": false,
    "items": [
     {
-     "title": "versionControl",
-     "image": "https://i.redd.it/8oyh0yrg144i1.png",
-     "url": "https://redd.it/1y6nka4",
-     "ups": 1404,
+     "title": "stateManagementOverseas",
+     "image": "https://i.redd.it/y7odlsm0dk2i1.png",
+     "url": "https://redd.it/1y089ix",
+     "ups": 273,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "thesePeopleAnnoyMe",
-     "image": "https://i.redd.it/6obc3sa54l3i1.png",
-     "url": "https://redd.it/1y4h7t0",
-     "ups": 0,
+     "title": "notASingleCommentInSight",
+     "image": "https://i.redd.it/eonkabnxch3i1.png",
+     "url": "https://redd.it/1y42vx2",
+     "ups": 356,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "pythonSlow",
+     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
+     "url": "https://redd.it/1y2krvn",
+     "ups": 12031,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "approvedLgtm",
+     "image": "https://i.redd.it/e3qxiueyus3i1.png",
+     "url": "https://redd.it/1y5ehbi",
+     "ups": 547,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -114,45 +128,24 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "doesPEqualNp",
-     "image": "https://i.redd.it/2ypi9rxyw74i1.png",
-     "url": "https://redd.it/1y73qx9",
-     "ups": 1076,
+     "title": "versionControl",
+     "image": "https://i.redd.it/8oyh0yrg144i1.png",
+     "url": "https://redd.it/1y6nka4",
+     "ups": 1407,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "devAndProject",
-     "image": "https://i.redd.it/6necvnddcp3i1.png",
-     "url": "https://redd.it/1y507pk",
-     "ups": 7327,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "nothingIsMorePermanentThanATemporaryFix",
-     "image": "https://i.redd.it/unfdlds1sr3i1.png",
-     "url": "https://redd.it/1y58vju",
-     "ups": 1643,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "I mean... It's only a matter of time right?",
-     "image": "https://i.redd.it/qz9c7p9g914i1.png",
-     "url": "https://redd.it/1y6dh1d",
-     "ups": 2303,
+     "title": "Gotta answer the bat signal",
+     "image": "https://i.redd.it/cub3b0a3cf4i1.png",
+     "url": "https://redd.it/1y7xi5f",
+     "ups": 95,
      "sub": "r/memes"
     },
     {
-     "title": "They will never see him coming.",
-     "image": "https://i.redd.it/xjcwdgvcw94i1.png",
-     "url": "https://redd.it/1y7c0k3",
-     "ups": 29,
-     "sub": "r/memes"
-    },
-    {
-     "title": "How far they have fallen. I miss the old days",
-     "image": "https://i.redd.it/j8v39t4ak14i1.png",
-     "url": "https://redd.it/1y6enun",
-     "ups": 2003,
+     "title": "Still waiting to play my Switch 2 for the first time",
+     "image": "https://i.redd.it/xvq2tf0ozf4i1.png",
+     "url": "https://redd.it/1y80bn5",
+     "ups": 4,
      "sub": "r/memes"
     },
     {
@@ -163,23 +156,30 @@
      "sub": "r/memes"
     },
     {
-     "title": "Unlocked a lot of memories",
-     "image": "https://i.redd.it/8ewqr988v74i1.gif",
-     "url": "https://redd.it/1y73il2",
-     "ups": 580,
-     "sub": "r/memes"
-    },
-    {
      "title": "i think iv figured out  why we always find dinosaurs in theses funky positions",
      "image": "https://i.redd.it/4qkvbsexq84i1.png",
      "url": "https://redd.it/1y77f4b",
      "ups": 107,
      "sub": "r/memes"
+    },
+    {
+     "title": "They will never see him coming.",
+     "image": "https://i.redd.it/xjcwdgvcw94i1.png",
+     "url": "https://redd.it/1y7c0k3",
+     "ups": 29,
+     "sub": "r/memes"
+    },
+    {
+     "title": "It is soo frustrating",
+     "image": "https://i.redd.it/xzcd7ve50d4i1.png",
+     "url": "https://redd.it/1y7mo8t",
+     "ups": 10404,
+     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-29T01:06:34.867910+00:00",
+   "fetched_at": "2026-11-29T01:36:41.665259+00:00",
    "stale": false,
    "items": [
     {
@@ -187,6 +187,14 @@
      "text": "Victoria holds state election",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Trump renames AI \"Super Intelligence\"",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4eb8c8d4267a",
      "likes": 0,
      "image": ""
     },
@@ -200,14 +208,6 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Iran Starlink use allegations",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8cafa36f19d8",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
      "text": "Macy's Thanksgiving Day Parade",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe",
@@ -216,17 +216,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Alanis Morissette uses ChatGPT for parenting",
+     "text": "Thanksgiving Day celebrations",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4e8d6503bc2f",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Thanksgiving Day celebrations",
+     "text": "\"Define cinema with a photo\" trend",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/062b0da2c4f0",
      "likes": 0,
      "image": ""
     },
@@ -248,33 +248,33 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Ohio State vs. Michigan",
+     "text": "Nvidia reinstates Jensen Huang",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fefc92426496",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Day to end violence against women",
+     "text": "American Airlines jets clip wings",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c25fd7eded56",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4bcf51aa364",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
+     "text": "Iran Starlink use allegations",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8cafa36f19d8",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump renames AI \"Super Intelligence\"",
+     "text": "Van Hollen challenges Schumer",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4eb8c8d4267a",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
      "likes": 0,
      "image": ""
     },
@@ -283,7 +283,7 @@
      "text": "Iran reportedly used Starlink in military operations against U.S.",
      "author": "News",
      "url": "https://lemmy.world/post/54972609",
-     "likes": 128,
+     "likes": 151,
      "image": "https://lemmy.world/pictrs/image/f7adc503-2f36-4bba-842f-49ce867bf751.webp"
     },
     {
@@ -291,7 +291,7 @@
      "text": "PSA",
      "author": "Lemmy Shitpost",
      "url": "https://lemmy.ca/post/74510909",
-     "likes": 433,
+     "likes": 513,
      "image": "https://lemmy.world/pictrs/image/4c4614a8-ce67-4f6b-b032-dfd2355ba7c8.jpeg"
     },
     {
@@ -299,7 +299,7 @@
      "text": "Easy edit rule",
      "author": "196",
      "url": "https://lemmy.dbzer0.com/post/79092709",
-     "likes": 94,
+     "likes": 114,
      "image": "https://lemmy.world/pictrs/image/ec3987ce-0284-4bd5-a56b-c59435ce1e35.webp"
     },
     {
@@ -307,49 +307,49 @@
      "text": "Iran used Elon Musk\u2019s Starlink to help wage attacks against U.S.",
      "author": "News",
      "url": "https://lemmy.ca/post/74512370",
-     "likes": 67,
+     "likes": 78,
      "image": ""
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-29T01:06:35.645116+00:00",
+   "fetched_at": "2026-11-29T01:36:42.318029+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Have a great weekend!\nI hope your code behaves the same on Monday as it did on Friday.",
+     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
      "source": "Programming joke"
     },
     {
-     "text": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
+     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
      "source": "Programming joke"
     },
     {
-     "text": "\"We messed up the keming again guys.\"",
+     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
      "source": "Programming joke"
     },
     {
-     "text": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
+     "text": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
      "source": "Programming joke"
     },
     {
-     "text": "Knock knock.\nWho's there?\nRecursion.\nRecursion who?\nKnock knock.",
+     "text": "The generation of random numbers is too important to be left to chance.",
      "source": "Programming joke"
     },
     {
-     "text": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
+     "text": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
      "source": "Programming joke"
     },
     {
-     "text": "Why do nurses carry around red crayons? Sometimes they need to draw blood.",
+     "text": "I needed a password eight characters long so I picked Snow White and the Seven Dwarfs.",
      "source": "Dad joke"
     },
     {
-     "text": "\"I'm sorry.\" \"Hi sorry, I'm dad\"",
+     "text": "Why didn\u2019t the orange win the race? It ran out of juice.",
      "source": "Dad joke"
     },
     {
-     "text": "Why does Superman get invited to dinners? Because he is a Supperhero.",
+     "text": "What do you call a monkey in a mine field? A babooooom!\n",
      "source": "Dad joke"
     }
    ]
