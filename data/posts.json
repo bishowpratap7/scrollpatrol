@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T04:07:30.146922+00:00",
+ "generated_at": "2026-11-29T04:37:36.305293+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,21 +89,21 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-29T04:07:27.072959+00:00",
+   "fetched_at": "2026-11-29T04:37:33.476217+00:00",
    "stale": false,
    "items": [
     {
-     "title": "nonAIMeme",
-     "image": "https://i.redd.it/y1m4ytaqyx3i1.png",
-     "url": "https://redd.it/1y5ywa5",
-     "ups": 2162,
+     "title": "justYourNormalJavaDeveloper",
+     "image": "https://i.redd.it/c06objophe2i1.gif",
+     "url": "https://redd.it/1xzk42x",
+     "ups": 1525,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "thesePeopleAnnoyMe",
-     "image": "https://i.redd.it/6obc3sa54l3i1.png",
-     "url": "https://redd.it/1y4h7t0",
-     "ups": 0,
+     "title": "heDiscoveredCoding",
+     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
+     "url": "https://redd.it/1y7dg1q",
+     "ups": 13711,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -114,52 +114,45 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "pythonSlow",
-     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
-     "url": "https://redd.it/1y2krvn",
-     "ups": 12055,
+     "title": "theNumberOfAiSlopAppsCloggingAppStoreIsTooDamnHigh",
+     "image": "https://i.redd.it/ivyre6s2xr3i1.png",
+     "url": "https://redd.it/1y59j8p",
+     "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "inheritanceInCobol",
-     "image": "https://i.redd.it/g9w6fbzoqd4i1.png",
-     "url": "https://redd.it/1y7q0tq",
-     "ups": 10955,
+     "title": "ninetyNineBottlesofBugs",
+     "image": "https://i.redd.it/dtrsows5ek2i1.png",
+     "url": "https://redd.it/1y08eoq",
+     "ups": 630,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
-     "image": "https://i.redd.it/oc8vke7eel3i1.png",
-     "url": "https://redd.it/1y4ipsn",
-     "ups": 2745,
+     "title": "jobMarketRightNow",
+     "image": "https://i.redd.it/xgtpa27mkz2i1.png",
+     "url": "https://redd.it/1y200xx",
+     "ups": 590,
      "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "It was always the same",
+     "image": "https://i.redd.it/0egmffra0e4i1.png",
+     "url": "https://redd.it/1y7rakh",
+     "ups": 240,
+     "sub": "r/memes"
+    },
+    {
+     "title": "How far they have fallen. I miss the old days",
+     "image": "https://i.redd.it/j8v39t4ak14i1.png",
+     "url": "https://redd.it/1y6enun",
+     "ups": 2013,
+     "sub": "r/memes"
     },
     {
      "title": "Seems like 90% of child names in fiction are either Timmy or Jimmy.",
      "image": "https://i.redd.it/94nnk5iow84i1.png",
      "url": "https://redd.it/1y785vm",
      "ups": 3725,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Isaac Newton has the same question...",
-     "image": "https://i.redd.it/ls5nbfdwtg4i1.png",
-     "url": "https://redd.it/1y83pgv",
-     "ups": 150,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Still waiting to play my Switch 2 for the first time",
-     "image": "https://i.redd.it/xvq2tf0ozf4i1.png",
-     "url": "https://redd.it/1y80bn5",
-     "ups": 34,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Who didn't cry for this?",
-     "image": "https://i.redd.it/6m0x2fter84i1.png",
-     "url": "https://redd.it/1y77gxl",
-     "ups": 2081,
      "sub": "r/memes"
     },
     {
@@ -170,18 +163,33 @@
      "sub": "r/memes"
     },
     {
-     "title": "Kindred of my car.",
-     "image": "https://i.redd.it/zx9xylzxw54i1.gif",
-     "url": "https://redd.it/1y6u3ho",
-     "ups": 3910,
+     "title": "Still waiting to play my Switch 2 for the first time",
+     "image": "https://i.redd.it/xvq2tf0ozf4i1.png",
+     "url": "https://redd.it/1y80bn5",
+     "ups": 34,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Screwed the pooch",
+     "image": "https://i.redd.it/1z293322s74i1.png",
+     "url": "https://redd.it/1y7348f",
+     "ups": 54,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-29T04:07:28.683462+00:00",
+   "fetched_at": "2026-11-29T04:37:35.054142+00:00",
    "stale": false,
    "items": [
+    {
+     "kind": "Bluesky trend",
+     "text": "Alabama vs. Auburn",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/96e9b3e37c5c",
+     "likes": 0,
+     "image": ""
+    },
     {
      "kind": "Bluesky trend",
      "text": "Hobbies women find attractive",
@@ -200,14 +208,6 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Van Hollen challenges Schumer",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
      "text": "Earthquake off Manhattan Beach",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
@@ -216,9 +216,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Thanksgiving Day celebrations",
+     "text": "Trump's agenda after midterm elections",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b032580ca23d",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Anthropic's Claude AI outage and use",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c908fd3ad78d",
      "likes": 0,
      "image": ""
     },
@@ -232,33 +240,25 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Macy's Thanksgiving Day Parade",
+     "text": "Disney's Hexed hits theaters",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2fcd468eb9db",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "US loses measles elimination status",
+     "text": "Blade Runner 2099 series premiere",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/53209bc9781e",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/40b3fbb40d6b",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Banned Nvidia chips reported in Shanghai",
+     "text": "American Airlines jets clip wings",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Ohio State vs. Michigan",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fefc92426496",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4bcf51aa364",
      "likes": 0,
      "image": ""
     },
@@ -272,84 +272,84 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "NBC pulls ad on Israel aid",
+     "text": "Trump family crypto token crash",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/de2412b5cc51",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
      "likes": 0,
      "image": ""
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "666",
-     "author": "Lemmy Shitpost",
-     "url": "https://lemmy.world/post/54977681",
-     "likes": 129,
-     "image": "https://lemmy.world/pictrs/image/3adb2905-35a2-42b7-9b8e-b7a713614175.png"
     },
     {
      "kind": "Lemmy post",
      "text": "In this house, Dratini is a hero!",
      "author": "Lemmy Shitpost",
      "url": "https://lemmy.world/post/54978186",
-     "likes": 28,
+     "likes": 66,
      "image": "https://lemmy.world/pictrs/image/b2995d6a-910c-4112-9840-c7e2adcc0bed.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Democrats Vow to Shield Smithsonian From Any Trump Overhaul",
-     "author": "News",
-     "url": "https://lemmy.world/post/54977692",
-     "likes": 39,
-     "image": "https://lemmy.world/pictrs/image/5626445f-5969-4fe8-b635-d350c8c5afdd.jpeg"
+     "text": "666",
+     "author": "Lemmy Shitpost",
+     "url": "https://lemmy.world/post/54977681",
+     "likes": 187,
+     "image": "https://lemmy.world/pictrs/image/3adb2905-35a2-42b7-9b8e-b7a713614175.png"
     },
     {
      "kind": "Lemmy post",
-     "text": "Trump\u2019s crypto company scrambles to save a loan backed by its own token",
-     "author": "AntiTrumpAlliance",
-     "url": "https://quokk.au/c/antitrumpalliance/p/1378643/trumps-crypto-company-scrambles-to-save-a-loan-backed-by-its-own-token",
+     "text": "Decent Importance",
+     "author": "Art Share\ud83c\udfa8",
+     "url": "https://lemmy.world/post/54978102",
      "likes": 24,
-     "image": "https://lemmy.world/pictrs/image/3ac2f11e-7fa0-4d5d-aeac-370262036e49.jpeg"
+     "image": "https://lemmy.world/pictrs/image/64b0d7c6-6a5e-4e00-a852-02258e227a98.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "A\u0338\u035d\u0357\u0310\u034a\u0312\u0350\u0303\u0302\u034c\u0313\u0341\u033e\u0346\u033d\u0309\u0301\u0314\u032d\u0316\u032b\u032a\u0353\u0323\u0324\u0339\u033b\u0332\u0354\u032d\u035cC\u0338\u030e\u035d\u033f\u031b\u0308\u0344\u0352\u0306\u0358\u035d\u0351\u0360\u034e\u0331\u032f\u0333\u0318\u031e\u0318\u034e\u0322\u032eO\u0334\u0314\u031a\u035d\u030a\u031a\u0360\u030a\u030d\u0357\u033b\u032f\u0356\u0331\u0329G\u0335\u0315\u0358\u0333\u0356\u034d\u0349\u0347\u0317\u0324\u0332\u0359\u032b\u0359\u0317\u034d\u0331\u0339\u0356\u0321\u0331\u032c\u032c\u0326",
+     "author": "NonCredibleDefense",
+     "url": "https://lemmy.world/post/54978106",
+     "likes": 22,
+     "image": "https://lemmy.world/pictrs/image/4e7b5376-09d3-451e-9460-4ba2603fff4f.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-29T04:07:29.619027+00:00",
+   "fetched_at": "2026-11-29T04:37:35.673442+00:00",
    "stale": false,
    "items": [
     {
-     "text": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
+     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
      "source": "Programming joke"
     },
     {
-     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
+     "text": "The generation of random numbers is too important to be left to chance.",
      "source": "Programming joke"
     },
     {
-     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
+     "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
      "source": "Programming joke"
     },
     {
-     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
+     "text": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
      "source": "Programming joke"
     },
     {
-     "text": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
+     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
      "source": "Programming joke"
     },
     {
-     "text": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
+     "text": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
      "source": "Programming joke"
     },
     {
-     "text": "Why did Dracula lie in the wrong coffin? He made a grave mistake.",
+     "text": "What do you call an Argentinian with a rubber toe? Roberto",
      "source": "Dad joke"
     },
     {
-     "text": "Why do fish live in salt water? Because pepper makes them sneeze!",
+     "text": "How come the stadium got hot after the game? Because all of the fans left.",
      "source": "Dad joke"
     },
     {
-     "text": "What do you call a troublesome Canadian high schooler? A poutine.",
+     "text": "Where did you learn to make ice cream? Sunday school.",
      "source": "Dad joke"
     }
    ]
