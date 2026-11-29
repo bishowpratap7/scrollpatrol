@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T21:11:45.963506+00:00",
+ "generated_at": "2026-11-29T21:41:51.220739+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,28 +89,35 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-29T21:11:42.570313+00:00",
+   "fetched_at": "2026-11-29T21:41:47.963679+00:00",
    "stale": false,
    "items": [
     {
      "title": "iWantMyBrowserToBeAMemoryHog",
      "image": "https://i.redd.it/kc0caqlcym3i1.png",
      "url": "https://redd.it/1y4qogs",
-     "ups": 649,
+     "ups": 658,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "theNumberOfAiSlopAppsCloggingAppStoreIsTooDamnHigh",
-     "image": "https://i.redd.it/ivyre6s2xr3i1.png",
-     "url": "https://redd.it/1y59j8p",
-     "ups": 0,
+     "title": "whenTheBottomSheetAndTheBugReportBothNeedToExpand",
+     "image": "https://i.redd.it/m4xn2pgrm34i1.png",
+     "url": "https://redd.it/1y6m8ms",
+     "ups": 10,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "pythonSlow",
-     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
-     "url": "https://redd.it/1y2krvn",
-     "ups": 12097,
+     "title": "notASingleCommentInSight",
+     "image": "https://i.redd.it/eonkabnxch3i1.png",
+     "url": "https://redd.it/1y42vx2",
+     "ups": 368,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
+     "image": "https://i.redd.it/oc8vke7eel3i1.png",
+     "url": "https://redd.it/1y4ipsn",
+     "ups": 2816,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -121,31 +128,17 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "oOfOnePrimeChecker",
-     "image": "https://i.redd.it/dw8z1onwt73i1.png",
-     "url": "https://redd.it/1y2xogr",
-     "ups": 6380,
+     "title": "theNumberOfAiSlopAppsCloggingAppStoreIsTooDamnHigh",
+     "image": "https://i.redd.it/ivyre6s2xr3i1.png",
+     "url": "https://redd.it/1y59j8p",
+     "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "nothingIsMorePermanentThanATemporaryFix",
-     "image": "https://i.redd.it/unfdlds1sr3i1.png",
-     "url": "https://redd.it/1y58vju",
-     "ups": 1738,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "It WAS one time, though (OC creator)",
-     "image": "https://i.redd.it/uaz5aijuyg4i1.gif",
-     "url": "https://redd.it/1y848ik",
-     "ups": 7,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Frollo is a very relatable villain; uncomfortably, yes, but relatable.",
-     "image": "https://i.redd.it/x6oimcqpzk4i1.png",
-     "url": "https://redd.it/1y8jkk4",
-     "ups": 52,
+     "title": "Who didn't cry for this?",
+     "image": "https://i.redd.it/6m0x2fter84i1.png",
+     "url": "https://redd.it/1y77gxl",
+     "ups": 2307,
      "sub": "r/memes"
     },
     {
@@ -156,10 +149,24 @@
      "sub": "r/memes"
     },
     {
-     "title": "Who didn't cry for this?",
-     "image": "https://i.redd.it/6m0x2fter84i1.png",
-     "url": "https://redd.it/1y77gxl",
-     "ups": 2307,
+     "title": "Still waiting to play my Switch 2 for the first time",
+     "image": "https://i.redd.it/xvq2tf0ozf4i1.png",
+     "url": "https://redd.it/1y80bn5",
+     "ups": 35,
+     "sub": "r/memes"
+    },
+    {
+     "title": "A Muppet Family Christmas' Bad Ending",
+     "image": "https://i.redd.it/90p27sq0el4i1.png",
+     "url": "https://redd.it/1y8l7uq",
+     "ups": 65,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Built for off-road conditions btw",
+     "image": "https://i.redd.it/w143269g4e4i1.gif",
+     "url": "https://redd.it/1y7rtu6",
+     "ups": 293,
      "sub": "r/memes"
     },
     {
@@ -168,18 +175,11 @@
      "url": "https://redd.it/1y7xi5f",
      "ups": 201,
      "sub": "r/memes"
-    },
-    {
-     "title": "Every game sub",
-     "image": "https://i.redd.it/0d5l0sfy0l4i1.png",
-     "url": "https://redd.it/1y8jemk",
-     "ups": 0,
-     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-29T21:11:44.690317+00:00",
+   "fetched_at": "2026-11-29T21:41:50.126814+00:00",
    "stale": false,
    "items": [
     {
@@ -192,33 +192,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Nvidia reinstates Jensen Huang",
+     "text": "Trump family crypto token crash",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Mike Love dies at 85",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2917eb4fd266",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Victoria holds state election",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Man secretly records dates for AI",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/75f15cb115b2",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
      "likes": 0,
      "image": ""
     },
@@ -232,9 +208,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Earthquake off Manhattan Beach",
+     "text": "Mike Love dies at 85",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2917eb4fd266",
      "likes": 0,
      "image": ""
     },
@@ -248,34 +224,74 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Thanksgiving Day celebrations",
+     "text": "AI may threaten encryption",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "GTA VI's Jason and Lucia",
+     "text": "CBS reveals China-owned Nvidia buyers",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Van Hollen challenges Schumer",
+     "text": "Macy's Thanksgiving Day Parade",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
+     "text": "Forbes publishes \"Dirty 30\" list",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/37aa362cc3be",
      "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Hexed underperforms at box office",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2fcd468eb9db",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Musk's USAID cuts and child deaths",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/68567f362007",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Victoria holds state election",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "rule-brained",
+     "author": "Lemmy Shitpost",
+     "url": "https://sh.itjust.works/post/70682352",
+     "likes": 42,
+     "image": "https://lemmy.world/pictrs/image/55782580-0344-4065-a47c-8b14f156abd0.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Just started playing Red Dead Redemption 2, I hate how \"talk to person\" and \"point gun at person's face\" are the same button",
+     "author": "Patient Gamers",
+     "url": "https://piefed.nz/c/patientgamers@sh.itjust.works/p/385400/just-started-playing-red-dead-redemption-2-i-hate-how-talk-to-person-and-point-gun-at-perso",
+     "likes": 35,
      "image": ""
     },
     {
@@ -283,41 +299,41 @@
      "text": "As long as no one goes to get someone to speak to me, I'm fine. Right?",
      "author": "People Twitter",
      "url": "https://sh.itjust.works/post/70681282",
-     "likes": 55,
+     "likes": 98,
      "image": "https://lemmy.world/pictrs/image/c2229188-6713-493d-9537-98559f0d38ef.png"
     },
     {
      "kind": "Lemmy post",
-     "text": "Just started playing Red Dead Redemption 2, I hate how \"talk to person\" and \"point gun at person's face\" are the same button",
-     "author": "Patient Gamers",
-     "url": "https://piefed.nz/c/patientgamers@sh.itjust.works/p/385400/just-started-playing-red-dead-redemption-2-i-hate-how-talk-to-person-and-point-gun-at-perso",
-     "likes": 18,
-     "image": ""
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "The school gate in my village, Sudan",
-     "author": "pics",
-     "url": "https://sh.itjust.works/post/70681220",
-     "likes": 47,
-     "image": "https://lemmy.world/pictrs/image/f757b884-01e8-49a1-a7c5-37b458987069.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "rule-brained",
-     "author": "Lemmy Shitpost",
-     "url": "https://sh.itjust.works/post/70682352",
+     "text": "cryptid rule",
+     "author": "196",
+     "url": "https://piefed.zip/c/onehundredninetysix@lemmy.blahaj.zone/p/2045008/cryptid-rule",
      "likes": 9,
-     "image": "https://lemmy.world/pictrs/image/55782580-0344-4065-a47c-8b14f156abd0.jpeg"
+     "image": "https://lemmy.world/pictrs/image/134753ee-95f7-45a3-8e7b-02762cf2773d.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-29T21:11:45.324684+00:00",
+   "fetched_at": "2026-11-29T21:41:50.775392+00:00",
    "stale": false,
    "items": [
     {
-     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
+     "text": "// This line doesn't actually do anything, but the code stops working when I delete it.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "ASCII silly question, get a silly ANSI.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
      "source": "Programming joke"
     },
     {
@@ -325,31 +341,15 @@
      "source": "Programming joke"
     },
     {
-     "text": "Have a great weekend!\nI hope your code behaves the same on Monday as it did on Friday.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Debugging: Removing the needles from the haystack.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "// This line doesn't actually do anything, but the code stops working when I delete it.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Why couldn't the lifeguard save the hippie? He was too far out, man.",
+     "text": "Why don't skeletons ride roller coasters? They don't have the stomach for it.",
      "source": "Dad joke"
     },
     {
-     "text": "I don\u2019t play soccer because I enjoy the sport. I\u2019m just doing it for kicks.",
+     "text": "I got a reversible jacket for Christmas, I can't wait to see how it turns out.",
      "source": "Dad joke"
     },
     {
-     "text": "I needed a password eight characters long so I picked Snow White and the Seven Dwarfs.",
+     "text": "When will the little snake arrive? I don't know but he won't be long...",
      "source": "Dad joke"
     }
    ]
