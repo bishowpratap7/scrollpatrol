@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T16:10:17.392598+00:00",
+ "generated_at": "2026-11-29T16:40:23.435594+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,84 +89,56 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-29T16:10:13.686768+00:00",
+   "fetched_at": "2026-11-29T16:40:20.081497+00:00",
    "stale": false,
    "items": [
     {
-     "title": "riemannHypothesisSolved",
-     "image": "https://i.redd.it/7313n4ui5y2i1.png",
-     "url": "https://redd.it/1y1udm4",
-     "ups": 3711,
+     "title": "stateOfCodeReview",
+     "image": "https://i.redd.it/m2pln0y0s64i1.png",
+     "url": "https://redd.it/1y6y8wg",
+     "ups": 797,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "technicallyCorrect",
-     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
-     "url": "https://redd.it/1y5vntt",
-     "ups": 1461,
+     "title": "whenTheBottomSheetAndTheBugReportBothNeedToExpand",
+     "image": "https://i.redd.it/m4xn2pgrm34i1.png",
+     "url": "https://redd.it/1y6m8ms",
+     "ups": 11,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "weAllHaveThisAbility",
-     "image": "https://i.redd.it/0t8l11pa053i1.png",
-     "url": "https://redd.it/1y2lttc",
-     "ups": 301,
+     "title": "diffVsCodeReviewNowadaysDotMD",
+     "image": "https://i.redd.it/ts8yatkr6r3i1.png",
+     "url": "https://redd.it/1y56a13",
+     "ups": 254,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "compilersHateThisOneTrick",
-     "image": "https://i.redd.it/jmm944uup73i1.png",
-     "url": "https://redd.it/1y2x5i2",
+     "title": "aiProductivity",
+     "image": "https://i.redd.it/zclx20rsh34i1.png",
+     "url": "https://redd.it/1y6lqcs",
      "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "theOfficialWebsiteOfGTA6UsesJSONasAReferenceToOneOfItsCharactersBeingNamedJason",
-     "image": "https://i.redd.it/q5z7xpv1yr3i1.png",
-     "url": "https://redd.it/1y59oah",
-     "ups": 0,
+     "title": "yetAnotherJsonCommentsJoke",
+     "image": "https://i.redd.it/ipspl4jtve3i1.png",
+     "url": "https://redd.it/1y3r8ws",
+     "ups": 478,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "pythonSlow",
-     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
-     "url": "https://redd.it/1y2krvn",
-     "ups": 12092,
+     "title": "dutchAiTranslatedJustFinishedAsHeJustCame",
+     "image": "https://i.redd.it/mihtmnz2fs2i1.png",
+     "url": "https://redd.it/1y16m3c",
+     "ups": 24,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "Trying to manyfist it",
-     "image": "https://i.redd.it/e8vm3zeyac4i1.png",
-     "url": "https://redd.it/1y7k2xy",
-     "ups": 326,
-     "sub": "r/memes"
-    },
-    {
-     "title": "It WAS one time, though (OC creator)",
-     "image": "https://i.redd.it/uaz5aijuyg4i1.gif",
-     "url": "https://redd.it/1y848ik",
-     "ups": 8,
-     "sub": "r/memes"
-    },
-    {
-     "title": "It was always the same",
-     "image": "https://i.redd.it/0egmffra0e4i1.png",
-     "url": "https://redd.it/1y7rakh",
-     "ups": 361,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Who didn't cry for this?",
-     "image": "https://i.redd.it/6m0x2fter84i1.png",
-     "url": "https://redd.it/1y77gxl",
-     "ups": 2284,
-     "sub": "r/memes"
-    },
-    {
-     "title": "They will never see him coming.",
-     "image": "https://i.redd.it/xjcwdgvcw94i1.png",
-     "url": "https://redd.it/1y7c0k3",
-     "ups": 34,
+     "title": "Isaac Newton has the same question...",
+     "image": "https://i.redd.it/ls5nbfdwtg4i1.png",
+     "url": "https://redd.it/1y83pgv",
+     "ups": 769,
      "sub": "r/memes"
     },
     {
@@ -175,11 +147,39 @@
      "url": "https://redd.it/1y6x7ea",
      "ups": 285,
      "sub": "r/memes"
+    },
+    {
+     "title": "You either die a Chrome user or live long enough to install Firefox",
+     "image": "https://i.redd.it/yqoq0p9m7f4i1.png",
+     "url": "https://redd.it/1y7wygs",
+     "ups": 12227,
+     "sub": "r/memes"
+    },
+    {
+     "title": "I lowkey feel bad for them",
+     "image": "https://i.redd.it/nn4c1qsnxe4i1.gif",
+     "url": "https://redd.it/1y7vp43",
+     "ups": 621,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Seems like 90% of child names in fiction are either Timmy or Jimmy.",
+     "image": "https://i.redd.it/94nnk5iow84i1.png",
+     "url": "https://redd.it/1y785vm",
+     "ups": 3949,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Still waiting to play my Switch 2 for the first time",
+     "image": "https://i.redd.it/xvq2tf0ozf4i1.png",
+     "url": "https://redd.it/1y80bn5",
+     "ups": 38,
+     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-29T16:10:16.014766+00:00",
+   "fetched_at": "2026-11-29T16:40:22.167637+00:00",
    "stale": false,
    "items": [
     {
@@ -192,9 +192,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
+     "text": "Spain heads to snap election",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/248b96e13014",
      "likes": 0,
      "image": ""
     },
@@ -216,25 +216,17 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "Aaron Rodgers splits with Steelers",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2db7e6acf695",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Hobbies women find attractive",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Thanksgiving Day celebrations",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Earthquake off Manhattan Beach",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
      "likes": 0,
      "image": ""
     },
@@ -248,33 +240,41 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Bird photography",
+     "text": "Thanksgiving Day celebrations",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Thanksgiving storm knocks out power",
+     "text": "Macy's Thanksgiving Day Parade",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ce4371e3feb9",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump renames AI \"Super Intelligence\"",
+     "text": "Banned Nvidia chips reported in Shanghai",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4eb8c8d4267a",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Van Hollen challenges Schumer",
+     "text": "Iran Starlink use allegations",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8cafa36f19d8",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Trump family crypto token crash",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
      "likes": 0,
      "image": ""
     },
@@ -283,15 +283,23 @@
      "text": "Domestic terrorism",
      "author": "Lemmy Shitpost",
      "url": "https://startrek.website/post/47423589",
-     "likes": 29,
+     "likes": 63,
      "image": "https://lemmy.world/pictrs/image/4eed0706-65f5-40dd-b79d-f3a55cf4371a.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "This is Potato, a prairie dog who is unusually friendly and accustomed to people. She will be an ambassador at Wild West Wildlife Rescue.",
+     "author": "aww",
+     "url": "https://lemmy.world/post/54999266",
+     "likes": 26,
+     "image": "https://lemmy.world/pictrs/image/bb891fec-bf57-4f27-9bc8-6272314bd9b2.jpeg"
     },
     {
      "kind": "Lemmy post",
      "text": "But they were, all of them, deceived, for another Ventoy USB was made.",
      "author": "linuxmemes",
      "url": "https://lemmy.ml/post/55894358",
-     "likes": 41,
+     "likes": 72,
      "image": "https://lemmy.world/pictrs/image/8d8c80ab-5b00-4132-91a5-54917c70f6d2.jpeg"
     },
     {
@@ -299,29 +307,17 @@
      "text": "It\u2019s not just you: Durable goods are getting less reliable, from sputtering cars to glitching smart TVs",
      "author": "News",
      "url": "https://lemmy.world/post/54998257",
-     "likes": 16,
+     "likes": 42,
      "image": "https://image.cnbcfm.com/api/v1/image/108559501-1795628483846-261117_mg_31_exp_Buy_Worse_Thumb_B_clean.png?v=1795628518&w=750&h=422&vtcrop=y"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Welcome to the ocean",
-     "author": "Comic Strips",
-     "url": "https://lemmy.world/post/54995583",
-     "likes": 137,
-     "image": "https://lemmy.world/pictrs/image/a015abfb-9516-4430-a51c-c4eb2c9050f8.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-29T16:10:16.888457+00:00",
+   "fetched_at": "2026-11-29T16:40:22.909238+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Knock knock.\nWho's there?\nRecursion.\nRecursion who?\nKnock knock.",
+     "text": "Eight bytes walk into a bar.\nThe bartender asks, \"Can I get you anything?\"\n\"Yeah,\" reply the bytes.\n\"Make us a double.\"",
      "source": "Programming joke"
     },
     {
@@ -329,27 +325,31 @@
      "source": "Programming joke"
     },
     {
-     "text": "// This line doesn't actually do anything, but the code stops working when I delete it.",
+     "text": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
      "source": "Programming joke"
     },
     {
-     "text": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
      "source": "Programming joke"
     },
     {
-     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
+     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
      "source": "Programming joke"
     },
     {
-     "text": "The biggest knight at King Arthur's round table was Sir Cumference. He acquired his size from eating too much pi.",
+     "text": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Some people say that comedians who tell one too many light bulb jokes soon burn out, but they don't know watt they are talking about. They're not that bright.",
      "source": "Dad joke"
     },
     {
-     "text": "I broke my finger at work today, on the other hand I'm completely fine.",
+     "text": "I decided to sell my Hoover\u2026 well it was just collecting dust.",
      "source": "Dad joke"
     },
     {
-     "text": "How do locomotives know where they're going? Lots of training",
+     "text": "Why don't sharks eat clowns?  Because they taste funny.",
      "source": "Dad joke"
     }
    ]
