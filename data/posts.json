@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T17:10:40.897245+00:00",
+ "generated_at": "2026-11-29T17:40:49.608730+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,84 +89,70 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-29T17:10:31.102866+00:00",
+   "fetched_at": "2026-11-29T17:40:43.536795+00:00",
    "stale": false,
    "items": [
     {
-     "title": "thePromptAndThePromptEngineer",
-     "image": "https://i.redd.it/10jy1urhte4i1.png",
-     "url": "https://redd.it/1y7v6lo",
-     "ups": 2401,
+     "title": "bugFixing",
+     "image": "https://i.redd.it/m4g5ovj9te2i1.png",
+     "url": "https://redd.it/1xzlxtv",
+     "ups": 675,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "versionControl",
-     "image": "https://i.redd.it/8oyh0yrg144i1.png",
-     "url": "https://redd.it/1y6nka4",
-     "ups": 1467,
+     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
+     "image": "https://i.redd.it/oc8vke7eel3i1.png",
+     "url": "https://redd.it/1y4ipsn",
+     "ups": 2789,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "yetAnotherJsonCommentsJoke",
+     "image": "https://i.redd.it/ipspl4jtve3i1.png",
+     "url": "https://redd.it/1y3r8ws",
+     "ups": 479,
      "sub": "r/ProgrammerHumor"
     },
     {
      "title": "learnedTheHardWay",
      "image": "https://i.redd.it/u5lcmze1m94i1.png",
      "url": "https://redd.it/1y7aw01",
-     "ups": 195,
+     "ups": 202,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "pythonSlow",
-     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
-     "url": "https://redd.it/1y2krvn",
-     "ups": 12092,
+     "title": "commentsInJson",
+     "image": "https://i.redd.it/qpbfr7yx6x2i1.png",
+     "url": "https://redd.it/1y1rd5z",
+     "ups": 5979,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "heDiscoveredCoding",
-     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
-     "url": "https://redd.it/1y7dg1q",
-     "ups": 15079,
+     "title": "oOfOnePrimeChecker",
+     "image": "https://i.redd.it/dw8z1onwt73i1.png",
+     "url": "https://redd.it/1y2xogr",
+     "ups": 6380,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "rewriteItInRustTitanicEdition",
-     "image": "https://i.redd.it/rhdgtrw8574i1.png",
-     "url": "https://redd.it/1y70278",
-     "ups": 1748,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "Who didn't cry for this?",
-     "image": "https://i.redd.it/6m0x2fter84i1.png",
-     "url": "https://redd.it/1y77gxl",
-     "ups": 2284,
+     "title": "Still waiting to play my Switch 2 for the first time",
+     "image": "https://i.redd.it/xvq2tf0ozf4i1.png",
+     "url": "https://redd.it/1y80bn5",
+     "ups": 38,
      "sub": "r/memes"
     },
     {
-     "title": "It WAS one time, though (OC creator)",
-     "image": "https://i.redd.it/uaz5aijuyg4i1.gif",
-     "url": "https://redd.it/1y848ik",
-     "ups": 8,
+     "title": "Unlocked a lot of memories",
+     "image": "https://i.redd.it/8ewqr988v74i1.gif",
+     "url": "https://redd.it/1y73il2",
+     "ups": 622,
      "sub": "r/memes"
     },
     {
-     "title": "When you proof read it did checking without",
-     "image": "https://i.redd.it/xpelitx0kk4i1.gif",
-     "url": "https://redd.it/1y8h555",
-     "ups": 0,
-     "sub": "r/memes"
-    },
-    {
-     "title": "I lowkey feel bad for them",
-     "image": "https://i.redd.it/nn4c1qsnxe4i1.gif",
-     "url": "https://redd.it/1y7vp43",
-     "ups": 621,
-     "sub": "r/memes"
-    },
-    {
-     "title": "How it feels starting a show you swore you wouldn't get into",
-     "image": "https://i.redd.it/85bxihf03h4i1.png",
-     "url": "https://redd.it/1y84olb",
-     "ups": 95,
+     "title": "It was always the same",
+     "image": "https://i.redd.it/0egmffra0e4i1.png",
+     "url": "https://redd.it/1y7rakh",
+     "ups": 361,
      "sub": "r/memes"
     },
     {
@@ -175,34 +161,32 @@
      "url": "https://redd.it/1y7xi5f",
      "ups": 191,
      "sub": "r/memes"
+    },
+    {
+     "title": "PT Cruiser",
+     "image": "https://i.redd.it/15fx59hjk64i1.png",
+     "url": "https://redd.it/1y6x7ea",
+     "ups": 285,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Isaac Newton has the same question...",
+     "image": "https://i.redd.it/ls5nbfdwtg4i1.png",
+     "url": "https://redd.it/1y83pgv",
+     "ups": 769,
+     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-29T17:10:39.797804+00:00",
+   "fetched_at": "2026-11-29T17:40:48.111483+00:00",
    "stale": false,
    "items": [
     {
      "kind": "Bluesky trend",
-     "text": "Disney's Hexed hits theaters",
+     "text": "Man secretly records dates for AI",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2fcd468eb9db",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Hobbies women find attractive",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Mike Love dies at 85",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2917eb4fd266",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/75f15cb115b2",
      "likes": 0,
      "image": ""
     },
@@ -216,25 +200,25 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
+     "text": "MAGA group recruits for \"cold civil war\"",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5a65ab5c4ae3",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Aaron Rodgers splits with Steelers",
+     "text": "Mike Love dies at 85",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2db7e6acf695",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2917eb4fd266",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Man secretly records dates for AI",
+     "text": "Hobbies women find attractive",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/75f15cb115b2",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
      "likes": 0,
      "image": ""
     },
@@ -248,17 +232,33 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "New Umineko anime announced",
+     "text": "Aaron Rodgers splits with Steelers",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d228cc18c924",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2db7e6acf695",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Bird photography",
+     "text": "Disney's Hexed hits theaters",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2fcd468eb9db",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "World tops 2C for nine straight days",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/892aad2d4d59",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Earthquake off Manhattan Beach",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
      "likes": 0,
      "image": ""
     },
@@ -272,56 +272,64 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Iran Starlink use allegations",
+     "text": "BAAJA permitting reform bill",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8cafa36f19d8",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9c4fc14181b0",
      "likes": 0,
      "image": ""
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "How do you contribute to society?",
-     "author": "Comic Strips",
-     "url": "https://sh.itjust.works/post/70670919",
-     "likes": 35,
-     "image": "https://lemmy.world/pictrs/image/ecbe0b50-88d6-4715-82b0-ad3b81aaf189.webp"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Amazon Is Not Untouchable - Amazon workers in British Columbia became the first in North America to win a binding union contract",
-     "author": "Canadian Labour Movements",
-     "url": "https://sh.itjust.works/post/70670956",
-     "likes": 20,
-     "image": "https://lemmy.world/pictrs/image/14e1144f-0042-44a7-9d29-246b3b409c7f.jpeg"
     },
     {
      "kind": "Lemmy post",
      "text": "Had a nap",
      "author": "Lemmy Shitpost",
      "url": "https://lemmy.world/post/55001035",
-     "likes": 9,
+     "likes": 57,
      "image": "https://lemmy.world/pictrs/image/4a75f861-31f6-4213-8591-da92d9a0c4c3.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Brendan Carr can\u2019t hide his frustration after major court defeat in ABC fight",
-     "author": "politics ",
-     "url": "https://lemmy.world/post/55000148",
+     "text": "Trump lost it over Fox News not calling AI his favored \u2018SI.\u2019 All it got him was flamed by the right",
+     "author": "News",
+     "url": "https://lemmy.world/post/55001455",
+     "likes": 19,
+     "image": "https://lemmy.world/pictrs/image/9c7cc42a-467d-44b2-94ef-102be30ae85e.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "How do you contribute to society?",
+     "author": "Comic Strips",
+     "url": "https://sh.itjust.works/post/70670919",
+     "likes": 72,
+     "image": "https://lemmy.world/pictrs/image/ecbe0b50-88d6-4715-82b0-ad3b81aaf189.webp"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Babymakers",
+     "author": "Comic Strips",
+     "url": "https://sh.itjust.works/post/70672283",
      "likes": 20,
-     "image": "https://lemmy.world/pictrs/image/7db1b649-ba54-4f9c-9887-6749ce0a91c8.jpeg"
+     "image": "https://lemmy.world/pictrs/image/f979f955-1b78-49d1-b72d-9c770c1c26b1.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-29T17:10:40.351081+00:00",
+   "fetched_at": "2026-11-29T17:40:48.815256+00:00",
    "stale": false,
    "items": [
     {
-     "text": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
+     "text": "ASCII silly question, get a silly ANSI.",
      "source": "Programming joke"
     },
     {
-     "text": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
+     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "// This line doesn't actually do anything, but the code stops working when I delete it.",
      "source": "Programming joke"
     },
     {
@@ -329,27 +337,19 @@
      "source": "Programming joke"
     },
     {
-     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
+     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
      "source": "Programming joke"
     },
     {
-     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Did you hear the one about the giant pickle?  He was kind of a big dill.",
+     "text": "What's the difference between a hippo and a zippo? One is really heavy, the other is a little lighter.",
      "source": "Dad joke"
     },
     {
-     "text": "How many tickles does it take to tickle an octopus? Ten-tickles!",
+     "text": "Got a new suit recently made entirely of living plants. I wasn\u2019t sure at first, but it\u2019s grown on me",
      "source": "Dad joke"
     },
     {
-     "text": "Don't tell secrets in corn fields. Too many ears around.",
+     "text": "Did you hear about the scientist who was lab partners with a pot of boiling water? He had a very esteemed colleague.",
      "source": "Dad joke"
     }
    ]
