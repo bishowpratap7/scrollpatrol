@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T11:09:02.796780+00:00",
+ "generated_at": "2026-11-29T11:39:08.162959+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,63 +89,77 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-29T11:08:58.892078+00:00",
+   "fetched_at": "2026-11-29T11:39:04.753264+00:00",
    "stale": false,
    "items": [
     {
-     "title": "versionControl",
-     "image": "https://i.redd.it/8oyh0yrg144i1.png",
-     "url": "https://redd.it/1y6nka4",
-     "ups": 1440,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "weAllHaveThisAbility",
-     "image": "https://i.redd.it/0t8l11pa053i1.png",
-     "url": "https://redd.it/1y2lttc",
-     "ups": 304,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "diffVsCodeReviewNowadaysDotMD",
-     "image": "https://i.redd.it/ts8yatkr6r3i1.png",
-     "url": "https://redd.it/1y56a13",
-     "ups": 249,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "inheritanceInCobol",
-     "image": "https://i.redd.it/g9w6fbzoqd4i1.png",
-     "url": "https://redd.it/1y7q0tq",
-     "ups": 12873,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "aiProductivity",
-     "image": "https://i.redd.it/zclx20rsh34i1.png",
-     "url": "https://redd.it/1y6lqcs",
+     "title": "thesePeopleAnnoyMe",
+     "image": "https://i.redd.it/6obc3sa54l3i1.png",
+     "url": "https://redd.it/1y4h7t0",
      "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
-     "image": "https://i.redd.it/oc8vke7eel3i1.png",
-     "url": "https://redd.it/1y4ipsn",
-     "ups": 2763,
+     "title": "thePromptAndThePromptEngineer",
+     "image": "https://i.redd.it/10jy1urhte4i1.png",
+     "url": "https://redd.it/1y7v6lo",
+     "ups": 1962,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "PT Cruiser",
-     "image": "https://i.redd.it/15fx59hjk64i1.png",
-     "url": "https://redd.it/1y6x7ea",
-     "ups": 272,
+     "title": "notASingleCommentInSight",
+     "image": "https://i.redd.it/eonkabnxch3i1.png",
+     "url": "https://redd.it/1y42vx2",
+     "ups": 366,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "riemannHypothesisSolved",
+     "image": "https://i.redd.it/7313n4ui5y2i1.png",
+     "url": "https://redd.it/1y1udm4",
+     "ups": 3708,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "dutchAiTranslatedJustFinishedAsHeJustCame",
+     "image": "https://i.redd.it/mihtmnz2fs2i1.png",
+     "url": "https://redd.it/1y16m3c",
+     "ups": 26,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "yetAnotherJsonCommentsJoke",
+     "image": "https://i.redd.it/ipspl4jtve3i1.png",
+     "url": "https://redd.it/1y3r8ws",
+     "ups": 475,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "It WAS one time, though (OC creator)",
+     "image": "https://i.redd.it/uaz5aijuyg4i1.gif",
+     "url": "https://redd.it/1y848ik",
+     "ups": 8,
      "sub": "r/memes"
     },
     {
-     "title": "How it feels starting a show you swore you wouldn't get into",
-     "image": "https://i.redd.it/85bxihf03h4i1.png",
-     "url": "https://redd.it/1y84olb",
-     "ups": 23,
+     "title": "Trying to manyfist it",
+     "image": "https://i.redd.it/e8vm3zeyac4i1.png",
+     "url": "https://redd.it/1y7k2xy",
+     "ups": 307,
+     "sub": "r/memes"
+    },
+    {
+     "title": "I lowkey feel bad for them",
+     "image": "https://i.redd.it/nn4c1qsnxe4i1.gif",
+     "url": "https://redd.it/1y7vp43",
+     "ups": 401,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Screwed the pooch",
+     "image": "https://i.redd.it/1z293322s74i1.png",
+     "url": "https://redd.it/1y7348f",
+     "ups": 57,
      "sub": "r/memes"
     },
     {
@@ -156,32 +170,26 @@
      "sub": "r/memes"
     },
     {
-     "title": "It WAS one time, though (OC creator)",
-     "image": "https://i.redd.it/uaz5aijuyg4i1.gif",
-     "url": "https://redd.it/1y848ik",
-     "ups": 8,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Unlocked a lot of memories",
-     "image": "https://i.redd.it/8ewqr988v74i1.gif",
-     "url": "https://redd.it/1y73il2",
-     "ups": 612,
-     "sub": "r/memes"
-    },
-    {
-     "title": "i think iv figured out  why we always find dinosaurs in theses funky positions",
-     "image": "https://i.redd.it/4qkvbsexq84i1.png",
-     "url": "https://redd.it/1y77f4b",
-     "ups": 105,
+     "title": "Who didn't cry for this?",
+     "image": "https://i.redd.it/6m0x2fter84i1.png",
+     "url": "https://redd.it/1y77gxl",
+     "ups": 2186,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-29T11:09:01.313070+00:00",
+   "fetched_at": "2026-11-29T11:39:07.163807+00:00",
    "stale": false,
    "items": [
+    {
+     "kind": "Bluesky trend",
+     "text": "Hobbies women find attractive",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
+     "likes": 0,
+     "image": ""
+    },
     {
      "kind": "Bluesky trend",
      "text": "UK may extend TV license to streamers",
@@ -200,41 +208,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Victoria holds state election",
+     "text": "Trump family crypto token crash",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Hobbies women find attractive",
+     "text": "Boreen daily trivia scores",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Macy's Thanksgiving Day Parade",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Ohio State vs. Michigan",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fefc92426496",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Blade Runner 2099 series premiere",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/40b3fbb40d6b",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6d6ef12d751f",
      "likes": 0,
      "image": ""
     },
@@ -248,17 +232,41 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Anthropic's Claude AI outage and use",
+     "text": "GTA VI's Jason and Lucia",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c908fd3ad78d",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Thanksgiving storm knocks out power",
+     "text": "Ohio State vs. Michigan",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ce4371e3feb9",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fefc92426496",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Thanksgiving Day celebrations",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Holiday food bank donations",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8ba284217058",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Musk's USAID cuts and child deaths",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/68567f362007",
      "likes": 0,
      "image": ""
     },
@@ -271,11 +279,27 @@
      "image": ""
     },
     {
-     "kind": "Bluesky trend",
-     "text": "Iran Starlink use allegations",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8cafa36f19d8",
-     "likes": 0,
+     "kind": "Lemmy post",
+     "text": "What is with politicians calling for more kids but unwilling to make life and kids affordable?",
+     "author": "No Stupid Questions",
+     "url": "https://fedia.io/m/nostupidquestions@lemmy.world/t/4608894",
+     "likes": 11,
+     "image": ""
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "There has to be but I can't think of one",
+     "author": "I'm going to Hell for this",
+     "url": "https://sopuli.xyz/post/55241042",
+     "likes": 6,
+     "image": "https://lemmy.world/pictrs/image/6a4833af-2d70-4f99-9347-47a07badf98b.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "\ud83d\udd34 Ring speichert alle Aufnahmen standardm\u00e4\u00dfig in der Amazon-Cloud (AWS), h\u00e4ufig auf Servern in den USA.",
+     "author": "Hamburg",
+     "url": "https://social.tchncs.de/users/kaschmir/statuses/117699368620937986",
+     "likes": 8,
      "image": ""
     },
     {
@@ -283,45 +307,29 @@
      "text": "...and my friends pay you a non-living wage",
      "author": "unions",
      "url": "https://sh.itjust.works/post/70654109",
-     "likes": 65,
+     "likes": 80,
      "image": "https://lemmy.world/pictrs/image/5910a6c8-2e31-40cf-8c6d-3e1b0b4ca966.png"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Russia's Supply Lines Collapsed -- No Food for Winter | Jake Broe",
-     "author": "Ukraine",
-     "url": "https://lemmy.world/post/54987889",
-     "likes": 8,
-     "image": "https://img.youtube.com/vi/FTjJBIpYB6Y/hqdefault.jpg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Dragons have four legs and two wings, so six limbs. Does that make them insects?",
-     "author": "Showerthoughts",
-     "url": "https://lemmy.world/post/54988072",
-     "likes": 6,
-     "image": ""
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "[Sway] Effective setup of a software engineer + dotfiles",
-     "author": "Unixporn",
-     "url": "https://programming.dev/post/60071726",
-     "likes": 6,
-     "image": "https://lemmy.world/pictrs/image/01df7419-2d45-477c-84fe-d205502a9efc.png"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-29T11:09:02.393692+00:00",
+   "fetched_at": "2026-11-29T11:39:07.725499+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
+     "text": "Knock knock.\nWho's there?\nRecursion.\nRecursion who?\nKnock knock.",
      "source": "Programming joke"
     },
     {
-     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
+     "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
+     "source": "Programming joke"
+    },
+    {
+     "text": "ASCII silly question, get a silly ANSI.",
      "source": "Programming joke"
     },
     {
@@ -329,27 +337,19 @@
      "source": "Programming joke"
     },
     {
-     "text": "Debugging: Removing the needles from the haystack.",
+     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
      "source": "Programming joke"
     },
     {
-     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Why did the teddy bear say \u201cno\u201d to dessert? Because she was stuffed.",
+     "text": "What does a female snake use for support? A co-Bra!",
      "source": "Dad joke"
     },
     {
-     "text": "Why do pumpkins sit on people\u2019s porches?\r\n\r\nThey have no hands to knock on the door.",
+     "text": "Who is the coolest Doctor in the hospital? The hip Doctor!",
      "source": "Dad joke"
     },
     {
-     "text": "Why does Han Solo like gum? It's chewy!",
+     "text": "R.I.P. boiled water. You will be mist.",
      "source": "Dad joke"
     }
    ]
