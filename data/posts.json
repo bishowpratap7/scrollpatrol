@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T10:38:56.976545+00:00",
+ "generated_at": "2026-11-29T11:09:02.796780+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,14 +89,21 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-29T10:38:53.504088+00:00",
+   "fetched_at": "2026-11-29T11:08:58.892078+00:00",
    "stale": false,
    "items": [
     {
-     "title": "riemannHypothesisSolved",
-     "image": "https://i.redd.it/7313n4ui5y2i1.png",
-     "url": "https://redd.it/1y1udm4",
-     "ups": 3712,
+     "title": "versionControl",
+     "image": "https://i.redd.it/8oyh0yrg144i1.png",
+     "url": "https://redd.it/1y6nka4",
+     "ups": 1440,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "weAllHaveThisAbility",
+     "image": "https://i.redd.it/0t8l11pa053i1.png",
+     "url": "https://redd.it/1y2lttc",
+     "ups": 304,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -107,45 +114,38 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "jobMarketRightNow",
-     "image": "https://i.redd.it/xgtpa27mkz2i1.png",
-     "url": "https://redd.it/1y200xx",
-     "ups": 588,
+     "title": "inheritanceInCobol",
+     "image": "https://i.redd.it/g9w6fbzoqd4i1.png",
+     "url": "https://redd.it/1y7q0tq",
+     "ups": 12873,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "nothingIsMorePermanentThanATemporaryFix",
-     "image": "https://i.redd.it/unfdlds1sr3i1.png",
-     "url": "https://redd.it/1y58vju",
-     "ups": 1691,
+     "title": "aiProductivity",
+     "image": "https://i.redd.it/zclx20rsh34i1.png",
+     "url": "https://redd.it/1y6lqcs",
+     "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "heDiscoveredCoding",
-     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
-     "url": "https://redd.it/1y7dg1q",
-     "ups": 14405,
+     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
+     "image": "https://i.redd.it/oc8vke7eel3i1.png",
+     "url": "https://redd.it/1y4ipsn",
+     "ups": 2763,
      "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "newDevsBeLike",
-     "image": "https://i.redd.it/why2eporof2i1.png",
-     "url": "https://redd.it/1xzqgwe",
-     "ups": 2259,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "Unlocked a lot of memories",
-     "image": "https://i.redd.it/8ewqr988v74i1.gif",
-     "url": "https://redd.it/1y73il2",
-     "ups": 612,
-     "sub": "r/memes"
     },
     {
      "title": "PT Cruiser",
      "image": "https://i.redd.it/15fx59hjk64i1.png",
      "url": "https://redd.it/1y6x7ea",
      "ups": 272,
+     "sub": "r/memes"
+    },
+    {
+     "title": "How it feels starting a show you swore you wouldn't get into",
+     "image": "https://i.redd.it/85bxihf03h4i1.png",
+     "url": "https://redd.it/1y84olb",
+     "ups": 23,
      "sub": "r/memes"
     },
     {
@@ -156,10 +156,17 @@
      "sub": "r/memes"
     },
     {
-     "title": "You either die a Chrome user or live long enough to install Firefox",
-     "image": "https://i.redd.it/yqoq0p9m7f4i1.png",
-     "url": "https://redd.it/1y7wygs",
-     "ups": 9178,
+     "title": "It WAS one time, though (OC creator)",
+     "image": "https://i.redd.it/uaz5aijuyg4i1.gif",
+     "url": "https://redd.it/1y848ik",
+     "ups": 8,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Unlocked a lot of memories",
+     "image": "https://i.redd.it/8ewqr988v74i1.gif",
+     "url": "https://redd.it/1y73il2",
+     "ups": 612,
      "sub": "r/memes"
     },
     {
@@ -168,18 +175,11 @@
      "url": "https://redd.it/1y77f4b",
      "ups": 105,
      "sub": "r/memes"
-    },
-    {
-     "title": "Built for off-road conditions btw",
-     "image": "https://i.redd.it/w143269g4e4i1.gif",
-     "url": "https://redd.it/1y7rtu6",
-     "ups": 244,
-     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-29T10:38:55.946555+00:00",
+   "fetched_at": "2026-11-29T11:09:01.313070+00:00",
    "stale": false,
    "items": [
     {
@@ -200,6 +200,14 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "Victoria holds state election",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Hobbies women find attractive",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
@@ -208,9 +216,33 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
+     "text": "Macy's Thanksgiving Day Parade",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Ohio State vs. Michigan",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fefc92426496",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Blade Runner 2099 series premiere",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/40b3fbb40d6b",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Bird photography",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
      "likes": 0,
      "image": ""
     },
@@ -224,57 +256,25 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Boreen daily trivia scores",
+     "text": "Thanksgiving storm knocks out power",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6d6ef12d751f",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ce4371e3feb9",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "GTA VI's Jason and Lucia",
+     "text": "Spain heads to snap election",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/248b96e13014",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Day to end violence against women",
+     "text": "Iran Starlink use allegations",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c25fd7eded56",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Nvidia reinstates Jensen Huang",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Holiday food bank donations",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8ba284217058",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Trump's agenda after midterm elections",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b032580ca23d",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Netanyahu offers Eisenkot rotation deal",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8afc6d1e25ea",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8cafa36f19d8",
      "likes": 0,
      "image": ""
     },
@@ -283,82 +283,82 @@
      "text": "...and my friends pay you a non-living wage",
      "author": "unions",
      "url": "https://sh.itjust.works/post/70654109",
-     "likes": 39,
+     "likes": 65,
      "image": "https://lemmy.world/pictrs/image/5910a6c8-2e31-40cf-8c6d-3e1b0b4ca966.png"
     },
     {
      "kind": "Lemmy post",
-     "text": "Comics Rule",
-     "author": "196",
-     "url": "https://quokk.au/c/onehundredninetysix/p/1379319/comics-rule",
-     "likes": 19,
-     "image": "https://lemmy.world/pictrs/image/6ff725c1-ccd9-47d8-a90f-af8989e791f6.webp"
+     "text": "Russia's Supply Lines Collapsed -- No Food for Winter | Jake Broe",
+     "author": "Ukraine",
+     "url": "https://lemmy.world/post/54987889",
+     "likes": 8,
+     "image": "https://img.youtube.com/vi/FTjJBIpYB6Y/hqdefault.jpg"
     },
     {
      "kind": "Lemmy post",
-     "text": "\u2764\ufe0f\ud83e\udd0d K\u00f6lner Fediverse-Treffen 2026 - Donnerstag 3.12. ab 18 Uhr auf dem Winterzauber Eigelstein.",
-     "author": "K\u00f6ln / Cologne",
-     "url": "https://feddit.org/post/38616592",
-     "likes": 4,
-     "image": "https://lemmy.world/pictrs/image/f7df34ef-8ef1-4a42-ac63-f26cf6196095.png"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Is there a format for a huge distributed JSON document?",
-     "author": "Programming",
-     "url": "https://feddit.org/post/38616457",
-     "likes": 4,
+     "text": "Dragons have four legs and two wings, so six limbs. Does that make them insects?",
+     "author": "Showerthoughts",
+     "url": "https://lemmy.world/post/54988072",
+     "likes": 6,
      "image": ""
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "[Sway] Effective setup of a software engineer + dotfiles",
+     "author": "Unixporn",
+     "url": "https://programming.dev/post/60071726",
+     "likes": 6,
+     "image": "https://lemmy.world/pictrs/image/01df7419-2d45-477c-84fe-d205502a9efc.png"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-29T10:38:56.583764+00:00",
+   "fetched_at": "2026-11-29T11:09:02.393692+00:00",
    "stale": false,
    "items": [
     {
-     "text": "I'd tell you a joke about NAT but I would have to translate.",
+     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
      "source": "Programming joke"
     },
     {
-     "text": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
      "source": "Programming joke"
     },
     {
-     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
+     "text": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
      "source": "Programming joke"
     },
     {
-     "text": "I've got a really good UDP joke to tell you but I don\u2019t know if you'll get it.",
+     "text": "Debugging: Removing the needles from the haystack.",
      "source": "Programming joke"
     },
     {
-     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
+     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
      "source": "Programming joke"
     },
     {
-     "text": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
+     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
      "source": "Programming joke"
     },
     {
-     "text": "What do you get when you cross a bee and a sheep? A bah-humbug.\r\n",
+     "text": "Why did the teddy bear say \u201cno\u201d to dessert? Because she was stuffed.",
      "source": "Dad joke"
     },
     {
-     "text": "Yesterday, I accidentally swallowed some food coloring. The doctor says I\u2019m okay, but I feel like I\u2019ve dyed a little inside.",
+     "text": "Why do pumpkins sit on people\u2019s porches?\r\n\r\nThey have no hands to knock on the door.",
      "source": "Dad joke"
     },
     {
-     "text": "What do you call corn that joins the army? Kernel.",
+     "text": "Why does Han Solo like gum? It's chewy!",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "Booked for excessive virality. No bail.",
-  "meme_stash": "Contraband humor, seized hourly.",
-  "elsewhere": "Witness reports from across the social streets.",
-  "interrogation": "We asked the jokes nicely. They confessed."
+  "most_wanted": "Caught red-handed farming engagement.",
+  "meme_stash": "The stash grows. Nobody snitches.",
+  "elsewhere": "They post there. The party, however, is on X.",
+  "interrogation": "No dad joke survives interrogation."
  }
 }
