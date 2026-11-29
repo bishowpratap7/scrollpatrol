@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T05:37:47.285015+00:00",
+ "generated_at": "2026-11-29T06:07:52.547760+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,14 +89,42 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-29T05:37:44.554554+00:00",
+   "fetched_at": "2026-11-29T06:07:49.896212+00:00",
    "stale": false,
    "items": [
     {
-     "title": "fuckItWeBall",
-     "image": "https://i.redd.it/olciohqbhf3i1.png",
-     "url": "https://redd.it/1y3ug0u",
-     "ups": 191,
+     "title": "notASingleCommentInSight",
+     "image": "https://i.redd.it/eonkabnxch3i1.png",
+     "url": "https://redd.it/1y42vx2",
+     "ups": 359,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
+     "image": "https://i.redd.it/oc8vke7eel3i1.png",
+     "url": "https://redd.it/1y4ipsn",
+     "ups": 2761,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "toShellOrNotToShell",
+     "image": "https://i.redd.it/b9vil1p6t44i1.png",
+     "url": "https://redd.it/1y6q0yt",
+     "ups": 1243,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "stateManagementOverseas",
+     "image": "https://i.redd.it/y7odlsm0dk2i1.png",
+     "url": "https://redd.it/1y089ix",
+     "ups": 276,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "jobMarketRightNow",
+     "image": "https://i.redd.it/xgtpa27mkz2i1.png",
+     "url": "https://redd.it/1y200xx",
+     "ups": 593,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -107,89 +135,53 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "itIsWithGreatPleasureToAnnounceMyFirstCommit",
-     "image": "https://i.redd.it/pxb629pb9o2i1.gif",
-     "url": "https://redd.it/1y0qxvd",
-     "ups": 515,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "weAllHaveThisAbility",
-     "image": "https://i.redd.it/0t8l11pa053i1.png",
-     "url": "https://redd.it/1y2lttc",
-     "ups": 304,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "approvedLgtm",
-     "image": "https://i.redd.it/e3qxiueyus3i1.png",
-     "url": "https://redd.it/1y5ehbi",
-     "ups": 549,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "stateOfCodeReview",
-     "image": "https://i.redd.it/m2pln0y0s64i1.png",
-     "url": "https://redd.it/1y6y8wg",
-     "ups": 738,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "Screwed the pooch",
-     "image": "https://i.redd.it/1z293322s74i1.png",
-     "url": "https://redd.it/1y7348f",
-     "ups": 54,
+     "title": "How it feels starting a show you swore you wouldn't get into",
+     "image": "https://i.redd.it/85bxihf03h4i1.png",
+     "url": "https://redd.it/1y84olb",
+     "ups": 6,
      "sub": "r/memes"
     },
     {
-     "title": "I fear I've made peak...",
-     "image": "https://i.redd.it/if146z0w834i1.png",
-     "url": "https://redd.it/1y6kuv7",
-     "ups": 476,
+     "title": "I lowkey feel bad for them",
+     "image": "https://i.redd.it/nn4c1qsnxe4i1.gif",
+     "url": "https://redd.it/1y7vp43",
+     "ups": 262,
      "sub": "r/memes"
     },
     {
-     "title": "Everything's either too expensive or doesn't interest me",
-     "image": "https://i.redd.it/r27m3023hg4i1.gif",
-     "url": "https://redd.it/1y82c2f",
-     "ups": 16,
+     "title": "It was always the same",
+     "image": "https://i.redd.it/0egmffra0e4i1.png",
+     "url": "https://redd.it/1y7rakh",
+     "ups": 236,
      "sub": "r/memes"
     },
     {
-     "title": "Just heartbreaking experience \ud83d\udc94",
-     "image": "https://i.redd.it/wj72sr7poc4i1.png",
-     "url": "https://redd.it/1y7lfp3",
-     "ups": 7520,
+     "title": "Built for off-road conditions btw",
+     "image": "https://i.redd.it/w143269g4e4i1.gif",
+     "url": "https://redd.it/1y7rtu6",
+     "ups": 227,
      "sub": "r/memes"
     },
     {
-     "title": "i think iv figured out  why we always find dinosaurs in theses funky positions",
-     "image": "https://i.redd.it/4qkvbsexq84i1.png",
-     "url": "https://redd.it/1y77f4b",
-     "ups": 103,
+     "title": "Seems like 90% of child names in fiction are either Timmy or Jimmy.",
+     "image": "https://i.redd.it/94nnk5iow84i1.png",
+     "url": "https://redd.it/1y785vm",
+     "ups": 3768,
      "sub": "r/memes"
     },
     {
-     "title": "my friend is such a jokester",
-     "image": "https://i.redd.it/ovr012qixu3i1.png",
-     "url": "https://redd.it/1y5o57f",
-     "ups": 22,
-     "sub": "r/dankmemes"
+     "title": "How far they have fallen. I miss the old days",
+     "image": "https://i.redd.it/j8v39t4ak14i1.png",
+     "url": "https://redd.it/1y6enun",
+     "ups": 2013,
+     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-29T05:37:46.153429+00:00",
+   "fetched_at": "2026-11-29T06:07:51.435904+00:00",
    "stale": false,
    "items": [
-    {
-     "kind": "Bluesky trend",
-     "text": "Hobbies women find attractive",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
-     "likes": 0,
-     "image": ""
-    },
     {
      "kind": "Bluesky trend",
      "text": "Mike Love dies at 85",
@@ -200,65 +192,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Earthquake off Manhattan Beach",
+     "text": "Millions of children lose SNAP",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ecb69c932822",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
+     "text": "Hobbies women find attractive",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Victoria holds state election",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Alabama vs. Auburn",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/96e9b3e37c5c",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Macy's Thanksgiving Day Parade",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Alanis Morissette uses ChatGPT for parenting",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4e8d6503bc2f",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Anthropic's Claude AI outage and use",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c908fd3ad78d",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Thanksgiving Day celebrations",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
      "likes": 0,
      "image": ""
     },
@@ -272,6 +216,62 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "Earthquake off Manhattan Beach",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Regulators shut United Fidelity Bank",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cccc09d932b3",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Macy's Thanksgiving Day Parade",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "GTA VI's Jason and Lucia",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Alabama vs. Auburn",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/96e9b3e37c5c",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Wolqotd royal lineage prompt",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6bd8e7fc9e70",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Victoria holds state election",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Trump's agenda after midterm elections",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b032580ca23d",
@@ -280,48 +280,44 @@
     },
     {
      "kind": "Lemmy post",
+     "text": "Anon is a lightbulb expert",
+     "author": "Greentext",
+     "url": "https://sh.itjust.works/post/70647302",
+     "likes": 21,
+     "image": "https://lemmy.world/pictrs/image/9f3cda5b-8c89-4a18-ba9d-7ccf35c23bed.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
      "text": "Agreed",
      "author": "Microblog Memes",
      "url": "https://lemmy.dbzer0.com/post/79102516",
-     "likes": 25,
+     "likes": 53,
      "image": "https://lemmy.world/pictrs/image/9fd5c46f-8e5f-47f8-8d57-3bf59e3ff21b.webp"
     },
     {
      "kind": "Lemmy post",
-     "text": "Someone's in the holiday spirit!",
-     "author": "Lemmy Shitpost",
-     "url": "https://sh.itjust.works/post/70646291",
-     "likes": 24,
-     "image": "https://lemmy.world/pictrs/image/82dbbf68-758c-4933-99b1-cc521cbdc690.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "\u2018GTA: West Bank Edition\u2019 shows reality of life for Palestinians",
-     "author": "World News",
-     "url": "https://lemy.lol/post/74835891",
+     "text": "Close call",
+     "author": "General Memes & Private Chuckle",
+     "url": "https://piefed.blahaj.zone/c/Memes@lemmy.dbzer0.com/p/1090476/close-call",
      "likes": 12,
-     "image": "https://lemmy.world/pictrs/image/ec4398ed-6730-43fa-9c03-9b51e29fc920.jpeg"
+     "image": "https://lemmy.world/pictrs/image/534b07ff-45fc-4800-a5a8-cc93f7dae3d0.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Mike Love, The Beach Boys Singer and Lyricist, Dies at 85",
-     "author": "Music",
-     "url": "https://lemmy.world/post/54979954",
-     "likes": 13,
-     "image": ""
+     "text": "The irony is lost on them",
+     "author": "Memes",
+     "url": "https://lemmy.ml/post/55878601",
+     "likes": 9,
+     "image": "https://lemmy.world/pictrs/image/07d6a213-533d-4bc1-81e7-d342b47ee7e7.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-29T05:37:46.718830+00:00",
+   "fetched_at": "2026-11-29T06:07:51.986067+00:00",
    "stale": false,
    "items": [
     {
-     "text": "I'd tell you a joke about NAT but I would have to translate.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
+     "text": "// This line doesn't actually do anything, but the code stops working when I delete it.",
      "source": "Programming joke"
     },
     {
@@ -329,36 +325,40 @@
      "source": "Programming joke"
     },
     {
-     "text": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
+     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
      "source": "Programming joke"
     },
     {
-     "text": "Eight bytes walk into a bar.\nThe bartender asks, \"Can I get you anything?\"\n\"Yeah,\" reply the bytes.\n\"Make us a double.\"",
+     "text": "Have a great weekend!\nI hope your code behaves the same on Monday as it did on Friday.",
      "source": "Programming joke"
     },
     {
-     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
+     "text": "\"We messed up the keming again guys.\"",
      "source": "Programming joke"
     },
     {
-     "text": "Why did the A go to the bathroom and come out as an E? Because he had a vowel movement.",
+     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "It takes guts to be an organ donor.",
      "source": "Dad joke"
     },
     {
-     "text": "A doll was recently found dead in a rice paddy. It's the only known instance of a nick nack paddy wack.",
+     "text": "How do you get two whales in a car? Start in England and drive West.",
      "source": "Dad joke"
     },
     {
-     "text": "Dad, can you put my shoes on? I don't think they'll fit me.",
+     "text": "What do you call a troublesome Canadian high schooler? A poutine.",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "Caught red-handed farming engagement.",
-  "meme_stash": "The stash grows. Nobody snitches.",
-  "elsewhere": "They post there. The party, however, is on X.",
-  "interrogation": "No dad joke survives interrogation."
+  "most_wanted": "All suspects are trending until proven funny.",
+  "meme_stash": "Evidence bags full of memes. Again.",
+  "elsewhere": "Other platforms are talking. We listen so you don't have to.",
+  "interrogation": "Under the lamp, every joke talks."
  }
 }
