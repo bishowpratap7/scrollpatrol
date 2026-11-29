@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T18:11:08.866773+00:00",
+ "generated_at": "2026-11-29T18:41:15.365300+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,56 +89,63 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-29T18:11:05.560166+00:00",
+   "fetched_at": "2026-11-29T18:41:11.325605+00:00",
    "stale": false,
    "items": [
     {
-     "title": "nonAIMeme",
-     "image": "https://i.redd.it/y1m4ytaqyx3i1.png",
-     "url": "https://redd.it/1y5ywa5",
-     "ups": 2218,
+     "title": "interestingTimes",
+     "image": "https://i.redd.it/6s2ekr7mut2i1.png",
+     "url": "https://redd.it/1y1dz0b",
+     "ups": 3853,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "oOfOnePrimeChecker",
-     "image": "https://i.redd.it/dw8z1onwt73i1.png",
-     "url": "https://redd.it/1y2xogr",
-     "ups": 6380,
+     "title": "diffVsCodeReviewNowadaysDotMD",
+     "image": "https://i.redd.it/ts8yatkr6r3i1.png",
+     "url": "https://redd.it/1y56a13",
+     "ups": 257,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "commentsInJson",
-     "image": "https://i.redd.it/qpbfr7yx6x2i1.png",
-     "url": "https://redd.it/1y1rd5z",
-     "ups": 5979,
+     "title": "riemannHypothesisSolved",
+     "image": "https://i.redd.it/7313n4ui5y2i1.png",
+     "url": "https://redd.it/1y1udm4",
+     "ups": 3709,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "heDiscoveredCoding",
-     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
-     "url": "https://redd.it/1y7dg1q",
-     "ups": 15368,
+     "title": "jobMarketRightNow",
+     "image": "https://i.redd.it/xgtpa27mkz2i1.png",
+     "url": "https://redd.it/1y200xx",
+     "ups": 588,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "yetAnotherJsonCommentsJoke",
-     "image": "https://i.redd.it/ipspl4jtve3i1.png",
-     "url": "https://redd.it/1y3r8ws",
-     "ups": 479,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "aiProductivity",
-     "image": "https://i.redd.it/zclx20rsh34i1.png",
-     "url": "https://redd.it/1y6lqcs",
+     "title": "theNumberOfAiSlopAppsCloggingAppStoreIsTooDamnHigh",
+     "image": "https://i.redd.it/ivyre6s2xr3i1.png",
+     "url": "https://redd.it/1y59j8p",
      "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "Isaac Newton has the same question...",
-     "image": "https://i.redd.it/ls5nbfdwtg4i1.png",
-     "url": "https://redd.it/1y83pgv",
-     "ups": 806,
+     "title": "rewriteItInRustTitanicEdition",
+     "image": "https://i.redd.it/rhdgtrw8574i1.png",
+     "url": "https://redd.it/1y70278",
+     "ups": 1766,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "Every game sub",
+     "image": "https://i.redd.it/0d5l0sfy0l4i1.png",
+     "url": "https://redd.it/1y8jemk",
+     "ups": 0,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Yes, my selfish plan worked",
+     "image": "https://i.redd.it/uzw0to522l4i1.gif",
+     "url": "https://redd.it/1y8jk4u",
+     "ups": 84,
      "sub": "r/memes"
     },
     {
@@ -149,17 +156,10 @@
      "sub": "r/memes"
     },
     {
-     "title": "It was always the same",
-     "image": "https://i.redd.it/0egmffra0e4i1.png",
-     "url": "https://redd.it/1y7rakh",
-     "ups": 370,
-     "sub": "r/memes"
-    },
-    {
-     "title": "It WAS one time, though (OC creator)",
-     "image": "https://i.redd.it/uaz5aijuyg4i1.gif",
-     "url": "https://redd.it/1y848ik",
-     "ups": 9,
+     "title": "i think iv figured out  why we always find dinosaurs in theses funky positions",
+     "image": "https://i.redd.it/4qkvbsexq84i1.png",
+     "url": "https://redd.it/1y77f4b",
+     "ups": 111,
      "sub": "r/memes"
     },
     {
@@ -170,34 +170,18 @@
      "sub": "r/memes"
     },
     {
-     "title": "I lowkey feel bad for them",
-     "image": "https://i.redd.it/nn4c1qsnxe4i1.gif",
-     "url": "https://redd.it/1y7vp43",
-     "ups": 664,
+     "title": "Isaac Newton has the same question...",
+     "image": "https://i.redd.it/ls5nbfdwtg4i1.png",
+     "url": "https://redd.it/1y83pgv",
+     "ups": 806,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-29T18:11:07.688332+00:00",
+   "fetched_at": "2026-11-29T18:41:14.264758+00:00",
    "stale": false,
    "items": [
-    {
-     "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Man secretly records dates for AI",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/75f15cb115b2",
-     "likes": 0,
-     "image": ""
-    },
     {
      "kind": "Bluesky trend",
      "text": "Spain heads to snap election",
@@ -216,17 +200,25 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Hobbies women find attractive",
+     "text": "Trump renames AI \"Super Intelligence\"",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4eb8c8d4267a",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Bird photography",
+     "text": "Macy's Thanksgiving Day Parade",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Hobbies women find attractive",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
      "likes": 0,
      "image": ""
     },
@@ -240,17 +232,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Banned Nvidia chips reported in Shanghai",
+     "text": "Man secretly records dates for AI",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/75f15cb115b2",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Aaron Rodgers splits with Steelers",
+     "text": "Banned Nvidia chips reported in Shanghai",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2db7e6acf695",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
      "likes": 0,
      "image": ""
     },
@@ -264,6 +256,22 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "Earthquake off Manhattan Beach",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Trump family crypto token crash",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Trump's agenda after midterm elections",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b032580ca23d",
@@ -271,85 +279,77 @@
      "image": ""
     },
     {
-     "kind": "Bluesky trend",
-     "text": "MAGA group recruits for \"cold civil war\"",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5a65ab5c4ae3",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Babymakers",
-     "author": "Comic Strips",
-     "url": "https://sh.itjust.works/post/70672283",
-     "likes": 59,
-     "image": "https://lemmy.world/pictrs/image/f979f955-1b78-49d1-b72d-9c770c1c26b1.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Had a nap",
-     "author": "Lemmy Shitpost",
-     "url": "https://lemmy.world/post/55001035",
-     "likes": 106,
-     "image": "https://lemmy.world/pictrs/image/4a75f861-31f6-4213-8591-da92d9a0c4c3.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Stargate the zat gun! The kids love this one!",
-     "author": "Chevron 7",
-     "url": "https://lemmy.world/post/55002647",
-     "likes": 18,
-     "image": "https://lemmy.world/pictrs/image/16235646-5050-4eb6-85f3-810e7c4688de.png"
-    },
-    {
      "kind": "Lemmy post",
      "text": "Meanwhile in the USSR",
      "author": "History Memes",
      "url": "https://quokk.au/c/historymemes/p/1380767/meanwhile-in-the-ussr",
-     "likes": 11,
+     "likes": 27,
      "image": "https://lemmy.world/pictrs/image/8e47a407-74a2-420e-9c58-5c7f009d48cb.webp"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Stage, Dusk, Bracers (by Yuzuriha)",
+     "author": "MidriffMoe",
+     "url": "https://kbin.earth/m/midriffmoe@ani.social/t/3425902",
+     "likes": 16,
+     "image": "https://lemmy.world/pictrs/image/e427c2e8-ada6-44a7-9ec6-db1fc1abe045.webp"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Tens of thousands rally in Georgia to demand return to EU path",
+     "author": "Europe",
+     "url": "https://lemmy.world/post/55004200",
+     "likes": 7,
+     "image": "https://lemmy.world/pictrs/image/b9aff054-f845-4eac-a12e-c8459609e627.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Well, here goes......everything.",
+     "author": "Lemmy Shitpost",
+     "url": "https://lemmy.world/post/55003155",
+     "likes": 16,
+     "image": "https://lemmy.world/pictrs/image/cd131da0-cabb-45a6-84f7-8ffdb324364e.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-29T18:11:08.134378+00:00",
+   "fetched_at": "2026-11-29T18:41:14.928941+00:00",
    "stale": false,
    "items": [
     {
-     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
+     "text": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
      "source": "Programming joke"
     },
     {
-     "text": "The generation of random numbers is too important to be left to chance.",
+     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
      "source": "Programming joke"
     },
     {
-     "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
+     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
      "source": "Programming joke"
     },
     {
-     "text": "I'd tell you a joke about NAT but I would have to translate.",
+     "text": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
      "source": "Programming joke"
     },
     {
-     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
+     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
      "source": "Programming joke"
     },
     {
-     "text": "Eight bytes walk into a bar.\nThe bartender asks, \"Can I get you anything?\"\n\"Yeah,\" reply the bytes.\n\"Make us a double.\"",
+     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
      "source": "Programming joke"
     },
     {
-     "text": "A weasel walks into a bar. The bartender says, \"Wow, I've never served a weasel before. What can I get for you?\"\r\n\"Pop,\" goes the weasel.",
+     "text": "Coffee has a tough time at my house, every morning it gets mugged.",
      "source": "Dad joke"
     },
     {
-     "text": "Someone broke into my house last night and stole my limbo trophy. How low can you go?",
+     "text": "Why did the opera singer go sailing? They wanted to hit the high Cs.",
      "source": "Dad joke"
     },
     {
-     "text": "What do you call a crowd of chess players bragging about their wins in a hotel lobby? Chess nuts boasting in an open foyer.",
+     "text": "What did the digital clock say to the grandfather clock? Look, no hands!",
      "source": "Dad joke"
     }
    ]
