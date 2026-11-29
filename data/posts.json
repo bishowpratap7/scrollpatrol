@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T20:11:33.287810+00:00",
+ "generated_at": "2026-11-29T20:41:40.766092+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,56 +89,70 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-29T20:11:30.200266+00:00",
+   "fetched_at": "2026-11-29T20:41:36.211841+00:00",
    "stale": false,
    "items": [
     {
-     "title": "oOfOnePrimeChecker",
-     "image": "https://i.redd.it/dw8z1onwt73i1.png",
-     "url": "https://redd.it/1y2xogr",
-     "ups": 6380,
+     "title": "thanksWebSphere",
+     "image": "https://i.redd.it/oern6i93ki2i1.png",
+     "url": "https://redd.it/1y02ivk",
+     "ups": 496,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "newDevsBeLike",
-     "image": "https://i.redd.it/why2eporof2i1.png",
-     "url": "https://redd.it/1xzqgwe",
-     "ups": 2261,
+     "title": "fuckItWeBall",
+     "image": "https://i.redd.it/olciohqbhf3i1.png",
+     "url": "https://redd.it/1y3ug0u",
+     "ups": 194,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "approvedLgtm",
-     "image": "https://i.redd.it/e3qxiueyus3i1.png",
-     "url": "https://redd.it/1y5ehbi",
-     "ups": 560,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "semiJoinHasCommitmentIssues",
-     "image": "https://i.redd.it/im1qh0ihzx3i1.png",
-     "url": "https://redd.it/1y5yyvz",
+     "title": "aiProductivity",
+     "image": "https://i.redd.it/zclx20rsh34i1.png",
+     "url": "https://redd.it/1y6lqcs",
      "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "compilersHateThisOneTrick",
-     "image": "https://i.redd.it/jmm944uup73i1.png",
-     "url": "https://redd.it/1y2x5i2",
+     "title": "pythonSlow",
+     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
+     "url": "https://redd.it/1y2krvn",
+     "ups": 12097,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "riemannHypothesisSolved",
+     "image": "https://i.redd.it/7313n4ui5y2i1.png",
+     "url": "https://redd.it/1y1udm4",
+     "ups": 3710,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "dutchAiTranslatedJustFinishedAsHeJustCame",
+     "image": "https://i.redd.it/mihtmnz2fs2i1.png",
+     "url": "https://redd.it/1y16m3c",
+     "ups": 26,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "How it feels starting a show you swore you wouldn't get into",
+     "image": "https://i.redd.it/85bxihf03h4i1.png",
+     "url": "https://redd.it/1y84olb",
+     "ups": 143,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Yes, my selfish plan worked",
+     "image": "https://i.redd.it/uzw0to522l4i1.gif",
+     "url": "https://redd.it/1y8jk4u",
+     "ups": 1366,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Every game sub",
+     "image": "https://i.redd.it/0d5l0sfy0l4i1.png",
+     "url": "https://redd.it/1y8jemk",
      "ups": 0,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "rewriteItInRustTitanicEdition",
-     "image": "https://i.redd.it/rhdgtrw8574i1.png",
-     "url": "https://redd.it/1y70278",
-     "ups": 1791,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "It WAS one time, though (OC creator)",
-     "image": "https://i.redd.it/uaz5aijuyg4i1.gif",
-     "url": "https://redd.it/1y848ik",
-     "ups": 7,
      "sub": "r/memes"
     },
     {
@@ -156,30 +170,16 @@
      "sub": "r/memes"
     },
     {
-     "title": "Trying to manyfist it",
-     "image": "https://i.redd.it/e8vm3zeyac4i1.png",
-     "url": "https://redd.it/1y7k2xy",
-     "ups": 343,
-     "sub": "r/memes"
-    },
-    {
-     "title": "You either die a Chrome user or live long enough to install Firefox",
-     "image": "https://i.redd.it/yqoq0p9m7f4i1.png",
-     "url": "https://redd.it/1y7wygs",
-     "ups": 13706,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Kindred of my car.",
-     "image": "https://i.redd.it/zx9xylzxw54i1.gif",
-     "url": "https://redd.it/1y6u3ho",
-     "ups": 4334,
+     "title": "I lowkey feel bad for them",
+     "image": "https://i.redd.it/nn4c1qsnxe4i1.gif",
+     "url": "https://redd.it/1y7vp43",
+     "ups": 691,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-29T20:11:32.242565+00:00",
+   "fetched_at": "2026-11-29T20:41:39.737596+00:00",
    "stale": false,
    "items": [
     {
@@ -192,9 +192,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Rick Rubin's AI creativity comments",
+     "text": "Victoria holds state election",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b0d4a1e1ccd5",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
      "likes": 0,
      "image": ""
     },
@@ -208,49 +208,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Man secretly records dates for AI",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/75f15cb115b2",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Trump's agenda after midterm elections",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b032580ca23d",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Chiefs bench Harrison Butker",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0dfb22cc66a0",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
      "text": "Hobbies women find attractive",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Earthquake off Manhattan Beach",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "New Umineko anime announced",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d228cc18c924",
      "likes": 0,
      "image": ""
     },
@@ -264,6 +224,46 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "Man secretly records dates for AI",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/75f15cb115b2",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Rick Rubin's AI creativity comments",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b0d4a1e1ccd5",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Zelda: Ocarina of Time remake",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/62d26dc0b57e",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Thanksgiving storm knocks out power",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ce4371e3feb9",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Chiefs bench Harrison Butker",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0dfb22cc66a0",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Trump family crypto token crash",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
@@ -272,9 +272,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Van Hollen challenges Schumer",
+     "text": "Iran Starlink use allegations",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8cafa36f19d8",
      "likes": 0,
      "image": ""
     },
@@ -283,57 +283,57 @@
      "text": "Ralph (L) and Gary (R) sharing the box.",
      "author": "cats",
      "url": "https://lemmy.ca/post/74552498",
-     "likes": 17,
+     "likes": 44,
      "image": "https://lemmy.world/pictrs/image/c00f9d67-eea6-4d2d-b2db-55c58c99cd6c.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Surge in GTA 6 Malware Attacks as Gamers Fall for Fake PC Port Scams",
-     "author": "PC Gaming",
-     "url": "https://lemmy.ca/post/74551720",
-     "likes": 30,
-     "image": "https://lemmy.world/pictrs/image/78452ff3-a762-4b44-98b2-a4d9463e3d88.jpeg"
+     "text": "As long as no one goes to get someone to speak to me, I'm fine. Right?",
+     "author": "People Twitter",
+     "url": "https://sh.itjust.works/post/70681282",
+     "likes": 13,
+     "image": "https://lemmy.world/pictrs/image/c2229188-6713-493d-9537-98559f0d38ef.png"
     },
     {
      "kind": "Lemmy post",
-     "text": "DON'T DO IT!",
-     "author": "Lemmy Shitpost",
-     "url": "https://lemmy.world/post/55005741",
-     "likes": 94,
-     "image": "https://lemmy.world/pictrs/image/fab8152f-bcd4-44b7-9b4c-445fef118bef.jpeg"
+     "text": "The school gate in my village, Sudan",
+     "author": "pics",
+     "url": "https://sh.itjust.works/post/70681220",
+     "likes": 13,
+     "image": "https://lemmy.world/pictrs/image/f757b884-01e8-49a1-a7c5-37b458987069.jpeg"
     },
     {
      "kind": "Lemmy post",
      "text": "It\u2019s not just you: Durable goods are getting less reliable, from sputtering cars to glitching smart TVs",
      "author": "Technology",
      "url": "https://sh.itjust.works/post/70680003",
-     "likes": 13,
+     "likes": 35,
      "image": ""
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-29T20:11:32.775423+00:00",
+   "fetched_at": "2026-11-29T20:41:40.297000+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
+     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
      "source": "Programming joke"
     },
     {
-     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
+     "text": "// This line doesn't actually do anything, but the code stops working when I delete it.",
      "source": "Programming joke"
     },
     {
-     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
+     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
      "source": "Programming joke"
     },
     {
-     "text": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
+     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
      "source": "Programming joke"
     },
     {
-     "text": "Eight bytes walk into a bar.\nThe bartender asks, \"Can I get you anything?\"\n\"Yeah,\" reply the bytes.\n\"Make us a double.\"",
+     "text": "I'd tell you a joke about NAT but I would have to translate.",
      "source": "Programming joke"
     },
     {
@@ -341,15 +341,15 @@
      "source": "Programming joke"
     },
     {
-     "text": "What do you call a duck that gets all A's? A wise quacker.",
+     "text": "What do you call cheese by itself? Provolone.",
      "source": "Dad joke"
     },
     {
-     "text": "Why do ducks make great detectives? They always quack the case.",
+     "text": "A man is washing the car with his son. The son asks...... \"Dad, can\u2019t you just use a sponge?\"",
      "source": "Dad joke"
     },
     {
-     "text": "What do you call a girl between two posts? Annette.",
+     "text": "What did the ocean say to the shore? Nothing, it just waved.",
      "source": "Dad joke"
     }
    ]
