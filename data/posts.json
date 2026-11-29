@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T19:11:21.505935+00:00",
+ "generated_at": "2026-11-29T19:41:28.407560+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,21 +89,35 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-29T19:11:17.374186+00:00",
+   "fetched_at": "2026-11-29T19:41:23.633657+00:00",
    "stale": false,
    "items": [
     {
-     "title": "yetAnotherJsonCommentsJoke",
-     "image": "https://i.redd.it/ipspl4jtve3i1.png",
-     "url": "https://redd.it/1y3r8ws",
-     "ups": 479,
+     "title": "stateManagementOverseas",
+     "image": "https://i.redd.it/y7odlsm0dk2i1.png",
+     "url": "https://redd.it/1y089ix",
+     "ups": 273,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "thesePeopleAnnoyMe",
-     "image": "https://i.redd.it/6obc3sa54l3i1.png",
-     "url": "https://redd.it/1y4h7t0",
-     "ups": 0,
+     "title": "devAndProject",
+     "image": "https://i.redd.it/6necvnddcp3i1.png",
+     "url": "https://redd.it/1y507pk",
+     "ups": 7457,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "thanksWebSphere",
+     "image": "https://i.redd.it/oern6i93ki2i1.png",
+     "url": "https://redd.it/1y02ivk",
+     "ups": 496,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
+     "image": "https://i.redd.it/oc8vke7eel3i1.png",
+     "url": "https://redd.it/1y4ipsn",
+     "ups": 2803,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -114,52 +128,17 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "newDevsBeLike",
-     "image": "https://i.redd.it/why2eporof2i1.png",
-     "url": "https://redd.it/1xzqgwe",
-     "ups": 2262,
+     "title": "yetAnotherJsonCommentsJoke",
+     "image": "https://i.redd.it/ipspl4jtve3i1.png",
+     "url": "https://redd.it/1y3r8ws",
+     "ups": 479,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "stateManagementOverseas",
-     "image": "https://i.redd.it/y7odlsm0dk2i1.png",
-     "url": "https://redd.it/1y089ix",
-     "ups": 277,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "notASingleCommentInSight",
-     "image": "https://i.redd.it/eonkabnxch3i1.png",
-     "url": "https://redd.it/1y42vx2",
-     "ups": 369,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "i think iv figured out  why we always find dinosaurs in theses funky positions",
-     "image": "https://i.redd.it/4qkvbsexq84i1.png",
-     "url": "https://redd.it/1y77f4b",
-     "ups": 111,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Still waiting to play my Switch 2 for the first time",
-     "image": "https://i.redd.it/xvq2tf0ozf4i1.png",
-     "url": "https://redd.it/1y80bn5",
-     "ups": 43,
-     "sub": "r/memes"
-    },
-    {
-     "title": "I lowkey feel bad for them",
-     "image": "https://i.redd.it/nn4c1qsnxe4i1.gif",
-     "url": "https://redd.it/1y7vp43",
-     "ups": 664,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Isaac Newton has the same question...",
-     "image": "https://i.redd.it/ls5nbfdwtg4i1.png",
-     "url": "https://redd.it/1y83pgv",
-     "ups": 806,
+     "title": "Seems like 90% of child names in fiction are either Timmy or Jimmy.",
+     "image": "https://i.redd.it/94nnk5iow84i1.png",
+     "url": "https://redd.it/1y785vm",
+     "ups": 3992,
      "sub": "r/memes"
     },
     {
@@ -170,31 +149,44 @@
      "sub": "r/memes"
     },
     {
+     "title": "Every game sub",
+     "image": "https://i.redd.it/0d5l0sfy0l4i1.png",
+     "url": "https://redd.it/1y8jemk",
+     "ups": 0,
+     "sub": "r/memes"
+    },
+    {
      "title": "How it feels starting a show you swore you wouldn't get into",
      "image": "https://i.redd.it/85bxihf03h4i1.png",
      "url": "https://redd.it/1y84olb",
      "ups": 116,
      "sub": "r/memes"
+    },
+    {
+     "title": "Isaac Newton has the same question...",
+     "image": "https://i.redd.it/ls5nbfdwtg4i1.png",
+     "url": "https://redd.it/1y83pgv",
+     "ups": 806,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Who didn't cry for this?",
+     "image": "https://i.redd.it/6m0x2fter84i1.png",
+     "url": "https://redd.it/1y77gxl",
+     "ups": 2301,
+     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-29T19:11:20.037613+00:00",
+   "fetched_at": "2026-11-29T19:41:27.048182+00:00",
    "stale": false,
    "items": [
     {
      "kind": "Bluesky trend",
-     "text": "AI may threaten encryption",
+     "text": "Spain heads to snap election",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Trump's agenda after midterm elections",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b032580ca23d",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/248b96e13014",
      "likes": 0,
      "image": ""
     },
@@ -208,9 +200,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Chiefs bench Harrison Butker",
+     "text": "Trump family crypto token crash",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0dfb22cc66a0",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
      "likes": 0,
      "image": ""
     },
@@ -224,14 +216,6 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Man secretly records dates for AI",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/75f15cb115b2",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
      "text": "Hobbies women find attractive",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
@@ -240,17 +224,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump renames AI \"Super Intelligence\"",
+     "text": "Thanksgiving Day celebrations",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4eb8c8d4267a",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Aaron Rodgers splits with Steelers",
+     "text": "AI may threaten encryption",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2db7e6acf695",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
      "likes": 0,
      "image": ""
     },
@@ -259,6 +243,22 @@
      "text": "Nvidia reinstates Jensen Huang",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Earthquake off Manhattan Beach",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Macy's Thanksgiving Day Parade",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe",
      "likes": 0,
      "image": ""
     },
@@ -280,48 +280,52 @@
     },
     {
      "kind": "Lemmy post",
-     "text": "I think therefore I rule",
-     "author": "196",
-     "url": "https://fedia.io/m/onehundredninetysix@lemmy.blahaj.zone/t/4609982",
-     "likes": 35,
-     "image": "https://lemmy.world/pictrs/image/8a6aeb0d-dc86-4d41-b4d0-e3b3e7f9c877.png"
+     "text": "DON'T DO IT!",
+     "author": "Lemmy Shitpost",
+     "url": "https://lemmy.world/post/55005741",
+     "likes": 55,
+     "image": "https://lemmy.world/pictrs/image/fab8152f-bcd4-44b7-9b4c-445fef118bef.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Squirrel tax (OC)",
-     "author": "aww",
-     "url": "https://lemmy.world/post/55004481",
-     "likes": 29,
-     "image": "https://lemmy.world/pictrs/image/e6bd4ec2-79bf-4cb7-bc68-efde8d01e1de.jpeg"
+     "text": "I think therefore I rule",
+     "author": "196",
+     "url": "https://fedia.io/m/onehundredninetysix@lemmy.blahaj.zone/t/4609982",
+     "likes": 81,
+     "image": "https://lemmy.world/pictrs/image/8a6aeb0d-dc86-4d41-b4d0-e3b3e7f9c877.png"
     },
     {
      "kind": "Lemmy post",
      "text": "Network Effects",
      "author": "Comic Strips",
      "url": "https://discuss.tchncs.de/post/71650738",
-     "likes": 13,
+     "likes": 36,
      "image": "https://lemmy.world/pictrs/image/0b2c6053-9ff7-4f2e-b531-658b9e574d94.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Tens of thousands rally in Georgia to demand return to EU path",
-     "author": "Europe",
-     "url": "https://lemmy.world/post/55004200",
-     "likes": 27,
-     "image": "https://lemmy.world/pictrs/image/b9aff054-f845-4eac-a12e-c8459609e627.jpeg"
+     "text": "Squirrel tax (OC)",
+     "author": "aww",
+     "url": "https://lemmy.world/post/55004481",
+     "likes": 57,
+     "image": "https://lemmy.world/pictrs/image/e6bd4ec2-79bf-4cb7-bc68-efde8d01e1de.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-29T19:11:20.847171+00:00",
+   "fetched_at": "2026-11-29T19:41:27.842536+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
+     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
      "source": "Programming joke"
     },
     {
-     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
+     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
      "source": "Programming joke"
     },
     {
@@ -329,27 +333,23 @@
      "source": "Programming joke"
     },
     {
-     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
+     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
      "source": "Programming joke"
     },
     {
-     "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
+     "text": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
      "source": "Programming joke"
     },
     {
-     "text": "The generation of random numbers is too important to be left to chance.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "What concert costs only 45 cents? 50 cent featuring Nickelback.",
+     "text": "Did you know that protons have mass? I didn't even know they were catholic.",
      "source": "Dad joke"
     },
     {
-     "text": "I made a belt out of watches once... It was a waist of time.",
+     "text": "I finally bought the limited edition Thesaurus that I've always wanted. When I opened it, all the pages were blank.\r\nI have no words to describe how angry I am.",
      "source": "Dad joke"
     },
     {
-     "text": "A termite walks into a bar and asks \u201cIs the bar tender here?\u201d",
+     "text": "Why are skeletons so calm? Because nothing gets under their skin.",
      "source": "Dad joke"
     }
    ]
