@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T23:12:20.671948+00:00",
+ "generated_at": "2026-11-29T23:42:26.626490+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,63 +89,84 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-29T23:12:18.547249+00:00",
+   "fetched_at": "2026-11-29T23:42:24.155375+00:00",
    "stale": false,
    "items": [
     {
-     "title": "nonAIMeme",
-     "image": "https://i.redd.it/y1m4ytaqyx3i1.png",
-     "url": "https://redd.it/1y5ywa5",
-     "ups": 2243,
+     "title": "devAndProject",
+     "image": "https://i.redd.it/6necvnddcp3i1.png",
+     "url": "https://redd.it/1y507pk",
+     "ups": 7502,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "heDiscoveredCoding",
-     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
-     "url": "https://redd.it/1y7dg1q",
-     "ups": 15878,
+     "title": "iWantMyBrowserToBeAMemoryHog",
+     "image": "https://i.redd.it/kc0caqlcym3i1.png",
+     "url": "https://redd.it/1y4qogs",
+     "ups": 652,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "newDevsBeLike",
-     "image": "https://i.redd.it/why2eporof2i1.png",
-     "url": "https://redd.it/1xzqgwe",
-     "ups": 2265,
+     "title": "commentsInJson",
+     "image": "https://i.redd.it/qpbfr7yx6x2i1.png",
+     "url": "https://redd.it/1y1rd5z",
+     "ups": 5981,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
-     "image": "https://i.redd.it/oc8vke7eel3i1.png",
-     "url": "https://redd.it/1y4ipsn",
-     "ups": 2816,
+     "title": "getsBetterEveryHourIRefresh",
+     "image": "https://i.redd.it/sj3zl7x8wq3i1.png",
+     "url": "https://redd.it/1y557cw",
+     "ups": 8859,
      "sub": "r/ProgrammerHumor"
     },
     {
      "title": "stateManagementOverseas",
      "image": "https://i.redd.it/y7odlsm0dk2i1.png",
      "url": "https://redd.it/1y089ix",
-     "ups": 276,
+     "ups": 271,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "jobMarketRightNow",
-     "image": "https://i.redd.it/xgtpa27mkz2i1.png",
-     "url": "https://redd.it/1y200xx",
-     "ups": 593,
+     "title": "theNumberOfAiSlopAppsCloggingAppStoreIsTooDamnHigh",
+     "image": "https://i.redd.it/ivyre6s2xr3i1.png",
+     "url": "https://redd.it/1y59j8p",
+     "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "How it feels starting a show you swore you wouldn't get into",
-     "image": "https://i.redd.it/85bxihf03h4i1.png",
-     "url": "https://redd.it/1y84olb",
-     "ups": 178,
+     "title": "I lowkey feel bad for them",
+     "image": "https://i.redd.it/nn4c1qsnxe4i1.gif",
+     "url": "https://redd.it/1y7vp43",
+     "ups": 727,
      "sub": "r/memes"
     },
     {
-     "title": "Isaac Newton has the same question...",
-     "image": "https://i.redd.it/ls5nbfdwtg4i1.png",
-     "url": "https://redd.it/1y83pgv",
-     "ups": 909,
+     "title": "Gotta answer the bat signal",
+     "image": "https://i.redd.it/cub3b0a3cf4i1.png",
+     "url": "https://redd.it/1y7xi5f",
+     "ups": 202,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Now, it is brutal.",
+     "image": "https://i.redd.it/msntpo4g2m4i1.gif",
+     "url": "https://redd.it/1y8ok6o",
+     "ups": 1307,
+     "sub": "r/memes"
+    },
+    {
+     "title": "It was always the same",
+     "image": "https://i.redd.it/0egmffra0e4i1.png",
+     "url": "https://redd.it/1y7rakh",
+     "ups": 394,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Seems like 90% of child names in fiction are either Timmy or Jimmy.",
+     "image": "https://i.redd.it/94nnk5iow84i1.png",
+     "url": "https://redd.it/1y785vm",
+     "ups": 4025,
      "sub": "r/memes"
     },
     {
@@ -154,32 +175,11 @@
      "url": "https://redd.it/1y8p6e0",
      "ups": 0,
      "sub": "r/memes"
-    },
-    {
-     "title": "Unlocked a lot of memories",
-     "image": "https://i.redd.it/8ewqr988v74i1.gif",
-     "url": "https://redd.it/1y73il2",
-     "ups": 633,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Frollo is a very relatable villain; uncomfortably, yes, but relatable.",
-     "image": "https://i.redd.it/x6oimcqpzk4i1.png",
-     "url": "https://redd.it/1y8jkk4",
-     "ups": 128,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Trying to manyfist it",
-     "image": "https://i.redd.it/e8vm3zeyac4i1.png",
-     "url": "https://redd.it/1y7k2xy",
-     "ups": 344,
-     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-29T23:12:19.518238+00:00",
+   "fetched_at": "2026-11-29T23:42:25.117588+00:00",
    "stale": false,
    "items": [
     {
@@ -192,25 +192,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "AI may threaten encryption",
+     "text": "Van Hollen challenges Schumer",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Iran Starlink use allegations",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8cafa36f19d8",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Mike Love dies at 85",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2917eb4fd266",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
      "likes": 0,
      "image": ""
     },
@@ -224,7 +208,15 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Nvidia reinstates Jensen Huang",
+     "text": "Hobbies women find attractive",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Jensen Huang heads to Capitol Hill",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
      "likes": 0,
@@ -232,17 +224,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "GTA VI's Jason and Lucia",
+     "text": "Mike Love dies at 85",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Hobbies women find attractive",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2917eb4fd266",
      "likes": 0,
      "image": ""
     },
@@ -256,9 +240,33 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Rick Rubin's AI creativity comments",
+     "text": "Forbes publishes \"Dirty 30\" list",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b0d4a1e1ccd5",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/37aa362cc3be",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Hexed underperforms at box office",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2fcd468eb9db",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Macy's Thanksgiving Day Parade",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Iran Starlink use allegations",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8cafa36f19d8",
      "likes": 0,
      "image": ""
     },
@@ -271,57 +279,57 @@
      "image": ""
     },
     {
-     "kind": "Bluesky trend",
-     "text": "Van Hollen challenges Schumer",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
-     "likes": 0,
-     "image": ""
+     "kind": "Lemmy post",
+     "text": "Goodnight",
+     "author": "Comic Strips",
+     "url": "https://eviltoast.org/post/33901617",
+     "likes": 33,
+     "image": "https://lemmy.world/pictrs/image/36432369-bd84-437b-ae5a-e7401c148c8b.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Header and footer combined",
+     "author": "Microblog Memes",
+     "url": "https://eviltoast.org/post/33901511",
+     "likes": 28,
+     "image": "https://lemmy.world/pictrs/image/1db9d56a-c127-4528-a808-ed6cf865243c.webp"
     },
     {
      "kind": "Lemmy post",
      "text": "new workflow unlocked",
      "author": "Programmer Humor",
      "url": "https://toast.ooo/post/17818225",
-     "likes": 55,
+     "likes": 94,
      "image": "https://lemmy.world/pictrs/image/46047452-7923-4c73-ac0f-6473a56bed30.png"
     },
     {
      "kind": "Lemmy post",
-     "text": "I put a heat sink on a tiny usb drive for a dash cam.",
-     "author": "Dull Men's Club",
-     "url": "https://lemmy.world/post/55011908",
-     "likes": 42,
-     "image": "https://lemmy.world/pictrs/image/452e952f-91b5-40f8-a7ce-a0dfd02b6970.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Decided to try diagramming my homelab.",
-     "author": "Selfhosted",
-     "url": "https://lemmy.radio/post/16551387",
-     "likes": 24,
-     "image": "https://lemmy.world/pictrs/image/70837103-3f45-4c10-95c8-392e6650fc77.png"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Barley & chicken soup",
-     "author": "Cooking ",
-     "url": "https://lemmy.world/post/55012873",
-     "likes": 12,
-     "image": "https://lemmy.world/pictrs/image/4bd8b70c-1d95-4698-b796-f94f1d153a54.jpeg"
+     "text": "Young people look for AI-proof jobs as career uncertainty grows",
+     "author": "Australia",
+     "url": "https://aussie.zone/post/38888066",
+     "likes": 8,
+     "image": "https://lemmy.world/pictrs/image/dc35a261-f266-4372-9108-937dacd63ded.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-29T23:12:19.979679+00:00",
+   "fetched_at": "2026-11-29T23:42:25.929272+00:00",
    "stale": false,
    "items": [
     {
-     "text": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
+     "text": "// This line doesn't actually do anything, but the code stops working when I delete it.",
      "source": "Programming joke"
     },
     {
-     "text": "The generation of random numbers is too important to be left to chance.",
+     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "ASCII silly question, get a silly ANSI.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
      "source": "Programming joke"
     },
     {
@@ -329,27 +337,19 @@
      "source": "Programming joke"
     },
     {
-     "text": "I'd tell you a joke about NAT but I would have to translate.",
+     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
      "source": "Programming joke"
     },
     {
-     "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "What has a bed that you can\u2019t sleep in? A river.",
+     "text": "Why is Peter Pan always flying? Because he Neverlands.",
      "source": "Dad joke"
     },
     {
-     "text": "What do you call a dad that has fallen through the ice? A Popsicle.",
+     "text": "What has three letters and starts with gas? A Car.",
      "source": "Dad joke"
     },
     {
-     "text": "Where do you take someone who has been injured in a Peek-a-boo accident? To the I.C.U.",
+     "text": "The biggest knight at King Arthur's round table was Sir Cumference. He acquired his size from eating too much pi.",
      "source": "Dad joke"
     }
    ]
