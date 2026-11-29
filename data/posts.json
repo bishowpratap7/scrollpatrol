@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T04:37:36.305293+00:00",
+ "generated_at": "2026-11-29T05:07:41.519892+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,9 +89,37 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-29T04:37:33.476217+00:00",
+   "fetched_at": "2026-11-29T05:07:38.747572+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "iWantMyBrowserToBeAMemoryHog",
+     "image": "https://i.redd.it/kc0caqlcym3i1.png",
+     "url": "https://redd.it/1y4qogs",
+     "ups": 633,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "thesePeopleAnnoyMe",
+     "image": "https://i.redd.it/6obc3sa54l3i1.png",
+     "url": "https://redd.it/1y4h7t0",
+     "ups": 0,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "whenTheBottomSheetAndTheBugReportBothNeedToExpand",
+     "image": "https://i.redd.it/m4xn2pgrm34i1.png",
+     "url": "https://redd.it/1y6m8ms",
+     "ups": 8,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "aiProductivity",
+     "image": "https://i.redd.it/zclx20rsh34i1.png",
+     "url": "https://redd.it/1y6lqcs",
+     "ups": 0,
+     "sub": "r/ProgrammerHumor"
+    },
     {
      "title": "justYourNormalJavaDeveloper",
      "image": "https://i.redd.it/c06objophe2i1.gif",
@@ -100,66 +128,38 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "heDiscoveredCoding",
-     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
-     "url": "https://redd.it/1y7dg1q",
-     "ups": 13711,
+     "title": "nothingIsMorePermanentThanATemporaryFix",
+     "image": "https://i.redd.it/unfdlds1sr3i1.png",
+     "url": "https://redd.it/1y58vju",
+     "ups": 1667,
      "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "yetAnotherJsonCommentsJoke",
-     "image": "https://i.redd.it/ipspl4jtve3i1.png",
-     "url": "https://redd.it/1y3r8ws",
-     "ups": 472,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "theNumberOfAiSlopAppsCloggingAppStoreIsTooDamnHigh",
-     "image": "https://i.redd.it/ivyre6s2xr3i1.png",
-     "url": "https://redd.it/1y59j8p",
-     "ups": 0,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "ninetyNineBottlesofBugs",
-     "image": "https://i.redd.it/dtrsows5ek2i1.png",
-     "url": "https://redd.it/1y08eoq",
-     "ups": 630,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "jobMarketRightNow",
-     "image": "https://i.redd.it/xgtpa27mkz2i1.png",
-     "url": "https://redd.it/1y200xx",
-     "ups": 590,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "It was always the same",
-     "image": "https://i.redd.it/0egmffra0e4i1.png",
-     "url": "https://redd.it/1y7rakh",
-     "ups": 240,
-     "sub": "r/memes"
-    },
-    {
-     "title": "How far they have fallen. I miss the old days",
-     "image": "https://i.redd.it/j8v39t4ak14i1.png",
-     "url": "https://redd.it/1y6enun",
-     "ups": 2013,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Seems like 90% of child names in fiction are either Timmy or Jimmy.",
-     "image": "https://i.redd.it/94nnk5iow84i1.png",
-     "url": "https://redd.it/1y785vm",
-     "ups": 3725,
-     "sub": "r/memes"
     },
     {
      "title": "Gotta answer the bat signal",
      "image": "https://i.redd.it/cub3b0a3cf4i1.png",
      "url": "https://redd.it/1y7xi5f",
      "ups": 132,
+     "sub": "r/memes"
+    },
+    {
+     "title": "How it feels starting a show you swore you wouldn't get into",
+     "image": "https://i.redd.it/85bxihf03h4i1.png",
+     "url": "https://redd.it/1y84olb",
+     "ups": 2,
+     "sub": "r/memes"
+    },
+    {
+     "title": "You either die a Chrome user or live long enough to install Firefox",
+     "image": "https://i.redd.it/yqoq0p9m7f4i1.png",
+     "url": "https://redd.it/1y7wygs",
+     "ups": 5328,
+     "sub": "r/memes"
+    },
+    {
+     "title": "I fear I've made peak...",
+     "image": "https://i.redd.it/if146z0w834i1.png",
+     "url": "https://redd.it/1y6kuv7",
+     "ups": 476,
      "sub": "r/memes"
     },
     {
@@ -170,39 +170,39 @@
      "sub": "r/memes"
     },
     {
-     "title": "Screwed the pooch",
-     "image": "https://i.redd.it/1z293322s74i1.png",
-     "url": "https://redd.it/1y7348f",
-     "ups": 54,
-     "sub": "r/memes"
+     "title": "Already sick of AI",
+     "image": "https://i.redd.it/iafbl5suzc4i1.png",
+     "url": "https://redd.it/1y7mn11",
+     "ups": 3033,
+     "sub": "r/dankmemes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-29T04:37:35.054142+00:00",
+   "fetched_at": "2026-11-29T05:07:40.301324+00:00",
    "stale": false,
    "items": [
+    {
+     "kind": "Bluesky trend",
+     "text": "Mike Love dies at 85",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2917eb4fd266",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Big Ten title game scenarios",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a72b46ebad0",
+     "likes": 0,
+     "image": ""
+    },
     {
      "kind": "Bluesky trend",
      "text": "Alabama vs. Auburn",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/96e9b3e37c5c",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Hobbies women find attractive",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Victoria holds state election",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
      "likes": 0,
      "image": ""
     },
@@ -224,41 +224,41 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Anthropic's Claude AI outage and use",
+     "text": "Victoria holds state election",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c908fd3ad78d",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Wolqotd royal lineage prompt",
+     "text": "Hobbies women find attractive",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6bd8e7fc9e70",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Disney's Hexed hits theaters",
+     "text": "Alanis Morissette uses ChatGPT for parenting",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2fcd468eb9db",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4e8d6503bc2f",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Blade Runner 2099 series premiere",
+     "text": "Thanksgiving Day celebrations",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/40b3fbb40d6b",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "American Airlines jets clip wings",
+     "text": "GTA VI's Jason and Lucia",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4bcf51aa364",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
      "likes": 0,
      "image": ""
     },
@@ -272,64 +272,68 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
+     "text": "Musk's USAID cuts and child deaths",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/68567f362007",
      "likes": 0,
      "image": ""
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Leo",
+     "author": "cats",
+     "url": "https://piefed.jeena.net/c/cats@sh.itjust.works/p/479237/leo",
+     "likes": 19,
+     "image": "https://lemmy.world/pictrs/image/af570408-89fc-484b-85ad-d8a294d6fc27.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Just plugged in my cat.",
+     "author": "Lemmy Shitpost",
+     "url": "https://sh.itjust.works/post/70646291",
+     "likes": 8,
+     "image": "https://lemmy.world/pictrs/image/75f0a2bb-0170-48e0-ad84-424b924ef709.jpeg"
     },
     {
      "kind": "Lemmy post",
      "text": "In this house, Dratini is a hero!",
      "author": "Lemmy Shitpost",
      "url": "https://lemmy.world/post/54978186",
-     "likes": 66,
+     "likes": 94,
      "image": "https://lemmy.world/pictrs/image/b2995d6a-910c-4112-9840-c7e2adcc0bed.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "666",
-     "author": "Lemmy Shitpost",
-     "url": "https://lemmy.world/post/54977681",
-     "likes": 187,
-     "image": "https://lemmy.world/pictrs/image/3adb2905-35a2-42b7-9b8e-b7a713614175.png"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Decent Importance",
-     "author": "Art Share\ud83c\udfa8",
-     "url": "https://lemmy.world/post/54978102",
-     "likes": 24,
-     "image": "https://lemmy.world/pictrs/image/64b0d7c6-6a5e-4e00-a852-02258e227a98.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "A\u0338\u035d\u0357\u0310\u034a\u0312\u0350\u0303\u0302\u034c\u0313\u0341\u033e\u0346\u033d\u0309\u0301\u0314\u032d\u0316\u032b\u032a\u0353\u0323\u0324\u0339\u033b\u0332\u0354\u032d\u035cC\u0338\u030e\u035d\u033f\u031b\u0308\u0344\u0352\u0306\u0358\u035d\u0351\u0360\u034e\u0331\u032f\u0333\u0318\u031e\u0318\u034e\u0322\u032eO\u0334\u0314\u031a\u035d\u030a\u031a\u0360\u030a\u030d\u0357\u033b\u032f\u0356\u0331\u0329G\u0335\u0315\u0358\u0333\u0356\u034d\u0349\u0347\u0317\u0324\u0332\u0359\u032b\u0359\u0317\u034d\u0331\u0339\u0356\u0321\u0331\u032c\u032c\u0326",
-     "author": "NonCredibleDefense",
-     "url": "https://lemmy.world/post/54978106",
-     "likes": 22,
-     "image": "https://lemmy.world/pictrs/image/4e7b5376-09d3-451e-9460-4ba2603fff4f.jpeg"
+     "text": "Rainy night, south London, UK",
+     "author": "Photography",
+     "url": "https://sh.itjust.works/post/70645942",
+     "likes": 13,
+     "image": "https://lemmy.world/pictrs/image/7411521e-206c-4399-a125-98bd4402f591.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-29T04:37:35.673442+00:00",
+   "fetched_at": "2026-11-29T05:07:40.932999+00:00",
    "stale": false,
    "items": [
     {
-     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
+     "text": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
      "source": "Programming joke"
     },
     {
-     "text": "The generation of random numbers is too important to be left to chance.",
+     "text": "Have a great weekend!\nI hope your code behaves the same on Monday as it did on Friday.",
      "source": "Programming joke"
     },
     {
-     "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
+     "text": "// This line doesn't actually do anything, but the code stops working when I delete it.",
      "source": "Programming joke"
     },
     {
-     "text": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
+     "text": "Debugging: Removing the needles from the haystack.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
      "source": "Programming joke"
     },
     {
@@ -337,28 +341,24 @@
      "source": "Programming joke"
     },
     {
-     "text": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "What do you call an Argentinian with a rubber toe? Roberto",
+     "text": "I adopted my dog from a blacksmith. As soon as we got home he made a bolt for the door.",
      "source": "Dad joke"
     },
     {
-     "text": "How come the stadium got hot after the game? Because all of the fans left.",
+     "text": "Two fish are in a tank, one turns to the other and says, \"how do you drive this thing?\"",
      "source": "Dad joke"
     },
     {
-     "text": "Where did you learn to make ice cream? Sunday school.",
+     "text": "Conjunctivitis.com \u2013 now that\u2019s a site for sore eyes.",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "Booked for excessive virality. No bail.",
-  "meme_stash": "Contraband humor, seized hourly.",
-  "elsewhere": "Witness reports from across the social streets.",
-  "interrogation": "We asked the jokes nicely. They confessed."
+  "most_wanted": "Caught red-handed farming engagement.",
+  "meme_stash": "The stash grows. Nobody snitches.",
+  "elsewhere": "They post there. The party, however, is on X.",
+  "interrogation": "No dad joke survives interrogation."
  }
 }
