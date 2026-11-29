@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T06:37:58.386048+00:00",
+ "generated_at": "2026-11-29T07:08:04.033069+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,35 +89,14 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-29T06:37:55.462111+00:00",
+   "fetched_at": "2026-11-29T07:08:01.134868+00:00",
    "stale": false,
    "items": [
     {
-     "title": "whenTheBottomSheetAndTheBugReportBothNeedToExpand",
-     "image": "https://i.redd.it/m4xn2pgrm34i1.png",
-     "url": "https://redd.it/1y6m8ms",
-     "ups": 7,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "inheritanceInCobol",
-     "image": "https://i.redd.it/g9w6fbzoqd4i1.png",
-     "url": "https://redd.it/1y7q0tq",
-     "ups": 11673,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "thesePeopleAnnoyMe",
-     "image": "https://i.redd.it/6obc3sa54l3i1.png",
-     "url": "https://redd.it/1y4h7t0",
-     "ups": 0,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "toShellOrNotToShell",
-     "image": "https://i.redd.it/b9vil1p6t44i1.png",
-     "url": "https://redd.it/1y6q0yt",
-     "ups": 1243,
+     "title": "pythonSlow",
+     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
+     "url": "https://redd.it/1y2krvn",
+     "ups": 12059,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -128,31 +107,52 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "interestingTimes",
-     "image": "https://i.redd.it/6s2ekr7mut2i1.png",
-     "url": "https://redd.it/1y1dz0b",
-     "ups": 3854,
+     "title": "devAndProject",
+     "image": "https://i.redd.it/6necvnddcp3i1.png",
+     "url": "https://redd.it/1y507pk",
+     "ups": 7352,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "Who didn't cry for this?",
-     "image": "https://i.redd.it/6m0x2fter84i1.png",
-     "url": "https://redd.it/1y77gxl",
-     "ups": 2124,
-     "sub": "r/memes"
+     "title": "commentsInJson",
+     "image": "https://i.redd.it/qpbfr7yx6x2i1.png",
+     "url": "https://redd.it/1y1rd5z",
+     "ups": 5977,
+     "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "Still waiting to play my Switch 2 for the first time",
-     "image": "https://i.redd.it/xvq2tf0ozf4i1.png",
-     "url": "https://redd.it/1y80bn5",
-     "ups": 37,
-     "sub": "r/memes"
+     "title": "whenTheBottomSheetAndTheBugReportBothNeedToExpand",
+     "image": "https://i.redd.it/m4xn2pgrm34i1.png",
+     "url": "https://redd.it/1y6m8ms",
+     "ups": 7,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "theNumberOfAiSlopAppsCloggingAppStoreIsTooDamnHigh",
+     "image": "https://i.redd.it/ivyre6s2xr3i1.png",
+     "url": "https://redd.it/1y59j8p",
+     "ups": 0,
+     "sub": "r/ProgrammerHumor"
     },
     {
      "title": "Gotta answer the bat signal",
      "image": "https://i.redd.it/cub3b0a3cf4i1.png",
      "url": "https://redd.it/1y7xi5f",
      "ups": 138,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Built for off-road conditions btw",
+     "image": "https://i.redd.it/w143269g4e4i1.gif",
+     "url": "https://redd.it/1y7rtu6",
+     "ups": 227,
+     "sub": "r/memes"
+    },
+    {
+     "title": "I mean... It's only a matter of time right?",
+     "image": "https://i.redd.it/qz9c7p9g914i1.png",
+     "url": "https://redd.it/1y6dh1d",
+     "ups": 2315,
      "sub": "r/memes"
     },
     {
@@ -163,23 +163,23 @@
      "sub": "r/memes"
     },
     {
-     "title": "PT Cruiser",
-     "image": "https://i.redd.it/15fx59hjk64i1.png",
-     "url": "https://redd.it/1y6x7ea",
-     "ups": 266,
+     "title": "Everything's either too expensive or doesn't interest me",
+     "image": "https://i.redd.it/r27m3023hg4i1.gif",
+     "url": "https://redd.it/1y82c2f",
+     "ups": 22,
      "sub": "r/memes"
     },
     {
-     "title": "It was always the same",
-     "image": "https://i.redd.it/0egmffra0e4i1.png",
-     "url": "https://redd.it/1y7rakh",
-     "ups": 236,
+     "title": "I lowkey feel bad for them",
+     "image": "https://i.redd.it/nn4c1qsnxe4i1.gif",
+     "url": "https://redd.it/1y7vp43",
+     "ups": 262,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-29T06:37:57.070513+00:00",
+   "fetched_at": "2026-11-29T07:08:02.691121+00:00",
    "stale": false,
    "items": [
     {
@@ -187,14 +187,6 @@
      "text": "Mike Love dies at 85",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2917eb4fd266",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Earthquake off Manhattan Beach",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
      "likes": 0,
      "image": ""
     },
@@ -208,6 +200,14 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "Trump family crypto token crash",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Hobbies women find attractive",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
@@ -216,25 +216,25 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump renames AI \"Super Intelligence\"",
+     "text": "Earthquake off Manhattan Beach",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4eb8c8d4267a",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Ohio State vs. Michigan",
+     "text": "Thanksgiving Day celebrations",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fefc92426496",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Macy's Thanksgiving Day Parade",
+     "text": "Boreen daily trivia scores",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6d6ef12d751f",
      "likes": 0,
      "image": ""
     },
@@ -248,88 +248,88 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Nvidia reinstates Jensen Huang",
+     "text": "Bird photography",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Banned Nvidia chips reported in Shanghai",
+     "text": "Ohio State vs. Michigan",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fefc92426496",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Iran Starlink use allegations",
+     "text": "Netanyahu offers Eisenkot rotation deal",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8cafa36f19d8",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8afc6d1e25ea",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
+     "text": "Taiwan holds local elections",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/405dba0e2d75",
      "likes": 0,
      "image": ""
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Found this on Bluesky, but can't find a decent news story about it. So this screenshot will have to do. Link to post in description.",
+     "author": "World News",
+     "url": "https://lemmy.world/post/54981465",
+     "likes": 27,
+     "image": "https://lemmy.world/pictrs/image/f5bb74e8-4a7e-463e-9d28-0db16971352c.png"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport",
+     "author": "World News",
+     "url": "https://toast.ooo/post/17792828",
+     "likes": 6,
+     "image": "https://lemmy.world/pictrs/image/b395d231-c377-4afd-8dc1-9149c58d62eb.jpeg"
     },
     {
      "kind": "Lemmy post",
      "text": "Anon is a lightbulb expert",
      "author": "Greentext",
      "url": "https://sh.itjust.works/post/70647302",
-     "likes": 47,
+     "likes": 65,
      "image": "https://lemmy.world/pictrs/image/9f3cda5b-8c89-4a18-ba9d-7ccf35c23bed.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Me_irl",
-     "author": "me_irl",
-     "url": "https://piefed.blahaj.zone/c/me_irl@lemmy.world/p/1090638/me-irl",
-     "likes": 23,
-     "image": "https://lemmy.world/pictrs/image/8195ff8c-590f-416d-abee-5e2c8cc027b5.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "The irony is lost on them",
-     "author": "Memes",
-     "url": "https://lemmy.ml/post/55878601",
-     "likes": 17,
-     "image": "https://lemmy.world/pictrs/image/07d6a213-533d-4bc1-81e7-d342b47ee7e7.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Agreed",
-     "author": "Microblog Memes",
-     "url": "https://lemmy.dbzer0.com/post/79102516",
-     "likes": 86,
-     "image": "https://lemmy.world/pictrs/image/9fd5c46f-8e5f-47f8-8d57-3bf59e3ff21b.webp"
+     "text": "You can watch the entirety of Santa Claus Conquers the Martians from its Wikipedia page.",
+     "author": "Movies",
+     "url": "https://lemmy.world/post/54982054",
+     "likes": 6,
+     "image": "https://lemmy.world/pictrs/image/507f6222-45b3-460b-9161-da5cbad170ec.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-29T06:37:57.830820+00:00",
+   "fetched_at": "2026-11-29T07:08:03.476368+00:00",
    "stale": false,
    "items": [
     {
-     "text": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
+     "text": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
      "source": "Programming joke"
     },
     {
-     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
+     "text": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
      "source": "Programming joke"
     },
     {
-     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
+     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
      "source": "Programming joke"
     },
     {
-     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
+     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
      "source": "Programming joke"
     },
     {
@@ -337,28 +337,28 @@
      "source": "Programming joke"
     },
     {
-     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
+     "text": "I'd tell you a joke about NAT but I would have to translate.",
      "source": "Programming joke"
     },
     {
-     "text": "I've got a joke about vegetables for you... but it's a bit corny.",
+     "text": "What\u2019s E.T. short for? He\u2019s only got little legs.",
      "source": "Dad joke"
     },
     {
-     "text": "Why did Mozart kill all his chickens?\r\nBecause when he asked them who the best composer was, they'd all say \"Bach bach bach!\"\r\n",
+     "text": "Why did the kid cross the playground? To get to the other slide.",
      "source": "Dad joke"
     },
     {
-     "text": "Did you hear about the guy who invented Lifesavers? They say he made a mint.",
+     "text": "The urge to sing the Lion King song is just a whim away.",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "All suspects are trending until proven funny.",
-  "meme_stash": "Evidence bags full of memes. Again.",
-  "elsewhere": "Other platforms are talking. We listen so you don't have to.",
-  "interrogation": "Under the lamp, every joke talks."
+  "most_wanted": "Booked for excessive virality. No bail.",
+  "meme_stash": "Contraband humor, seized hourly.",
+  "elsewhere": "Witness reports from across the social streets.",
+  "interrogation": "We asked the jokes nicely. They confessed."
  }
 }
