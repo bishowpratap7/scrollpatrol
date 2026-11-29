@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T08:08:29.482093+00:00",
+ "generated_at": "2026-11-29T08:38:34.929812+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,35 +89,35 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-29T08:08:25.855734+00:00",
+   "fetched_at": "2026-11-29T08:38:31.460353+00:00",
    "stale": false,
    "items": [
     {
-     "title": "theNumberOfAiSlopAppsCloggingAppStoreIsTooDamnHigh",
-     "image": "https://i.redd.it/ivyre6s2xr3i1.png",
-     "url": "https://redd.it/1y59j8p",
-     "ups": 0,
+     "title": "approvedLgtm",
+     "image": "https://i.redd.it/e3qxiueyus3i1.png",
+     "url": "https://redd.it/1y5ehbi",
+     "ups": 554,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "jobMarketRightNow",
-     "image": "https://i.redd.it/xgtpa27mkz2i1.png",
-     "url": "https://redd.it/1y200xx",
-     "ups": 591,
+     "title": "pythonSlow",
+     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
+     "url": "https://redd.it/1y2krvn",
+     "ups": 12078,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "versionControl",
-     "image": "https://i.redd.it/8oyh0yrg144i1.png",
-     "url": "https://redd.it/1y6nka4",
-     "ups": 1426,
+     "title": "itIsWithGreatPleasureToAnnounceMyFirstCommit",
+     "image": "https://i.redd.it/pxb629pb9o2i1.gif",
+     "url": "https://redd.it/1y0qxvd",
+     "ups": 519,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "dutchAiTranslatedJustFinishedAsHeJustCame",
-     "image": "https://i.redd.it/mihtmnz2fs2i1.png",
-     "url": "https://redd.it/1y16m3c",
-     "ups": 21,
+     "title": "technicallyCorrect",
+     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
+     "url": "https://redd.it/1y5vntt",
+     "ups": 1413,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -128,10 +128,10 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "thanksWebSphere",
-     "image": "https://i.redd.it/oern6i93ki2i1.png",
-     "url": "https://redd.it/1y02ivk",
-     "ups": 498,
+     "title": "nothingIsMorePermanentThanATemporaryFix",
+     "image": "https://i.redd.it/unfdlds1sr3i1.png",
+     "url": "https://redd.it/1y58vju",
+     "ups": 1685,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -142,31 +142,24 @@
      "sub": "r/memes"
     },
     {
-     "title": "It WAS one time, though (OC creator)",
-     "image": "https://i.redd.it/uaz5aijuyg4i1.gif",
-     "url": "https://redd.it/1y848ik",
-     "ups": 3,
+     "title": "i think iv figured out  why we always find dinosaurs in theses funky positions",
+     "image": "https://i.redd.it/4qkvbsexq84i1.png",
+     "url": "https://redd.it/1y77f4b",
+     "ups": 108,
      "sub": "r/memes"
     },
     {
-     "title": "How it feels starting a show you swore you wouldn't get into",
-     "image": "https://i.redd.it/85bxihf03h4i1.png",
-     "url": "https://redd.it/1y84olb",
-     "ups": 14,
+     "title": "Everything's either too expensive or doesn't interest me",
+     "image": "https://i.redd.it/r27m3023hg4i1.gif",
+     "url": "https://redd.it/1y82c2f",
+     "ups": 39,
      "sub": "r/memes"
     },
     {
-     "title": "Trying to manyfist it",
-     "image": "https://i.redd.it/e8vm3zeyac4i1.png",
-     "url": "https://redd.it/1y7k2xy",
-     "ups": 295,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Still waiting to play my Switch 2 for the first time",
-     "image": "https://i.redd.it/xvq2tf0ozf4i1.png",
-     "url": "https://redd.it/1y80bn5",
-     "ups": 40,
+     "title": "You either die a Chrome user or live long enough to install Firefox",
+     "image": "https://i.redd.it/yqoq0p9m7f4i1.png",
+     "url": "https://redd.it/1y7wygs",
+     "ups": 7710,
      "sub": "r/memes"
     },
     {
@@ -175,13 +168,28 @@
      "url": "https://redd.it/1y6dh1d",
      "ups": 2317,
      "sub": "r/memes"
+    },
+    {
+     "title": "Unlocked a lot of memories",
+     "image": "https://i.redd.it/8ewqr988v74i1.gif",
+     "url": "https://redd.it/1y73il2",
+     "ups": 607,
+     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-29T08:08:28.319407+00:00",
+   "fetched_at": "2026-11-29T08:38:33.898031+00:00",
    "stale": false,
    "items": [
+    {
+     "kind": "Bluesky trend",
+     "text": "Spain heads to snap election",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/248b96e13014",
+     "likes": 0,
+     "image": ""
+    },
     {
      "kind": "Bluesky trend",
      "text": "Mike Love dies at 85",
@@ -200,17 +208,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
+     "text": "Victoria holds state election",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Victoria holds state election",
+     "text": "Earthquake off Manhattan Beach",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
      "likes": 0,
      "image": ""
     },
@@ -224,30 +232,6 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Macy's Thanksgiving Day Parade",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Anthropic's Claude AI outage and use",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c908fd3ad78d",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Banned Nvidia chips reported in Shanghai",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
      "text": "Thanksgiving Day celebrations",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
@@ -256,9 +240,33 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Alabama vs. Auburn",
+     "text": "Regulators shut United Fidelity Bank",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/96e9b3e37c5c",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cccc09d932b3",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Bird photography",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "\"Define cinema with a photo\" trend",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/062b0da2c4f0",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Trump's agenda after midterm elections",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b032580ca23d",
      "likes": 0,
      "image": ""
     },
@@ -271,85 +279,77 @@
      "image": ""
     },
     {
-     "kind": "Bluesky trend",
-     "text": "Ukraine claims Libya warship sinking",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6e83a5924f0d",
-     "likes": 0,
-     "image": ""
+     "kind": "Lemmy post",
+     "text": "Total russian combat losses in Ukraine as of November 29, 2026",
+     "author": "Ukraine",
+     "url": "https://lemmy.world/post/54984426",
+     "likes": 11,
+     "image": "https://lemmy.world/pictrs/image/f0075c55-a9d8-4c81-b49d-6ba8df949c75.webp"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Woolwich London (with fox)",
+     "author": "The Night Feeling",
+     "url": "https://sh.itjust.works/post/70651248",
+     "likes": 11,
+     "image": "https://lemmy.world/pictrs/image/b6dea99b-d4b9-4c3c-b623-025272e51a24.jpeg"
     },
     {
      "kind": "Lemmy post",
      "text": "Announcing the Cozyverse!",
      "author": "Community Promo",
      "url": "https://cozyver.se/c/communitypromo/p/126398/announcing-the-cozyverse",
-     "likes": 18,
-     "image": ""
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Miranda - The Tempest by John William Waterhouse (1916)",
-     "author": "Traditional Art",
-     "url": "https://lemmy.world/post/54983476",
-     "likes": 15,
-     "image": "https://lemmy.world/pictrs/image/1af279a6-f2b8-4aba-9562-83aeeb9f26e5.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "London Eye from St James' Park [oc]",
-     "author": "The Night Feeling",
-     "url": "https://sopuli.xyz/post/55235384",
      "likes": 23,
-     "image": "https://lemmy.world/pictrs/image/c3094c99-39df-4e93-8343-f53cda09e210.webp"
+     "image": ""
     },
     {
      "kind": "Lemmy post",
-     "text": "EU adds founder of neo-Nazi group 'The Base' to terrorism sanctions list",
-     "author": "worldnews",
-     "url": "https://sh.itjust.works/post/70650107",
-     "likes": 14,
-     "image": ""
+     "text": "Palermo",
+     "author": "The Night Feeling",
+     "url": "https://sh.itjust.works/post/70651352",
+     "likes": 9,
+     "image": "https://lemmy.world/pictrs/image/865f5253-e788-4187-a54d-821289045bb8.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-29T08:08:29.076218+00:00",
+   "fetched_at": "2026-11-29T08:38:34.503322+00:00",
    "stale": false,
    "items": [
-    {
-     "text": "The generation of random numbers is too important to be left to chance.",
-     "source": "Programming joke"
-    },
     {
      "text": "ASCII silly question, get a silly ANSI.",
      "source": "Programming joke"
     },
     {
-     "text": "Eight bytes walk into a bar.\nThe bartender asks, \"Can I get you anything?\"\n\"Yeah,\" reply the bytes.\n\"Make us a double.\"",
+     "text": "I'd tell you a joke about NAT but I would have to translate.",
      "source": "Programming joke"
     },
     {
-     "text": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
+     "text": "Debugging: Removing the needles from the haystack.",
      "source": "Programming joke"
     },
     {
-     "text": "I've got a really good UDP joke to tell you but I don\u2019t know if you'll get it.",
+     "text": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
      "source": "Programming joke"
     },
     {
-     "text": "Knock knock.\nWho's there?\nRecursion.\nRecursion who?\nKnock knock.",
+     "text": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
      "source": "Programming joke"
     },
     {
-     "text": "It was so cold yesterday my computer froze. My own fault though, I left too many windows open.",
+     "text": "The generation of random numbers is too important to be left to chance.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Why do nurses carry around red crayons? Sometimes they need to draw blood.",
      "source": "Dad joke"
     },
     {
-     "text": "Why don't skeletons ride roller coasters? They don't have the stomach for it.",
+     "text": "Don't buy flowers at a monastery. Because only you can prevent florist friars.",
      "source": "Dad joke"
     },
     {
-     "text": "My boss told me to have a good day. So I went home...",
+     "text": "Dad I\u2019m hungry\u2019 \u2026 \u2018Hi hungry I\u2019m dad",
      "source": "Dad joke"
     }
    ]
