@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T22:42:15.646085+00:00",
+ "generated_at": "2026-11-29T23:12:20.671948+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,9 +89,16 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-29T22:42:13.447783+00:00",
+   "fetched_at": "2026-11-29T23:12:18.547249+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "nonAIMeme",
+     "image": "https://i.redd.it/y1m4ytaqyx3i1.png",
+     "url": "https://redd.it/1y5ywa5",
+     "ups": 2243,
+     "sub": "r/ProgrammerHumor"
+    },
     {
      "title": "heDiscoveredCoding",
      "image": "https://i.redd.it/gzapu4hvaa4i1.png",
@@ -100,53 +107,32 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "compilersHateThisOneTrick",
-     "image": "https://i.redd.it/jmm944uup73i1.png",
-     "url": "https://redd.it/1y2x5i2",
-     "ups": 0,
+     "title": "newDevsBeLike",
+     "image": "https://i.redd.it/why2eporof2i1.png",
+     "url": "https://redd.it/1xzqgwe",
+     "ups": 2265,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "approvedLgtm",
-     "image": "https://i.redd.it/e3qxiueyus3i1.png",
-     "url": "https://redd.it/1y5ehbi",
-     "ups": 568,
+     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
+     "image": "https://i.redd.it/oc8vke7eel3i1.png",
+     "url": "https://redd.it/1y4ipsn",
+     "ups": 2816,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "pythonSlow",
-     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
-     "url": "https://redd.it/1y2krvn",
-     "ups": 12099,
+     "title": "stateManagementOverseas",
+     "image": "https://i.redd.it/y7odlsm0dk2i1.png",
+     "url": "https://redd.it/1y089ix",
+     "ups": 276,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "weAllHaveThisAbility",
-     "image": "https://i.redd.it/0t8l11pa053i1.png",
-     "url": "https://redd.it/1y2lttc",
-     "ups": 300,
+     "title": "jobMarketRightNow",
+     "image": "https://i.redd.it/xgtpa27mkz2i1.png",
+     "url": "https://redd.it/1y200xx",
+     "ups": 593,
      "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "nothingIsMorePermanentThanATemporaryFix",
-     "image": "https://i.redd.it/unfdlds1sr3i1.png",
-     "url": "https://redd.it/1y58vju",
-     "ups": 1751,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "Now, it is brutal.",
-     "image": "https://i.redd.it/msntpo4g2m4i1.gif",
-     "url": "https://redd.it/1y8ok6o",
-     "ups": 1307,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Trying to manyfist it",
-     "image": "https://i.redd.it/e8vm3zeyac4i1.png",
-     "url": "https://redd.it/1y7k2xy",
-     "ups": 344,
-     "sub": "r/memes"
     },
     {
      "title": "How it feels starting a show you swore you wouldn't get into",
@@ -156,17 +142,17 @@
      "sub": "r/memes"
     },
     {
-     "title": "Seems like 90% of child names in fiction are either Timmy or Jimmy.",
-     "image": "https://i.redd.it/94nnk5iow84i1.png",
-     "url": "https://redd.it/1y785vm",
-     "ups": 4025,
+     "title": "Isaac Newton has the same question...",
+     "image": "https://i.redd.it/ls5nbfdwtg4i1.png",
+     "url": "https://redd.it/1y83pgv",
+     "ups": 909,
      "sub": "r/memes"
     },
     {
-     "title": "It was always the same",
-     "image": "https://i.redd.it/0egmffra0e4i1.png",
-     "url": "https://redd.it/1y7rakh",
-     "ups": 394,
+     "title": "Getting sentenced speedrun",
+     "image": "https://i.redd.it/hbw62lkx6m4i1.png",
+     "url": "https://redd.it/1y8p6e0",
+     "ups": 0,
      "sub": "r/memes"
     },
     {
@@ -175,11 +161,25 @@
      "url": "https://redd.it/1y73il2",
      "ups": 633,
      "sub": "r/memes"
+    },
+    {
+     "title": "Frollo is a very relatable villain; uncomfortably, yes, but relatable.",
+     "image": "https://i.redd.it/x6oimcqpzk4i1.png",
+     "url": "https://redd.it/1y8jkk4",
+     "ups": 128,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Trying to manyfist it",
+     "image": "https://i.redd.it/e8vm3zeyac4i1.png",
+     "url": "https://redd.it/1y7k2xy",
+     "ups": 344,
+     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-29T22:42:14.463195+00:00",
+   "fetched_at": "2026-11-29T23:12:19.518238+00:00",
    "stale": false,
    "items": [
     {
@@ -187,38 +187,6 @@
      "text": "Spain heads to snap election",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/248b96e13014",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Nvidia reinstates Jensen Huang",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Mike Love dies at 85",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2917eb4fd266",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Musk's USAID cuts and child deaths",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/68567f362007",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Hobbies women find attractive",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
      "likes": 0,
      "image": ""
     },
@@ -232,9 +200,49 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Hexed underperforms at box office",
+     "text": "Iran Starlink use allegations",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2fcd468eb9db",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8cafa36f19d8",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Mike Love dies at 85",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2917eb4fd266",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Thanksgiving Day celebrations",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Nvidia reinstates Jensen Huang",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "GTA VI's Jason and Lucia",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Hobbies women find attractive",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
      "likes": 0,
      "image": ""
     },
@@ -248,25 +256,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "NFL Week 12 Sunday games",
+     "text": "Rick Rubin's AI creativity comments",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5dc4a32df54a",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Forbes publishes \"Dirty 30\" list",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/37aa362cc3be",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Iran Starlink use allegations",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8cafa36f19d8",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b0d4a1e1ccd5",
      "likes": 0,
      "image": ""
     },
@@ -279,86 +271,94 @@
      "image": ""
     },
     {
-     "kind": "Lemmy post",
-     "text": "I like Yuri",
-     "author": "196",
-     "url": "https://sopuli.xyz/post/55266066",
-     "likes": 44,
-     "image": "https://lemmy.world/pictrs/image/907be46c-5c67-4d9b-bfc7-a5693b6d8983.webp"
+     "kind": "Bluesky trend",
+     "text": "Van Hollen challenges Schumer",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
+     "likes": 0,
+     "image": ""
     },
     {
      "kind": "Lemmy post",
      "text": "new workflow unlocked",
      "author": "Programmer Humor",
      "url": "https://toast.ooo/post/17818225",
-     "likes": 12,
+     "likes": 55,
      "image": "https://lemmy.world/pictrs/image/46047452-7923-4c73-ac0f-6473a56bed30.png"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "GIMP is ready to introduce a shape tool. By adding this feature, we will potentially put thousands of forum posters out of work.",
-     "author": "Open Source",
-     "url": "https://programming.dev/post/60098194",
-     "likes": 18,
-     "image": "https://lemmy.world/pictrs/image/22a862c3-54ee-4176-88da-fe50245ac664.png"
     },
     {
      "kind": "Lemmy post",
      "text": "I put a heat sink on a tiny usb drive for a dash cam.",
      "author": "Dull Men's Club",
      "url": "https://lemmy.world/post/55011908",
-     "likes": 12,
+     "likes": 42,
      "image": "https://lemmy.world/pictrs/image/452e952f-91b5-40f8-a7ce-a0dfd02b6970.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Decided to try diagramming my homelab.",
+     "author": "Selfhosted",
+     "url": "https://lemmy.radio/post/16551387",
+     "likes": 24,
+     "image": "https://lemmy.world/pictrs/image/70837103-3f45-4c10-95c8-392e6650fc77.png"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Barley & chicken soup",
+     "author": "Cooking ",
+     "url": "https://lemmy.world/post/55012873",
+     "likes": 12,
+     "image": "https://lemmy.world/pictrs/image/4bd8b70c-1d95-4698-b796-f94f1d153a54.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-29T22:42:14.954070+00:00",
+   "fetched_at": "2026-11-29T23:12:19.979679+00:00",
    "stale": false,
    "items": [
     {
-     "text": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
+     "text": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
      "source": "Programming joke"
     },
     {
-     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
+     "text": "The generation of random numbers is too important to be left to chance.",
      "source": "Programming joke"
     },
     {
-     "text": "Knock knock.\nWho's there?\nRecursion.\nRecursion who?\nKnock knock.",
+     "text": "Have a great weekend!\nI hope your code behaves the same on Monday as it did on Friday.",
      "source": "Programming joke"
     },
     {
-     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
+     "text": "I'd tell you a joke about NAT but I would have to translate.",
      "source": "Programming joke"
     },
     {
-     "text": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
+     "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
      "source": "Programming joke"
     },
     {
-     "text": "\"We messed up the keming again guys.\"",
+     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
      "source": "Programming joke"
     },
     {
-     "text": "Astronomers got tired watching the moon go around the earth for 24 hours. They decided to call it a day.",
+     "text": "What has a bed that you can\u2019t sleep in? A river.",
      "source": "Dad joke"
     },
     {
-     "text": "Why did the teddy bear say \u201cno\u201d to dessert? Because she was stuffed.",
+     "text": "What do you call a dad that has fallen through the ice? A Popsicle.",
      "source": "Dad joke"
     },
     {
-     "text": "I have the heart of a lion... and a lifetime ban from the San Diego Zoo.",
+     "text": "Where do you take someone who has been injured in a Peek-a-boo accident? To the I.C.U.",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "Booked for excessive virality. No bail.",
-  "meme_stash": "Contraband humor, seized hourly.",
-  "elsewhere": "Witness reports from across the social streets.",
-  "interrogation": "We asked the jokes nicely. They confessed."
+  "most_wanted": "Caught red-handed farming engagement.",
+  "meme_stash": "The stash grows. Nobody snitches.",
+  "elsewhere": "They post there. The party, however, is on X.",
+  "interrogation": "No dad joke survives interrogation."
  }
 }
