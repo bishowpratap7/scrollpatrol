@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T18:47:12.953164+00:00",
+ "generated_at": "2026-11-30T18:47:27.319712+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -179,7 +179,7 @@
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-30T18:47:11.561936+00:00",
+   "fetched_at": "2026-11-30T18:47:25.883302+00:00",
    "stale": false,
    "items": [
     {
@@ -299,7 +299,7 @@
      "text": "Raven disassembling part of an ALPR",
      "author": "Corvids",
      "url": "https://piefed.blahaj.zone/c/corvids@sopuli.xyz/p/1108365/raven-disassembling-part-of-an-alpr",
-     "likes": 29,
+     "likes": 30,
      "image": "https://lemmy.world/pictrs/image/00cc3cbb-582a-4be9-80ba-7eeb98f989ea.jpeg"
     },
     {
@@ -313,19 +313,15 @@
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-30T18:47:12.227897+00:00",
+   "fetched_at": "2026-11-30T18:47:26.481971+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
+     "text": "\"We messed up the keming again guys.\"",
      "source": "Programming joke"
     },
     {
-     "text": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
+     "text": "ASCII silly question, get a silly ANSI.",
      "source": "Programming joke"
     },
     {
@@ -333,19 +329,23 @@
      "source": "Programming joke"
     },
     {
-     "text": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
+     "text": "Have a great weekend!\nI hope your code behaves the same on Monday as it did on Friday.",
      "source": "Programming joke"
     },
     {
-     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
+     "text": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
      "source": "Programming joke"
     },
     {
-     "text": "Did you hear the one about the giant pickle?  He was kind of a big dill.",
+     "text": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "How do you get a baby alien to sleep?  You rocket.",
      "source": "Dad joke"
     },
     {
-     "text": "It\u2019s hard to explain puns to kleptomaniacs, because they take everything literally.",
+     "text": "Past, present, and future walked into a bar.... It was tense.",
      "source": "Dad joke"
     },
     {
