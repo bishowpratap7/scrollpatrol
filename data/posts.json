@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T02:12:56.931537+00:00",
+ "generated_at": "2026-11-30T02:43:03.313313+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,63 +89,84 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-30T02:12:53.698037+00:00",
+   "fetched_at": "2026-11-30T02:42:59.994737+00:00",
    "stale": false,
    "items": [
     {
-     "title": "approvedLgtm",
-     "image": "https://i.redd.it/e3qxiueyus3i1.png",
-     "url": "https://redd.it/1y5ehbi",
-     "ups": 572,
+     "title": "itIsWithGreatPleasureToAnnounceMyFirstCommit",
+     "image": "https://i.redd.it/pxb629pb9o2i1.gif",
+     "url": "https://redd.it/1y0qxvd",
+     "ups": 516,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "technicallyCorrect",
-     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
-     "url": "https://redd.it/1y5vntt",
-     "ups": 1524,
+     "title": "ninetyNineBottlesofBugs",
+     "image": "https://i.redd.it/dtrsows5ek2i1.png",
+     "url": "https://redd.it/1y08eoq",
+     "ups": 633,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "theOfficialWebsiteOfGTA6UsesJSONasAReferenceToOneOfItsCharactersBeingNamedJason",
-     "image": "https://i.redd.it/q5z7xpv1yr3i1.png",
-     "url": "https://redd.it/1y59oah",
-     "ups": 0,
+     "title": "heDiscoveredCoding",
+     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
+     "url": "https://redd.it/1y7dg1q",
+     "ups": 16231,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "dutchAiTranslatedJustFinishedAsHeJustCame",
-     "image": "https://i.redd.it/mihtmnz2fs2i1.png",
-     "url": "https://redd.it/1y16m3c",
-     "ups": 23,
+     "title": "doesPEqualNp",
+     "image": "https://i.redd.it/2ypi9rxyw74i1.png",
+     "url": "https://redd.it/1y73qx9",
+     "ups": 1195,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "oOfOnePrimeChecker",
-     "image": "https://i.redd.it/dw8z1onwt73i1.png",
-     "url": "https://redd.it/1y2xogr",
-     "ups": 6371,
+     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
+     "image": "https://i.redd.it/oc8vke7eel3i1.png",
+     "url": "https://redd.it/1y4ipsn",
+     "ups": 2840,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "jobMarketRightNow",
-     "image": "https://i.redd.it/xgtpa27mkz2i1.png",
-     "url": "https://redd.it/1y200xx",
-     "ups": 589,
+     "title": "interestingTimes",
+     "image": "https://i.redd.it/6s2ekr7mut2i1.png",
+     "url": "https://redd.it/1y1dz0b",
+     "ups": 3851,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "Built for off-road conditions btw",
-     "image": "https://i.redd.it/w143269g4e4i1.gif",
-     "url": "https://redd.it/1y7rtu6",
-     "ups": 310,
+     "title": "Still waiting to play my Switch 2 for the first time",
+     "image": "https://i.redd.it/xvq2tf0ozf4i1.png",
+     "url": "https://redd.it/1y80bn5",
+     "ups": 38,
      "sub": "r/memes"
     },
     {
-     "title": "Kindred of my car.",
-     "image": "https://i.redd.it/zx9xylzxw54i1.gif",
-     "url": "https://redd.it/1y6u3ho",
-     "ups": 4384,
+     "title": "It was always the same",
+     "image": "https://i.redd.it/0egmffra0e4i1.png",
+     "url": "https://redd.it/1y7rakh",
+     "ups": 422,
+     "sub": "r/memes"
+    },
+    {
+     "title": "How it feels starting a show you swore you wouldn't get into",
+     "image": "https://i.redd.it/85bxihf03h4i1.png",
+     "url": "https://redd.it/1y84olb",
+     "ups": 242,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Isaac Newton has the same question...",
+     "image": "https://i.redd.it/ls5nbfdwtg4i1.png",
+     "url": "https://redd.it/1y83pgv",
+     "ups": 965,
+     "sub": "r/memes"
+    },
+    {
+     "title": "I lowkey feel bad for them",
+     "image": "https://i.redd.it/nn4c1qsnxe4i1.gif",
+     "url": "https://redd.it/1y7vp43",
+     "ups": 779,
      "sub": "r/memes"
     },
     {
@@ -154,55 +175,18 @@
      "url": "https://redd.it/1y785vm",
      "ups": 4055,
      "sub": "r/memes"
-    },
-    {
-     "title": "\"we're not fake! We just try to keep a good mood\"",
-     "image": "https://i.redd.it/fme29y217n4i1.png",
-     "url": "https://redd.it/1y8tof4",
-     "ups": 0,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Gotta answer the bat signal",
-     "image": "https://i.redd.it/cub3b0a3cf4i1.png",
-     "url": "https://redd.it/1y7xi5f",
-     "ups": 222,
-     "sub": "r/memes"
-    },
-    {
-     "title": "You either die a Chrome user or live long enough to install Firefox",
-     "image": "https://i.redd.it/yqoq0p9m7f4i1.png",
-     "url": "https://redd.it/1y7wygs",
-     "ups": 15029,
-     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-30T02:12:55.642973+00:00",
+   "fetched_at": "2026-11-30T02:43:01.885476+00:00",
    "stale": false,
    "items": [
-    {
-     "kind": "Bluesky trend",
-     "text": "Alleged abuse in ICE detention",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/57488c531adf",
-     "likes": 0,
-     "image": ""
-    },
     {
      "kind": "Bluesky trend",
      "text": "Spain heads to snap election",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/248b96e13014",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Thanksgiving Day celebrations",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
      "likes": 0,
      "image": ""
     },
@@ -216,17 +200,41 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Jensen Huang heads to Capitol Hill",
+     "text": "Trump family crypto token crash",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Bird photography",
+     "text": "AI may threaten encryption",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Thanksgiving Day celebrations",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Macy's Thanksgiving Day Parade",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Blade Runner 2099 on Prime Video",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/40b3fbb40d6b",
      "likes": 0,
      "image": ""
     },
@@ -240,9 +248,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "GTA VI's Jason and Lucia",
+     "text": "Man secretly records dates for AI",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/75f15cb115b2",
      "likes": 0,
      "image": ""
     },
@@ -256,14 +264,6 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "CBS reveals China-owned Nvidia buyers",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
      "text": "Victoria holds state election",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
@@ -272,9 +272,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Van Hollen challenges Schumer",
+     "text": "BAAJA permitting reform bill",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9c4fc14181b0",
      "likes": 0,
      "image": ""
     },
@@ -283,7 +283,7 @@
      "text": "Goodnight",
      "author": "Comic Strips",
      "url": "https://eviltoast.org/post/33901617",
-     "likes": 182,
+     "likes": 209,
      "image": "https://lemmy.world/pictrs/image/36432369-bd84-437b-ae5a-e7401c148c8b.jpeg"
     },
     {
@@ -291,7 +291,7 @@
      "text": "Header and footer combined",
      "author": "Microblog Memes",
      "url": "https://eviltoast.org/post/33901511",
-     "likes": 174,
+     "likes": 191,
      "image": "https://lemmy.world/pictrs/image/1db9d56a-c127-4528-a808-ed6cf865243c.webp"
     },
     {
@@ -299,7 +299,7 @@
      "text": "Young people look for AI-proof jobs as career uncertainty grows",
      "author": "Australia",
      "url": "https://aussie.zone/post/38888066",
-     "likes": 49,
+     "likes": 51,
      "image": "https://lemmy.world/pictrs/image/ad40d4be-eb20-44be-beba-65347698447c.jpeg"
     },
     {
@@ -307,17 +307,21 @@
      "text": "Careful, guys and girls!  It turns out showing people evidence of TikTok supporting Trump is *racism!*",
      "author": "MeanwhileOnGrad",
      "url": "https://feddit.online/c/meanwhileongrad@sh.itjust.works/p/2151134/careful-guys-and-girls-it-turns-out-showing-people-evidence-of-tiktok-supporting-trump",
-     "likes": 21,
+     "likes": 24,
      "image": "https://lemmy.world/pictrs/image/dbfd20dc-4fe7-4669-930d-4e96614579b5.png"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-30T02:12:56.301972+00:00",
+   "fetched_at": "2026-11-30T02:43:02.638640+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
+     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "I've got a really good UDP joke to tell you but I don\u2019t know if you'll get it.",
      "source": "Programming joke"
     },
     {
@@ -325,15 +329,7 @@
      "source": "Programming joke"
     },
     {
-     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+     "text": "\"We messed up the keming again guys.\"",
      "source": "Programming joke"
     },
     {
@@ -341,15 +337,19 @@
      "source": "Programming joke"
     },
     {
-     "text": "Why was the robot angry? Because someone kept pressing his buttons!",
+     "text": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "What do you get when you cross a pig and a pineapple? A porky pine",
      "source": "Dad joke"
     },
     {
-     "text": "Where do you take someone who has been injured in a Peek-a-boo accident? To the I.C.U.",
+     "text": "You can't run through a camp site. You can only ran, because it's past tents.",
      "source": "Dad joke"
     },
     {
-     "text": "Where does batman go to the bathroom? The batroom.",
+     "text": "My new thesaurus is terrible. In fact, it's so bad, I'd say it's terrible.",
      "source": "Dad joke"
     }
    ]
