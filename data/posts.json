@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T11:15:26.914773+00:00",
+ "generated_at": "2026-11-30T11:45:34.980441+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,14 +89,35 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-30T11:15:24.275726+00:00",
+   "fetched_at": "2026-11-30T11:45:29.700020+00:00",
    "stale": false,
    "items": [
     {
-     "title": "theOfficialWebsiteOfGTA6UsesJSONasAReferenceToOneOfItsCharactersBeingNamedJason",
-     "image": "https://i.redd.it/q5z7xpv1yr3i1.png",
-     "url": "https://redd.it/1y59oah",
+     "title": "aiProductivity",
+     "image": "https://i.redd.it/zclx20rsh34i1.png",
+     "url": "https://redd.it/1y6lqcs",
      "ups": 0,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "everySingleAiThreadOnHackerNews",
+     "image": "https://i.redd.it/6zldbbi3tp4i1.png",
+     "url": "https://redd.it/1y93h1w",
+     "ups": 63,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "semiJoinHasCommitmentIssues",
+     "image": "https://i.redd.it/im1qh0ihzx3i1.png",
+     "url": "https://redd.it/1y5yyvz",
+     "ups": 0,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "oOfOnePrimeChecker",
+     "image": "https://i.redd.it/dw8z1onwt73i1.png",
+     "url": "https://redd.it/1y2xogr",
+     "ups": 6378,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -107,31 +128,10 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "stateManagementOverseas",
-     "image": "https://i.redd.it/y7odlsm0dk2i1.png",
-     "url": "https://redd.it/1y089ix",
-     "ups": 275,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
      "title": "rewriteItInRustTitanicEdition",
      "image": "https://i.redd.it/rhdgtrw8574i1.png",
      "url": "https://redd.it/1y70278",
-     "ups": 1911,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "riemannHypothesisSolved",
-     "image": "https://i.redd.it/7313n4ui5y2i1.png",
-     "url": "https://redd.it/1y1udm4",
-     "ups": 3709,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "devAndProject",
-     "image": "https://i.redd.it/6necvnddcp3i1.png",
-     "url": "https://redd.it/1y507pk",
-     "ups": 7565,
+     "ups": 1928,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -142,24 +142,17 @@
      "sub": "r/memes"
     },
     {
-     "title": "Yes, my selfish plan worked",
-     "image": "https://i.redd.it/uzw0to522l4i1.gif",
-     "url": "https://redd.it/1y8jk4u",
-     "ups": 5303,
+     "title": "and feel free to throw in some groceries in my stockings!",
+     "image": "https://i.redd.it/w1gy175p3p4i1.png",
+     "url": "https://redd.it/1y917gi",
+     "ups": 696,
      "sub": "r/memes"
     },
     {
-     "title": "Gotta answer the bat signal",
-     "image": "https://i.redd.it/cub3b0a3cf4i1.png",
-     "url": "https://redd.it/1y7xi5f",
-     "ups": 231,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Now, it is brutal.",
-     "image": "https://i.redd.it/msntpo4g2m4i1.gif",
-     "url": "https://redd.it/1y8ok6o",
-     "ups": 12097,
+     "title": "Built for off-road conditions btw",
+     "image": "https://i.redd.it/w143269g4e4i1.gif",
+     "url": "https://redd.it/1y7rtu6",
+     "ups": 318,
      "sub": "r/memes"
     },
     {
@@ -170,16 +163,23 @@
      "sub": "r/memes"
     },
     {
-     "title": "I lowkey feel bad for them",
-     "image": "https://i.redd.it/nn4c1qsnxe4i1.gif",
-     "url": "https://redd.it/1y7vp43",
-     "ups": 835,
+     "title": "Who didn't cry for this?",
+     "image": "https://i.redd.it/6m0x2fter84i1.png",
+     "url": "https://redd.it/1y77gxl",
+     "ups": 2347,
+     "sub": "r/memes"
+    },
+    {
+     "title": "It was always the same",
+     "image": "https://i.redd.it/0egmffra0e4i1.png",
+     "url": "https://redd.it/1y7rakh",
+     "ups": 444,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-30T11:15:25.583087+00:00",
+   "fetched_at": "2026-11-30T11:45:33.623711+00:00",
    "stale": false,
    "items": [
     {
@@ -187,30 +187,6 @@
      "text": "Spain votes in general election",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/016a42d6d7b8",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Boreen daily trivia scores",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6d6ef12d751f",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "AI may threaten encryption",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
      "likes": 0,
      "image": ""
     },
@@ -224,25 +200,33 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Thanksgiving Day celebrations",
+     "text": "Trump's agenda after midterm elections",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b032580ca23d",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Thanksgiving storm knocks out power",
+     "text": "Bird photography",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ce4371e3feb9",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Holiday food bank donations",
+     "text": "Rebel canners and botulism risks",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8ba284217058",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ea6ba0bc1b41",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "AI may threaten encryption",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
      "likes": 0,
      "image": ""
     },
@@ -256,6 +240,22 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "Deshaun Watson suffers significant injury",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/feaa8f366ee0",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Man secretly records dates for AI",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/75f15cb115b2",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Day to end violence against women",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c25fd7eded56",
@@ -264,17 +264,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump's agenda after midterm elections",
+     "text": "Ukraine claims Libya warship sinking",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b032580ca23d",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6e83a5924f0d",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Victoria holds state election",
+     "text": "England overhauls GCSE curriculum",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4358172b8dea",
      "likes": 0,
      "image": ""
     },
@@ -283,73 +283,73 @@
      "text": "*Clenches Fist*",
      "author": "Lemmy Shitpost",
      "url": "https://lemmy.world/post/55028884",
-     "likes": 39,
+     "likes": 89,
      "image": "https://lemmy.world/pictrs/image/4a675ae3-26ee-4f99-8dcd-98c910b2e2f0.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "six chix",
-     "author": "Comic Strips",
-     "url": "https://lemmy.world/post/55028165",
-     "likes": 67,
-     "image": "https://lemmy.world/pictrs/image/4498f4a3-fba7-4f0e-82d5-0c4fe305432a.png"
+     "text": "30 November 1989",
+     "author": "Calvin and Hobbes",
+     "url": "https://sh.itjust.works/post/70706567",
+     "likes": 22,
+     "image": "https://lemmy.world/pictrs/image/0508dc96-38a5-45d4-af42-f37049491908.webp"
     },
     {
      "kind": "Lemmy post",
-     "text": "I rule Arch btw",
-     "author": "196",
-     "url": "https://feddit.org/post/38659471",
-     "likes": 56,
-     "image": "https://lemmy.world/pictrs/image/aaee09ee-33d2-41fb-847e-b9f913013456.png"
+     "text": "Musk\u2019s SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+     "author": "News",
+     "url": "https://lemmy.world/post/55029370",
+     "likes": 15,
+     "image": "https://image.cnbcfm.com/api/v1/image/108432659-1792419598569-gettyimages-2286884558-dellatorre-notitle260724_npv3F.jpeg?v=1792419632&w=717&h=403&ffmt=webp&vtcrop=y"
     },
     {
      "kind": "Lemmy post",
      "text": "ML continues to spread debunked claims of a torture chamber in Kyiv while citing a fascist Victor Orban linked outlet. Anyone who points this out is a nazi apologist according to them.",
      "author": "MeanwhileOnGrad",
      "url": "https://feddit.org/post/38660487",
-     "likes": 11,
+     "likes": 26,
      "image": "https://lemmy.world/pictrs/image/6285b8ea-8991-4347-9652-037fc666f3a5.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-30T11:15:26.230919+00:00",
+   "fetched_at": "2026-11-30T11:45:34.304412+00:00",
    "stale": false,
    "items": [
+    {
+     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Debugging: Removing the needles from the haystack.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "ASCII silly question, get a silly ANSI.",
+     "source": "Programming joke"
+    },
     {
      "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
      "source": "Programming joke"
     },
     {
-     "text": "I'd tell you a joke about NAT but I would have to translate.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
-     "source": "Programming joke"
-    },
-    {
-     "text": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "The generation of random numbers is too important to be left to chance.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "What\u2019s E.T. short for? He\u2019s only got little legs.",
+     "text": "I can't take my dog to the pond anymore because the ducks keep attacking him. That's what I get for buying a pure bread dog.",
      "source": "Dad joke"
     },
     {
-     "text": "I\u2019m reading a book on the history of glue \u2013 can\u2019t put it down.",
+     "text": "Someone asked me, what's the ninth letter of the alphabet? It was a complete guess, but I was right.",
      "source": "Dad joke"
     },
     {
-     "text": "What do you get if you cross a turkey with a ghost? A poultry-geist!",
+     "text": "What's the worst thing about ancient history class? The teachers tend to Babylon.",
      "source": "Dad joke"
     }
    ]
