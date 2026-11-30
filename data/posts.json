@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T03:43:33.311170+00:00",
+ "generated_at": "2026-11-30T04:13:39.900963+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,16 +89,9 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-30T03:43:29.460145+00:00",
+   "fetched_at": "2026-11-30T04:13:36.121161+00:00",
    "stale": false,
    "items": [
-    {
-     "title": "technicallyCorrect",
-     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
-     "url": "https://redd.it/1y5vntt",
-     "ups": 1536,
-     "sub": "r/ProgrammerHumor"
-    },
     {
      "title": "itIsWithGreatPleasureToAnnounceMyFirstCommit",
      "image": "https://i.redd.it/pxb629pb9o2i1.gif",
@@ -107,17 +100,31 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "toShellOrNotToShell",
-     "image": "https://i.redd.it/b9vil1p6t44i1.png",
-     "url": "https://redd.it/1y6q0yt",
-     "ups": 1422,
+     "title": "rewriteItInRustTitanicEdition",
+     "image": "https://i.redd.it/rhdgtrw8574i1.png",
+     "url": "https://redd.it/1y70278",
+     "ups": 1857,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "semiJoinHasCommitmentIssues",
-     "image": "https://i.redd.it/im1qh0ihzx3i1.png",
-     "url": "https://redd.it/1y5yyvz",
-     "ups": 0,
+     "title": "nonAIMeme",
+     "image": "https://i.redd.it/y1m4ytaqyx3i1.png",
+     "url": "https://redd.it/1y5ywa5",
+     "ups": 2259,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "getsBetterEveryHourIRefresh",
+     "image": "https://i.redd.it/sj3zl7x8wq3i1.png",
+     "url": "https://redd.it/1y557cw",
+     "ups": 8863,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "nothingIsMorePermanentThanATemporaryFix",
+     "image": "https://i.redd.it/unfdlds1sr3i1.png",
+     "url": "https://redd.it/1y58vju",
+     "ups": 1782,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -128,140 +135,53 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "oOfOnePrimeChecker",
-     "image": "https://i.redd.it/dw8z1onwt73i1.png",
-     "url": "https://redd.it/1y2xogr",
-     "ups": 6378,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "Every game sub",
-     "image": "https://i.redd.it/0d5l0sfy0l4i1.png",
-     "url": "https://redd.it/1y8jemk",
+     "title": "Getting sentenced speedrun",
+     "image": "https://i.redd.it/hbw62lkx6m4i1.png",
+     "url": "https://redd.it/1y8p6e0",
      "ups": 0,
-     "sub": "r/memes"
-    },
-    {
-     "title": "A Muppet Family Christmas' Bad Ending",
-     "image": "https://i.redd.it/90p27sq0el4i1.png",
-     "url": "https://redd.it/1y8l7uq",
-     "ups": 118,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Seems like 90% of child names in fiction are either Timmy or Jimmy.",
-     "image": "https://i.redd.it/94nnk5iow84i1.png",
-     "url": "https://redd.it/1y785vm",
-     "ups": 4055,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Yes, my selfish plan worked",
-     "image": "https://i.redd.it/uzw0to522l4i1.gif",
-     "url": "https://redd.it/1y8jk4u",
-     "ups": 4236,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Still waiting to play my Switch 2 for the first time",
-     "image": "https://i.redd.it/xvq2tf0ozf4i1.png",
-     "url": "https://redd.it/1y80bn5",
-     "ups": 38,
      "sub": "r/memes"
     },
     {
      "title": "Trying to manyfist it",
      "image": "https://i.redd.it/e8vm3zeyac4i1.png",
      "url": "https://redd.it/1y7k2xy",
-     "ups": 356,
+     "ups": 357,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Isaac Newton has the same question...",
+     "image": "https://i.redd.it/ls5nbfdwtg4i1.png",
+     "url": "https://redd.it/1y83pgv",
+     "ups": 979,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Who didn't cry for this?",
+     "image": "https://i.redd.it/6m0x2fter84i1.png",
+     "url": "https://redd.it/1y77gxl",
+     "ups": 2332,
+     "sub": "r/memes"
+    },
+    {
+     "title": "You either die a Chrome user or live long enough to install Firefox",
+     "image": "https://i.redd.it/yqoq0p9m7f4i1.png",
+     "url": "https://redd.it/1y7wygs",
+     "ups": 15292,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Unlocked a lot of memories",
+     "image": "https://i.redd.it/8ewqr988v74i1.gif",
+     "url": "https://redd.it/1y73il2",
+     "ups": 641,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-30T03:43:32.011809+00:00",
+   "fetched_at": "2026-11-30T04:13:38.612127+00:00",
    "stale": false,
    "items": [
-    {
-     "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Earthquake off Manhattan Beach",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Van Hollen challenges Schumer",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "AI may threaten encryption",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Seiya Suzuki agrees to join Padres",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1a04665d8b60",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "NFL Week 12 Sunday games",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5dc4a32df54a",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Hexed underperforms at box office",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2fcd468eb9db",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Mike Love dies at 85",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2917eb4fd266",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Hobbies women find attractive",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Man secretly records dates for AI",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/75f15cb115b2",
-     "likes": 0,
-     "image": ""
-    },
     {
      "kind": "Bluesky trend",
      "text": "Victoria holds state election",
@@ -279,61 +199,141 @@
      "image": ""
     },
     {
+     "kind": "Bluesky trend",
+     "text": "Earthquake off Manhattan Beach",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Mike Love dies at 85",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2917eb4fd266",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Thanksgiving storm knocks out power",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ce4371e3feb9",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Avengers: Doomsday fan theories",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "NFL Week 12 Sunday games",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5dc4a32df54a",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Thanksgiving Day celebrations",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Flash flood risk for Southern California",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "World tops 2C for nine straight days",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/892aad2d4d59",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Trump family crypto token crash",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Musk's USAID cuts and child deaths",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/68567f362007",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "The Skanking Thing",
+     "author": "Out of Context Comics",
+     "url": "https://lemmy.world/post/55021019",
+     "likes": 16,
+     "image": "https://lemmy.world/pictrs/image/2cb4573d-daca-4dd8-8938-dabf9ac21825.jpeg"
+    },
+    {
      "kind": "Lemmy post",
      "text": "rule tool",
      "author": "196",
      "url": "https://lemmy.dbzer0.com/post/79147586",
-     "likes": 33,
+     "likes": 68,
      "image": "https://lemmy.world/pictrs/image/7edabf57-ce99-4c7d-bb25-4be123b2e63e.webp"
     },
     {
      "kind": "Lemmy post",
-     "text": "When the jaws open wide, and there's more jaws inside",
-     "author": "memes",
-     "url": "https://lemmy.zip/post/75908094",
-     "likes": 54,
-     "image": "https://lemmy.zip/pictrs/image/fd95ff9f-b959-4650-9115-3ed7135ee317.avif"
+     "text": "Underwear Butts by Nadim Zaidi",
+     "author": "Weird Art",
+     "url": "https://lemmy.world/post/55021021",
+     "likes": 10,
+     "image": "https://lemmy.world/pictrs/image/409de90c-b7fb-4df2-8140-a7f3e2b075a1.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Rumors are circulating that a breakthrough in factoring primes may be out soon that affect RSA keys",
-     "author": "Fuck AI",
-     "url": "https://programming.dev/post/60108261",
-     "likes": 7,
-     "image": "https://lemmy.world/pictrs/image/d4856b94-32ad-4edf-8139-900f97e2a736.png"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Police fired chemical weapons at a Montreal Christmas market",
-     "author": "Canada",
-     "url": "https://lemmy.ca/post/74567035",
-     "likes": 18,
+     "text": "people are so much nicer to you when you're pretty",
+     "author": "Transfem",
+     "url": "https://lemmy.blahaj.zone/post/51111010",
+     "likes": 8,
      "image": ""
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-30T03:43:32.636974+00:00",
+   "fetched_at": "2026-11-30T04:13:39.247660+00:00",
    "stale": false,
    "items": [
     {
-     "text": "ASCII silly question, get a silly ANSI.",
+     "text": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
      "source": "Programming joke"
     },
     {
-     "text": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
+     "text": "Eight bytes walk into a bar.\nThe bartender asks, \"Can I get you anything?\"\n\"Yeah,\" reply the bytes.\n\"Make us a double.\"",
      "source": "Programming joke"
     },
     {
-     "text": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+     "text": "The generation of random numbers is too important to be left to chance.",
      "source": "Programming joke"
     },
     {
-     "text": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
+     "text": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
      "source": "Programming joke"
     },
     {
-     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
+     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
      "source": "Programming joke"
     },
     {
@@ -341,24 +341,24 @@
      "source": "Programming joke"
     },
     {
-     "text": "How many seconds are in a year?\r\n12.\r\nJanuary 2nd, February 2nd, March 2nd, April 2nd.... etc",
+     "text": "Did you hear about the campsite that got visited by Bigfoot? It got in tents.",
      "source": "Dad joke"
     },
     {
-     "text": "You can't trust a ladder. It will always let you down",
+     "text": "Q: What did the spaghetti say to the other spaghetti?\r\nA: Pasta la vista, baby!",
      "source": "Dad joke"
     },
     {
-     "text": "I gave my friend 10 puns hoping that one of them would make him laugh. Sadly, no pun in ten did.",
+     "text": "How do you get a baby alien to sleep?  You rocket.",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "All suspects are trending until proven funny.",
-  "meme_stash": "Evidence bags full of memes. Again.",
-  "elsewhere": "Other platforms are talking. We listen so you don't have to.",
-  "interrogation": "Under the lamp, every joke talks."
+  "most_wanted": "Booked for excessive virality. No bail.",
+  "meme_stash": "Contraband humor, seized hourly.",
+  "elsewhere": "Witness reports from across the social streets.",
+  "interrogation": "We asked the jokes nicely. They confessed."
  }
 }
