@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T15:46:38.882211+00:00",
+ "generated_at": "2026-11-30T16:16:44.815976+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,35 +89,21 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-30T15:46:35.440646+00:00",
+   "fetched_at": "2026-11-30T16:16:41.722089+00:00",
    "stale": false,
    "items": [
     {
-     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
-     "image": "https://i.redd.it/oc8vke7eel3i1.png",
-     "url": "https://redd.it/1y4ipsn",
-     "ups": 2896,
+     "title": "commentsInJson",
+     "image": "https://i.redd.it/qpbfr7yx6x2i1.png",
+     "url": "https://redd.it/1y1rd5z",
+     "ups": 5980,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "everySoftwareProjectEver",
-     "image": "https://i.redd.it/3r4d7hx80r4i1.png",
-     "url": "https://redd.it/1y97lqv",
-     "ups": 47,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "compilersHateThisOneTrick",
-     "image": "https://i.redd.it/jmm944uup73i1.png",
-     "url": "https://redd.it/1y2x5i2",
-     "ups": 0,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "everySingleAiThreadOnHackerNews",
-     "image": "https://i.redd.it/6zldbbi3tp4i1.png",
-     "url": "https://redd.it/1y93h1w",
-     "ups": 145,
+     "title": "pythonSlow",
+     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
+     "url": "https://redd.it/1y2krvn",
+     "ups": 12093,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -128,81 +114,103 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "nonAIMeme",
-     "image": "https://i.redd.it/y1m4ytaqyx3i1.png",
-     "url": "https://redd.it/1y5ywa5",
-     "ups": 2311,
+     "title": "technicallyCorrect",
+     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
+     "url": "https://redd.it/1y5vntt",
+     "ups": 1599,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "Trying to manyfist it",
-     "image": "https://i.redd.it/e8vm3zeyac4i1.png",
-     "url": "https://redd.it/1y7k2xy",
-     "ups": 389,
+     "title": "interestingTimes",
+     "image": "https://i.redd.it/6s2ekr7mut2i1.png",
+     "url": "https://redd.it/1y1dz0b",
+     "ups": 3856,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "riemannHypothesisSolved",
+     "image": "https://i.redd.it/7313n4ui5y2i1.png",
+     "url": "https://redd.it/1y1udm4",
+     "ups": 3707,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "Still waiting to play my Switch 2 for the first time",
+     "image": "https://i.redd.it/xvq2tf0ozf4i1.png",
+     "url": "https://redd.it/1y80bn5",
+     "ups": 47,
+     "sub": "r/memes"
+    },
+    {
+     "title": "This happened to me today, dafuq is wrong with me?",
+     "image": "https://i.redd.it/xg9y0q7fvq4i1.gif",
+     "url": "https://redd.it/1y972ly",
+     "ups": 96,
+     "sub": "r/memes"
+    },
+    {
+     "title": "It was always the same",
+     "image": "https://i.redd.it/0egmffra0e4i1.png",
+     "url": "https://redd.it/1y7rakh",
+     "ups": 465,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Suddenly everything tastes better..",
+     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
+     "url": "https://redd.it/1y98dqb",
+     "ups": 1463,
      "sub": "r/memes"
     },
     {
      "title": "You either die a Chrome user or live long enough to install Firefox",
      "image": "https://i.redd.it/yqoq0p9m7f4i1.png",
      "url": "https://redd.it/1y7wygs",
-     "ups": 16706,
+     "ups": 17053,
      "sub": "r/memes"
     },
     {
-     "title": "A Muppet Family Christmas' Bad Ending",
-     "image": "https://i.redd.it/90p27sq0el4i1.png",
-     "url": "https://redd.it/1y8l7uq",
-     "ups": 147,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Built for off-road conditions btw",
-     "image": "https://i.redd.it/w143269g4e4i1.gif",
-     "url": "https://redd.it/1y7rtu6",
-     "ups": 322,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Frollo is a very relatable villain; uncomfortably, yes, but relatable.",
-     "image": "https://i.redd.it/x6oimcqpzk4i1.png",
-     "url": "https://redd.it/1y8jkk4",
-     "ups": 588,
-     "sub": "r/memes"
-    },
-    {
-     "title": "I lowkey feel bad for them",
-     "image": "https://i.redd.it/nn4c1qsnxe4i1.gif",
-     "url": "https://redd.it/1y7vp43",
-     "ups": 867,
+     "title": "How it feels starting a show you swore you wouldn't get into",
+     "image": "https://i.redd.it/85bxihf03h4i1.png",
+     "url": "https://redd.it/1y84olb",
+     "ups": 294,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-30T15:46:37.539188+00:00",
+   "fetched_at": "2026-11-30T16:16:43.431081+00:00",
    "stale": false,
    "items": [
     {
      "kind": "Bluesky trend",
-     "text": "Van Hollen challenges Schumer",
+     "text": "Spain votes in general election",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/016a42d6d7b8",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "BAAJA permitting reform bill",
+     "text": "Viral dry-canned burgers post",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9c4fc14181b0",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/acd0c1506715",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Flash flood risk for Southern California",
+     "text": "ChatGPT summaries vs. reading Aristotle",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1e928cdf7a99",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Alleged abuse in ICE detention",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/57488c531adf",
      "likes": 0,
      "image": ""
     },
@@ -216,25 +224,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Thanksgiving Day celebrations",
+     "text": "Earthquake off Manhattan Beach",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Avengers: Doomsday fan theories",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Rebel canners and botulism risks",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ea6ba0bc1b41",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
      "likes": 0,
      "image": ""
     },
@@ -248,14 +240,6 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Deshaun Watson suffers significant injury",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/feaa8f366ee0",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
      "text": "GTA VI's Jason and Lucia",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
@@ -264,17 +248,33 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Spain votes in general election",
+     "text": "Flash flood risk for Southern California",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/016a42d6d7b8",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
+     "text": "NFL Week 12 Sunday games",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5dc4a32df54a",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Conservatives rethink move to Texas",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2899359bbcb5",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Musk's USAID cuts and child deaths",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/68567f362007",
      "likes": 0,
      "image": ""
     },
@@ -283,7 +283,7 @@
      "text": "It's uncanny",
      "author": "memes",
      "url": "https://lemmy.world/post/55037733",
-     "likes": 63,
+     "likes": 115,
      "image": "https://lemmy.world/pictrs/image/1f4e3f55-4c4e-4f23-9804-c5ecca150997.jpeg"
     },
     {
@@ -291,7 +291,7 @@
      "text": "Secret society",
      "author": "Comic Strips",
      "url": "https://lemmy.world/post/55037713",
-     "likes": 61,
+     "likes": 116,
      "image": "https://lemmy.world/pictrs/image/43bb11dd-1845-4d10-b594-5958bbc6fa9d.jpeg"
     },
     {
@@ -299,25 +299,25 @@
      "text": "You're being less productive than you should be",
      "author": "Lemmy Shitpost",
      "url": "https://lemmy.world/post/55037793",
-     "likes": 45,
+     "likes": 84,
      "image": "https://lemmy.world/pictrs/image/0731cb5a-2e06-458f-b2e4-68f9ee5a63ec.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "live action rule",
-     "author": "196",
-     "url": "https://sh.itjust.works/post/70716038",
-     "likes": 35,
-     "image": "https://sh.itjust.works/pictrs/image/01969ed3-55bd-4a9e-83a9-29952b7e2088.jpeg"
+     "text": "WE STAND FOR THE KNEEL",
+     "author": "Lemmy Shitpost",
+     "url": "https://sh.itjust.works/post/70716759",
+     "likes": 53,
+     "image": "https://lemmy.world/pictrs/image/5157330c-4193-4e6c-91ad-1636d894a393.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-30T15:46:38.144003+00:00",
+   "fetched_at": "2026-11-30T16:16:44.050107+00:00",
    "stale": false,
    "items": [
     {
-     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
+     "text": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
      "source": "Programming joke"
     },
     {
@@ -325,40 +325,40 @@
      "source": "Programming joke"
     },
     {
-     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
+     "text": "Debugging: Removing the needles from the haystack.",
      "source": "Programming joke"
     },
     {
-     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
+     "text": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
      "source": "Programming joke"
     },
     {
-     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
+     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
      "source": "Programming joke"
     },
     {
-     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
+     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
      "source": "Programming joke"
     },
     {
-     "text": "We all know where the Big Apple is but does anyone know where the Minneapolis?",
+     "text": "What did the fish say when it swam into a wall? Damn!",
      "source": "Dad joke"
     },
     {
-     "text": "You know that cemetery up the road? People are dying to get in there.",
+     "text": "What do you call an eagle who can play the piano? Talonted!",
      "source": "Dad joke"
     },
     {
-     "text": "Astronomers got tired watching the moon go around the earth for 24 hours. They decided to call it a day.",
+     "text": "To the person who stole my anti-depressant pills: I hope you're happy now.",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "All suspects are trending until proven funny.",
-  "meme_stash": "Evidence bags full of memes. Again.",
-  "elsewhere": "Other platforms are talking. We listen so you don't have to.",
-  "interrogation": "Under the lamp, every joke talks."
+  "most_wanted": "Booked for excessive virality. No bail.",
+  "meme_stash": "Contraband humor, seized hourly.",
+  "elsewhere": "Witness reports from across the social streets.",
+  "interrogation": "We asked the jokes nicely. They confessed."
  }
 }
