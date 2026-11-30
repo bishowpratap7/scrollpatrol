@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T09:15:04.783418+00:00",
+ "generated_at": "2026-11-30T09:45:10.052859+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,77 +89,56 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-30T09:15:02.115794+00:00",
+   "fetched_at": "2026-11-30T09:45:07.712508+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "oOfOnePrimeChecker",
+     "image": "https://i.redd.it/dw8z1onwt73i1.png",
+     "url": "https://redd.it/1y2xogr",
+     "ups": 6376,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "doesPEqualNp",
+     "image": "https://i.redd.it/2ypi9rxyw74i1.png",
+     "url": "https://redd.it/1y73qx9",
+     "ups": 1213,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "everySingleAiThreadOnHackerNews",
+     "image": "https://i.redd.it/6zldbbi3tp4i1.png",
+     "url": "https://redd.it/1y93h1w",
+     "ups": 21,
+     "sub": "r/ProgrammerHumor"
+    },
     {
      "title": "itIsWithGreatPleasureToAnnounceMyFirstCommit",
      "image": "https://i.redd.it/pxb629pb9o2i1.gif",
      "url": "https://redd.it/1y0qxvd",
-     "ups": 524,
+     "ups": 520,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "dutchAiTranslatedJustFinishedAsHeJustCame",
-     "image": "https://i.redd.it/mihtmnz2fs2i1.png",
-     "url": "https://redd.it/1y16m3c",
-     "ups": 24,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "thanksWebSphere",
-     "image": "https://i.redd.it/oern6i93ki2i1.png",
-     "url": "https://redd.it/1y02ivk",
-     "ups": 500,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "commentsInJson",
-     "image": "https://i.redd.it/qpbfr7yx6x2i1.png",
-     "url": "https://redd.it/1y1rd5z",
-     "ups": 5980,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "stateManagementOverseas",
-     "image": "https://i.redd.it/y7odlsm0dk2i1.png",
-     "url": "https://redd.it/1y089ix",
-     "ups": 273,
+     "title": "toShellOrNotToShell",
+     "image": "https://i.redd.it/b9vil1p6t44i1.png",
+     "url": "https://redd.it/1y6q0yt",
+     "ups": 1452,
      "sub": "r/ProgrammerHumor"
     },
     {
      "title": "riemannHypothesisSolved",
      "image": "https://i.redd.it/7313n4ui5y2i1.png",
      "url": "https://redd.it/1y1udm4",
-     "ups": 3707,
+     "ups": 3709,
      "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "and feel free to throw in some groceries in my stockings!",
-     "image": "https://i.redd.it/w1gy175p3p4i1.png",
-     "url": "https://redd.it/1y917gi",
-     "ups": 325,
-     "sub": "r/memes"
-    },
-    {
-     "title": "It was always the same",
-     "image": "https://i.redd.it/0egmffra0e4i1.png",
-     "url": "https://redd.it/1y7rakh",
-     "ups": 440,
-     "sub": "r/memes"
     },
     {
      "title": "How it feels starting a show you swore you wouldn't get into",
      "image": "https://i.redd.it/85bxihf03h4i1.png",
      "url": "https://redd.it/1y84olb",
      "ups": 277,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Trying to manyfist it",
-     "image": "https://i.redd.it/e8vm3zeyac4i1.png",
-     "url": "https://redd.it/1y7k2xy",
-     "ups": 368,
      "sub": "r/memes"
     },
     {
@@ -170,18 +149,47 @@
      "sub": "r/memes"
     },
     {
-     "title": "I lowkey feel bad for them",
-     "image": "https://i.redd.it/nn4c1qsnxe4i1.gif",
-     "url": "https://redd.it/1y7vp43",
-     "ups": 820,
+     "title": "You either die a Chrome user or live long enough to install Firefox",
+     "image": "https://i.redd.it/yqoq0p9m7f4i1.png",
+     "url": "https://redd.it/1y7wygs",
+     "ups": 15759,
+     "sub": "r/memes"
+    },
+    {
+     "title": "It was always the same",
+     "image": "https://i.redd.it/0egmffra0e4i1.png",
+     "url": "https://redd.it/1y7rakh",
+     "ups": 440,
+     "sub": "r/memes"
+    },
+    {
+     "title": "A Muppet Family Christmas' Bad Ending",
+     "image": "https://i.redd.it/90p27sq0el4i1.png",
+     "url": "https://redd.it/1y8l7uq",
+     "ups": 142,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Seems like 90% of child names in fiction are either Timmy or Jimmy.",
+     "image": "https://i.redd.it/94nnk5iow84i1.png",
+     "url": "https://redd.it/1y785vm",
+     "ups": 4106,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-30T09:15:03.707989+00:00",
+   "fetched_at": "2026-11-30T09:45:08.989652+00:00",
    "stale": false,
    "items": [
+    {
+     "kind": "Bluesky trend",
+     "text": "Spain votes in general election",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/016a42d6d7b8",
+     "likes": 0,
+     "image": ""
+    },
     {
      "kind": "Bluesky trend",
      "text": "Trump family crypto token crash",
@@ -192,33 +200,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump's agenda after midterm elections",
+     "text": "Boreen daily trivia scores",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b032580ca23d",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Avengers: Doomsday fan theories",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "AI may threaten encryption",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "CBS reveals China-owned Nvidia buyers",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6d6ef12d751f",
      "likes": 0,
      "image": ""
     },
@@ -232,25 +216,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Chiefs bench Harrison Butker",
+     "text": "AI may threaten encryption",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0dfb22cc66a0",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Rick Rubin's AI creativity comments",
+     "text": "Mike Love dies at 85",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b0d4a1e1ccd5",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Hobbies women find attractive",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2917eb4fd266",
      "likes": 0,
      "image": ""
     },
@@ -264,9 +240,33 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Burnham's UK-EU deal",
+     "text": "Thanksgiving Day celebrations",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9978857c5efa",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Jensen Huang heads to Capitol Hill",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Blade Runner 2099 on Prime Video",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/40b3fbb40d6b",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Duterte trial begins at ICC",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/df9ea01b6cf4",
      "likes": 0,
      "image": ""
     },
@@ -280,76 +280,76 @@
     },
     {
      "kind": "Lemmy post",
+     "text": "This person is singlehandedly worth more than every single AI \"artist\" put together.",
+     "author": "Fuck AI",
+     "url": "https://lemmy.world/post/55027339",
+     "likes": 14,
+     "image": "https://lemmy.world/pictrs/image/adcfa489-b2e1-421f-a0c3-f109de668a74.png"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Ex-AfD-Mitglied gesteht Brandanschl\u00e4ge auf Parteib\u00fcros",
+     "author": "DACH - Deutschsprachige Community f\u00fcr Deutschland, \u00d6sterreich, Schweiz",
+     "url": "https://feddit.org/post/38658414",
+     "likes": 9,
+     "image": "https://lemmy.world/pictrs/image/4d500263-21d4-4b0e-81b3-ecf476b46800.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "meowmy",
+     "author": "Femcel Memes",
+     "url": "https://lemmy.world/post/55027018",
+     "likes": 11,
+     "image": "https://lemmy.world/pictrs/image/8215ca85-9c69-4877-9e14-391792234b2a.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
      "text": "Gateway",
      "author": "Curated Tumblr",
      "url": "https://lemmy.dbzer0.com/post/79154125",
-     "likes": 16,
+     "likes": 35,
      "image": "https://lemmy.world/pictrs/image/6c429acb-277c-4dcc-9968-21f3bc926152.webp"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Oh, golden-age Wattpad, how I miss you\ud83d\udc94",
-     "author": "Microblog Memes",
-     "url": "https://lemmy.today/post/64096776",
-     "likes": 38,
-     "image": "https://lemmy.world/pictrs/image/ebf435dd-3c27-441d-973b-802f508b80ee.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "European opposition mounts to AI data centre boom",
-     "author": "Fuck AI",
-     "url": "https://lemmy.world/post/55026546",
-     "likes": 8,
-     "image": "https://lemmy.world/pictrs/image/f76a4ab0-aac7-4320-acc2-24beb8a3370f.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Winter wonderland [OC]",
-     "author": "pics",
-     "url": "https://piefed.social/c/pics@lemmy.world/p/2659140/winter-wonderland-oc",
-     "likes": 22,
-     "image": "https://lemmy.world/pictrs/image/51f0dd9f-cd88-408f-b13d-542288ae2638.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-30T09:15:04.116009+00:00",
+   "fetched_at": "2026-11-30T09:45:09.369240+00:00",
    "stale": false,
    "items": [
-    {
-     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
-     "source": "Programming joke"
-    },
     {
      "text": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
      "source": "Programming joke"
     },
     {
-     "text": "\"We messed up the keming again guys.\"",
+     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
      "source": "Programming joke"
     },
     {
-     "text": "Have a great weekend!\nI hope your code behaves the same on Monday as it did on Friday.",
+     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
      "source": "Programming joke"
     },
     {
-     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
+     "text": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
      "source": "Programming joke"
     },
     {
-     "text": "I'm tired of following my dreams. I'm just going to ask them where they are going and meet up with them later.",
+     "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "The generation of random numbers is too important to be left to chance.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "What is red and smells like blue paint?\r\nRed paint!",
      "source": "Dad joke"
     },
     {
-     "text": "It's difficult to say what my wife does, she sells sea shells by the sea shore.",
+     "text": "\"Dad, I'm cold.\"\r\n\"Go stand in the corner, I hear it's 90 degrees.\"",
      "source": "Dad joke"
     },
     {
-     "text": "What do prisoners use to call each other? Cell phones.",
+     "text": "I've just written a song about a tortilla. Well, it is more of a rap really.",
      "source": "Dad joke"
     }
    ]
