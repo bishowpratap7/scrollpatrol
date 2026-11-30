@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T18:17:07.986859+00:00",
+ "generated_at": "2026-11-30T18:47:12.953164+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -179,38 +179,38 @@
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-30T18:17:06.618981+00:00",
+   "fetched_at": "2026-11-30T18:47:11.561936+00:00",
    "stale": false,
    "items": [
+    {
+     "kind": "Bluesky trend",
+     "text": "Cryptographers probe AI encryption rumor",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "BAAJA permitting reform bill",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9c4fc14181b0",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Ryan Gosling's Star Wars movie",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ed1df5db2c3a",
+     "likes": 0,
+     "image": ""
+    },
     {
      "kind": "Bluesky trend",
      "text": "UK rejects ban on bosses dating teen staff",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/57670abc81dc",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Conservatives rethink move to Texas",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2899359bbcb5",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Flash flood risk for Southern California",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Star Wars: Starfighter first look",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ed1df5db2c3a",
      "likes": 0,
      "image": ""
     },
@@ -232,33 +232,33 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Viral dry-canned burgers post",
+     "text": "GTA VI's Jason and Lucia",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/acd0c1506715",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Zelda: Ocarina of Time remake",
+     "text": "Avengers: Doomsday fan theories",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/62d26dc0b57e",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Mike Love dies at 85",
+     "text": "Flash flood risk for Southern California",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2917eb4fd266",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "St Andrew's Day",
+     "text": "ChatGPT summaries vs. reading Aristotle",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/de0df9fc0481",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1e928cdf7a99",
      "likes": 0,
      "image": ""
     },
@@ -283,49 +283,41 @@
      "text": "VENGEANCE",
      "author": "Comic Strips",
      "url": "https://piefed.blahaj.zone/c/comicstrips@lemmy.world/p/1108353/vengeance",
-     "likes": 45,
+     "likes": 94,
      "image": "https://lemmy.world/pictrs/image/34287a58-1f6d-4564-bd72-b7dd5d56a665.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "UK YouTuber is Being Sued For Nearly $200 Million by Build a Rocket Boy Over MindsEye's Failure",
-     "author": "Games",
-     "url": "https://pawb.social/post/53505864",
-     "likes": 36,
-     "image": "https://lemmy.world/pictrs/image/6f651589-3cee-4dfb-b3cd-61aae2147321.jpeg"
+     "text": "Pregnant women shouldn't be held in a concentration camp. ICE is holding a record number of pregnant women, and on October 3, 2025, it stopped counting the miscarriages in its custody.",
+     "author": "Crimes of ICE",
+     "url": "https://infosec.pub/post/55572596",
+     "likes": 24,
+     "image": ""
     },
     {
      "kind": "Lemmy post",
-     "text": "xkcd #3331: Home Advice",
-     "author": "xkcd",
-     "url": "https://lemmy.world/post/55043766",
-     "likes": 28,
-     "image": "https://lemmy.world/pictrs/image/258f5d54-bade-4dde-bc85-296b0e96bb74.png"
+     "text": "Raven disassembling part of an ALPR",
+     "author": "Corvids",
+     "url": "https://piefed.blahaj.zone/c/corvids@sopuli.xyz/p/1108365/raven-disassembling-part-of-an-alpr",
+     "likes": 29,
+     "image": "https://lemmy.world/pictrs/image/00cc3cbb-582a-4be9-80ba-7eeb98f989ea.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Thomas Cole, The Course Of Empire: Destruction, 1836, oil on canvas",
-     "author": "Traditional Art",
-     "url": "https://piefed.social/c/traditional_art@lemmy.world/p/2661260/thomas-cole-the-course-of-empire-destruction-1836-oil-on-canvas",
-     "likes": 12,
-     "image": "https://lemmy.world/pictrs/image/e344a103-1563-416a-a767-767c9a54bc34.jpeg"
+     "text": "33 Hours in Chains: Roughly 100 ICE Detainees, Including Children and Pregnant Women, Left Stranded on a Sweltering Plane in Bogot\u00e1",
+     "author": "Crimes of ICE",
+     "url": "https://infosec.pub/post/55572845",
+     "likes": 16,
+     "image": "https://lemmy.world/pictrs/image/0f46f6a2-0f98-4c53-a477-30d639cbd7c9.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-30T18:17:07.214350+00:00",
+   "fetched_at": "2026-11-30T18:47:12.227897+00:00",
    "stale": false,
    "items": [
     {
-     "text": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
-     "source": "Programming joke"
-    },
-    {
-     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
+     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
      "source": "Programming joke"
     },
     {
@@ -333,23 +325,31 @@
      "source": "Programming joke"
     },
     {
-     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
+     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
      "source": "Programming joke"
     },
     {
-     "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
+     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
      "source": "Programming joke"
     },
     {
-     "text": "What do you get hanging from Apple trees? Sore arms.",
+     "text": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Did you hear the one about the giant pickle?  He was kind of a big dill.",
      "source": "Dad joke"
     },
     {
-     "text": "Every machine in the coin factory broke down all of a sudden without explanation. It just doesn\u2019t make any cents.",
+     "text": "It\u2019s hard to explain puns to kleptomaniacs, because they take everything literally.",
      "source": "Dad joke"
     },
     {
-     "text": "Animal Fact #25: Most bobcats are not named bob.",
+     "text": "What kind of dog lives in a particle accelerator? A Fermilabrador Retriever.",
      "source": "Dad joke"
     }
    ]
