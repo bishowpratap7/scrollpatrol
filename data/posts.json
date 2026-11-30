@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T13:15:52.421985+00:00",
+ "generated_at": "2026-11-30T13:45:58.166546+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,70 +89,56 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-30T13:15:50.245273+00:00",
+   "fetched_at": "2026-11-30T13:45:55.291179+00:00",
    "stale": false,
    "items": [
-    {
-     "title": "itIsWithGreatPleasureToAnnounceMyFirstCommit",
-     "image": "https://i.redd.it/pxb629pb9o2i1.gif",
-     "url": "https://redd.it/1y0qxvd",
-     "ups": 518,
-     "sub": "r/ProgrammerHumor"
-    },
     {
      "title": "devAndProject",
      "image": "https://i.redd.it/6necvnddcp3i1.png",
      "url": "https://redd.it/1y507pk",
-     "ups": 7581,
+     "ups": 7594,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "weAllHaveThisAbility",
-     "image": "https://i.redd.it/0t8l11pa053i1.png",
-     "url": "https://redd.it/1y2lttc",
-     "ups": 305,
+     "title": "nonAIMeme",
+     "image": "https://i.redd.it/y1m4ytaqyx3i1.png",
+     "url": "https://redd.it/1y5ywa5",
+     "ups": 2300,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "whenTheBottomSheetAndTheBugReportBothNeedToExpand",
-     "image": "https://i.redd.it/m4xn2pgrm34i1.png",
-     "url": "https://redd.it/1y6m8ms",
-     "ups": 8,
+     "title": "compilersHateThisOneTrick",
+     "image": "https://i.redd.it/jmm944uup73i1.png",
+     "url": "https://redd.it/1y2x5i2",
+     "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "toShellOrNotToShell",
-     "image": "https://i.redd.it/b9vil1p6t44i1.png",
-     "url": "https://redd.it/1y6q0yt",
-     "ups": 1464,
+     "title": "aiProductivity",
+     "image": "https://i.redd.it/zclx20rsh34i1.png",
+     "url": "https://redd.it/1y6lqcs",
+     "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "iWantMyBrowserToBeAMemoryHog",
-     "image": "https://i.redd.it/kc0caqlcym3i1.png",
-     "url": "https://redd.it/1y4qogs",
-     "ups": 678,
+     "title": "technicallyCorrect",
+     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
+     "url": "https://redd.it/1y5vntt",
+     "ups": 1591,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "Gotta answer the bat signal",
-     "image": "https://i.redd.it/cub3b0a3cf4i1.png",
-     "url": "https://redd.it/1y7xi5f",
-     "ups": 241,
-     "sub": "r/memes"
+     "title": "getsBetterEveryHourIRefresh",
+     "image": "https://i.redd.it/sj3zl7x8wq3i1.png",
+     "url": "https://redd.it/1y557cw",
+     "ups": 8884,
+     "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "How it feels starting a show you swore you wouldn't get into",
-     "image": "https://i.redd.it/85bxihf03h4i1.png",
-     "url": "https://redd.it/1y84olb",
-     "ups": 287,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Seems like 90% of child names in fiction are either Timmy or Jimmy.",
-     "image": "https://i.redd.it/94nnk5iow84i1.png",
-     "url": "https://redd.it/1y785vm",
-     "ups": 4139,
+     "title": "It was always the same",
+     "image": "https://i.redd.it/0egmffra0e4i1.png",
+     "url": "https://redd.it/1y7rakh",
+     "ups": 452,
      "sub": "r/memes"
     },
     {
@@ -163,23 +149,37 @@
      "sub": "r/memes"
     },
     {
+     "title": "Frollo is a very relatable villain; uncomfortably, yes, but relatable.",
+     "image": "https://i.redd.it/x6oimcqpzk4i1.png",
+     "url": "https://redd.it/1y8jkk4",
+     "ups": 530,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Still waiting to play my Switch 2 for the first time",
+     "image": "https://i.redd.it/xvq2tf0ozf4i1.png",
+     "url": "https://redd.it/1y80bn5",
+     "ups": 42,
+     "sub": "r/memes"
+    },
+    {
+     "title": "I lowkey feel bad for them",
+     "image": "https://i.redd.it/nn4c1qsnxe4i1.gif",
+     "url": "https://redd.it/1y7vp43",
+     "ups": 854,
+     "sub": "r/memes"
+    },
+    {
      "title": "Who didn't cry for this?",
      "image": "https://i.redd.it/6m0x2fter84i1.png",
      "url": "https://redd.it/1y77gxl",
      "ups": 2354,
      "sub": "r/memes"
-    },
-    {
-     "title": "A Muppet Family Christmas' Bad Ending",
-     "image": "https://i.redd.it/90p27sq0el4i1.png",
-     "url": "https://redd.it/1y8l7uq",
-     "ups": 146,
-     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-30T13:15:51.094310+00:00",
+   "fetched_at": "2026-11-30T13:45:56.878881+00:00",
    "stale": false,
    "items": [
     {
@@ -195,6 +195,14 @@
      "text": "Rebel canners and botulism risks",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ea6ba0bc1b41",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Bird photography",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
      "likes": 0,
      "image": ""
     },
@@ -216,9 +224,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Deshaun Watson suffers significant injury",
+     "text": "AI may threaten encryption",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/feaa8f366ee0",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
      "likes": 0,
      "image": ""
     },
@@ -232,33 +240,25 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "NFL Week 12 Sunday games",
+     "text": "Deshaun Watson suffers significant injury",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5dc4a32df54a",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/feaa8f366ee0",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Bird photography",
+     "text": "Holiday food bank donations",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8ba284217058",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Mike Love dies at 85",
+     "text": "Hunger Games' Thanksgiving box office",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2917eb4fd266",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Macy's Thanksgiving Day Parade",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8099a383940e",
      "likes": 0,
      "image": ""
     },
@@ -280,76 +280,76 @@
     },
     {
      "kind": "Lemmy post",
+     "text": "Ms. Rachel Is Not Sorry For Saying \u201cF*ck\u201d: \u201cStop Killing Kids\u201d",
+     "author": "Fauxmoi",
+     "url": "https://sh.itjust.works/post/70710637",
+     "likes": 37,
+     "image": "https://lemmy.world/pictrs/image/39e12e1b-8f26-46e0-b455-2750e3983d20.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "2026-11-30 #0",
+     "author": "The Far Side",
+     "url": "https://discuss.online/post/49226973",
+     "likes": 24,
+     "image": "https://lemmy.world/pictrs/image/e376816a-4bcd-4619-b414-5d6603e51d6a.webp"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "2026-11-30 #2",
+     "author": "The Far Side",
+     "url": "https://discuss.online/post/49226975",
+     "likes": 21,
+     "image": "https://lemmy.world/pictrs/image/6b012ec2-2860-4b2c-8951-349e73630fa2.webp"
+    },
+    {
+     "kind": "Lemmy post",
      "text": "hyperfixation of the week",
      "author": "ADHD memes",
      "url": "https://lemmy.blahaj.zone/post/51120104",
-     "likes": 40,
+     "likes": 66,
      "image": "https://lemmy.world/pictrs/image/2d464d38-7efa-4ca6-8ab1-4fd1b0292129.webp"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Better duck",
-     "author": "Comic Strips",
-     "url": "https://lemmy.ca/post/74579354",
-     "likes": 38,
-     "image": ""
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Mound meeting",
-     "author": "Comic Strips",
-     "url": "https://lemmy.ca/post/74579351",
-     "likes": 24,
-     "image": "https://lemmy.world/pictrs/image/03ffc74f-c6bf-4dad-bfe4-790e89a59a0d.png"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Microrule post",
-     "author": "196",
-     "url": "https://sopuli.xyz/post/55287552",
-     "likes": 125,
-     "image": "https://lemmy.world/pictrs/image/7d701d9c-b606-4842-a5d3-7c29dcebb93e.webp"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-30T13:15:51.703001+00:00",
+   "fetched_at": "2026-11-30T13:45:57.507789+00:00",
    "stale": false,
    "items": [
     {
-     "text": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
+     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
      "source": "Programming joke"
     },
     {
-     "text": "I'd tell you a joke about NAT but I would have to translate.",
+     "text": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
      "source": "Programming joke"
     },
     {
-     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
+     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
      "source": "Programming joke"
     },
     {
-     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
+     "text": "\"We messed up the keming again guys.\"",
      "source": "Programming joke"
     },
     {
-     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
+     "text": "Debugging: Removing the needles from the haystack.",
      "source": "Programming joke"
     },
     {
-     "text": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
+     "text": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
      "source": "Programming joke"
     },
     {
-     "text": "What has ears but cannot hear? A field of corn.",
+     "text": "What do you call a magician who has lost their magic? Ian.",
      "source": "Dad joke"
     },
     {
-     "text": "My pet mouse 'Elvis' died last night. He was caught in a trap..",
+     "text": "Just read a few facts about frogs. They were ribbiting.",
      "source": "Dad joke"
     },
     {
-     "text": "I saw my husband trip and fall while carrying a laundry basket full of ironed clothes. I watched it all unfold.",
+     "text": "What do you call a droid that takes the long way around? R2 detour.",
      "source": "Dad joke"
     }
    ]
