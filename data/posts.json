@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T21:48:04.029379+00:00",
+ "generated_at": "2026-11-30T22:19:13.782388+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,21 +89,35 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-30T21:48:00.084597+00:00",
+   "fetched_at": "2026-11-30T22:18:05.985370+00:00",
    "stale": false,
    "items": [
     {
-     "title": "pythonSlow",
-     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
-     "url": "https://redd.it/1y2krvn",
-     "ups": 12102,
+     "title": "devAndProject",
+     "image": "https://i.redd.it/6necvnddcp3i1.png",
+     "url": "https://redd.it/1y507pk",
+     "ups": 7665,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "theOfficialWebsiteOfGTA6UsesJSONasAReferenceToOneOfItsCharactersBeingNamedJason",
-     "image": "https://i.redd.it/q5z7xpv1yr3i1.png",
-     "url": "https://redd.it/1y59oah",
+     "title": "semiJoinHasCommitmentIssues",
+     "image": "https://i.redd.it/im1qh0ihzx3i1.png",
+     "url": "https://redd.it/1y5yyvz",
      "ups": 0,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "heDiscoveredCoding",
+     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
+     "url": "https://redd.it/1y7dg1q",
+     "ups": 17478,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "riemannHypothesisSolved",
+     "image": "https://i.redd.it/7313n4ui5y2i1.png",
+     "url": "https://redd.it/1y1udm4",
+     "ups": 3703,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -114,38 +128,24 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "versionControl",
-     "image": "https://i.redd.it/8oyh0yrg144i1.png",
-     "url": "https://redd.it/1y6nka4",
-     "ups": 1591,
+     "title": "interestingTimes",
+     "image": "https://i.redd.it/6s2ekr7mut2i1.png",
+     "url": "https://redd.it/1y1dz0b",
+     "ups": 3851,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "whenTheBottomSheetAndTheBugReportBothNeedToExpand",
-     "image": "https://i.redd.it/m4xn2pgrm34i1.png",
-     "url": "https://redd.it/1y6m8ms",
-     "ups": 10,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "diffVsCodeReviewNowadaysDotMD",
-     "image": "https://i.redd.it/ts8yatkr6r3i1.png",
-     "url": "https://redd.it/1y56a13",
-     "ups": 264,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "It was always the same",
-     "image": "https://i.redd.it/0egmffra0e4i1.png",
-     "url": "https://redd.it/1y7rakh",
-     "ups": 473,
+     "title": "This happened to me today, dafuq is wrong with me?",
+     "image": "https://i.redd.it/xg9y0q7fvq4i1.gif",
+     "url": "https://redd.it/1y972ly",
+     "ups": 160,
      "sub": "r/memes"
     },
     {
-     "title": "Suddenly everything tastes better..",
-     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
-     "url": "https://redd.it/1y98dqb",
-     "ups": 3100,
+     "title": "A Muppet Family Christmas' Bad Ending",
+     "image": "https://i.redd.it/90p27sq0el4i1.png",
+     "url": "https://redd.it/1y8l7uq",
+     "ups": 160,
      "sub": "r/memes"
     },
     {
@@ -156,30 +156,30 @@
      "sub": "r/memes"
     },
     {
-     "title": "Playing racing games with a keyboard.",
-     "image": "https://i.redd.it/i0vc6mzfqs4i1.png",
-     "url": "https://redd.it/1y9gi8r",
-     "ups": 128,
+     "title": "Suddenly everything tastes better..",
+     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
+     "url": "https://redd.it/1y98dqb",
+     "ups": 3686,
      "sub": "r/memes"
     },
     {
-     "title": "Reminder about your daily quest",
-     "image": "https://i.redd.it/ej2k9cf9vr4i1.png",
-     "url": "https://redd.it/1y9bnlc",
-     "ups": 143,
+     "title": "Now, it is brutal.",
+     "image": "https://i.redd.it/msntpo4g2m4i1.gif",
+     "url": "https://redd.it/1y8ok6o",
+     "ups": 16442,
      "sub": "r/memes"
     },
     {
-     "title": "We don't talk about it",
-     "image": "https://i.redd.it/jqyqsecjas4i1.png",
-     "url": "https://redd.it/1y9dy3y",
-     "ups": 12,
+     "title": "It's all just boiling water",
+     "image": "https://i.redd.it/oa2djqod5s4i1.png",
+     "url": "https://redd.it/1y9d5r3",
+     "ups": 2101,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-30T21:48:02.584687+00:00",
+   "fetched_at": "2026-11-30T22:19:12.781921+00:00",
    "stale": false,
    "items": [
     {
@@ -187,6 +187,22 @@
      "text": "Things missed from the 2000s",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/16f104c3763b",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Cryptographers probe AI encryption rumor",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Steam cancels February Next Fest",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e86fab79578f",
      "likes": 0,
      "image": ""
     },
@@ -200,25 +216,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Russia's war in Ukraine continues",
+     "text": "Melania Trump unveils White House Christmas decor",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Van Hollen challenges Schumer",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Rebel canners and botulism risks",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ea6ba0bc1b41",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/067678d9b69d",
      "likes": 0,
      "image": ""
     },
@@ -240,6 +240,14 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "UK rejects ban on bosses dating teen staff",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/57670abc81dc",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Knicks skip White House visit",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/20c54bb24e96",
@@ -248,25 +256,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "First look at live-action Voltron",
+     "text": "Rebel canners and botulism risks",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7537dcc8be09",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ea6ba0bc1b41",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Cryptographers probe AI encryption rumor",
+     "text": "Van Hollen challenges Schumer",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Melania Trump unveils White House Christmas decor",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/067678d9b69d",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
      "likes": 0,
      "image": ""
     },
@@ -283,49 +283,57 @@
      "text": "Make it stop!",
      "author": "TenForward: Where Every Vulcan Knows Your Name",
      "url": "https://piefed.world/c/tenforward/p/1565854/make-it-stop",
-     "likes": 23,
+     "likes": 55,
      "image": "https://lemmy.world/pictrs/image/c27d82f5-337c-477a-a4a7-ab1c764b01fd.webp"
     },
     {
      "kind": "Lemmy post",
-     "text": "doctors said it's terminal \ud83d\ude14",
-     "author": "Femcel Memes",
-     "url": "https://sh.itjust.works/post/70732982",
-     "likes": 25,
-     "image": "https://lemmy.world/pictrs/image/1ffc72e6-90a6-4d6e-9650-ac235add9679.jpeg"
+     "text": "Windows XP to modem Arch is definitely an upgrade",
+     "author": "Trans Memes",
+     "url": "https://lemmy.blahaj.zone/post/51140044",
+     "likes": 36,
+     "image": "https://lemmy.world/pictrs/image/0da95e6b-80e5-4881-b2bd-a02f1d131033.webp"
     },
     {
      "kind": "Lemmy post",
-     "text": "Apex ruletor",
-     "author": "196",
-     "url": "https://lemmy.dbzer0.com/post/79179536",
+     "text": "Star Trek Feud",
+     "author": "TenForward: Where Every Vulcan Knows Your Name",
+     "url": "https://lemmy.world/post/55052900",
+     "likes": 20,
+     "image": "https://lemmy.world/pictrs/image/bf6a4d72-a258-45e2-8de3-31bb0031816f.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Life's Purpose Begins After Death",
+     "author": "Lemmy Shitpost",
+     "url": "https://lemmy.world/post/55051873",
      "likes": 76,
-     "image": "https://lemmy.world/pictrs/image/9a452b7d-773b-4cb6-a2a2-0fc8274864f6.webp"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "It Was a Big Month for Cranberries, and It Will Undoubtedly Continue Forever",
-     "author": "The Onion",
-     "url": "https://lemmus.org/post/27296338",
-     "likes": 22,
-     "image": "https://lemmy.world/pictrs/image/0a2ea404-128f-46ec-9c29-0a3f14472df8.png"
+     "image": "https://lemmy.world/pictrs/image/b9543557-80ec-47b7-9bc2-12dbd510596c.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-30T21:48:03.079368+00:00",
+   "fetched_at": "2026-11-30T22:19:13.339677+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
+     "text": "Knock knock.\nWho's there?\nRecursion.\nRecursion who?\nKnock knock.",
      "source": "Programming joke"
     },
     {
-     "text": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
+     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
      "source": "Programming joke"
     },
     {
-     "text": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
+     "text": "I've got a really good UDP joke to tell you but I don\u2019t know if you'll get it.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
      "source": "Programming joke"
     },
     {
@@ -333,32 +341,24 @@
      "source": "Programming joke"
     },
     {
-     "text": "The generation of random numbers is too important to be left to chance.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "How do you make a hankie dance? Put a little boogie in it.",
+     "text": "What did the judge say to the dentist? Do you swear to pull the tooth, the whole tooth and nothing but the tooth?",
      "source": "Dad joke"
     },
     {
-     "text": "People are making apocalypse jokes like there\u2019s no tomorrow.",
+     "text": "What are the strongest days of the week? Saturday and Sunday...the rest are weekdays.",
      "source": "Dad joke"
     },
     {
-     "text": "How did Darth Vader know what Luke was getting for Christmas? He felt his presents.",
+     "text": "What's the difference between a guitar and a fish? You can tune a guitar but you can't \"tuna\" fish!",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "All suspects are trending until proven funny.",
-  "meme_stash": "Evidence bags full of memes. Again.",
-  "elsewhere": "Other platforms are talking. We listen so you don't have to.",
-  "interrogation": "Under the lamp, every joke talks."
+  "most_wanted": "Booked for excessive virality. No bail.",
+  "meme_stash": "Contraband humor, seized hourly.",
+  "elsewhere": "Witness reports from across the social streets.",
+  "interrogation": "We asked the jokes nicely. They confessed."
  }
 }
