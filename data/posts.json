@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T13:45:58.166546+00:00",
+ "generated_at": "2026-11-30T13:46:15.161060+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,21 +89,14 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-30T13:45:55.291179+00:00",
+   "fetched_at": "2026-11-30T13:46:11.735487+00:00",
    "stale": false,
    "items": [
     {
-     "title": "devAndProject",
-     "image": "https://i.redd.it/6necvnddcp3i1.png",
-     "url": "https://redd.it/1y507pk",
-     "ups": 7594,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "nonAIMeme",
-     "image": "https://i.redd.it/y1m4ytaqyx3i1.png",
-     "url": "https://redd.it/1y5ywa5",
-     "ups": 2300,
+     "title": "riemannHypothesisSolved",
+     "image": "https://i.redd.it/7313n4ui5y2i1.png",
+     "url": "https://redd.it/1y1udm4",
+     "ups": 3709,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -114,59 +107,59 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "aiProductivity",
-     "image": "https://i.redd.it/zclx20rsh34i1.png",
-     "url": "https://redd.it/1y6lqcs",
+     "title": "interestingTimes",
+     "image": "https://i.redd.it/6s2ekr7mut2i1.png",
+     "url": "https://redd.it/1y1dz0b",
+     "ups": 3850,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "weAllHaveThisAbility",
+     "image": "https://i.redd.it/0t8l11pa053i1.png",
+     "url": "https://redd.it/1y2lttc",
+     "ups": 303,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "rewriteItInRustTitanicEdition",
+     "image": "https://i.redd.it/rhdgtrw8574i1.png",
+     "url": "https://redd.it/1y70278",
+     "ups": 1940,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "itsCalledAllocation",
+     "image": "https://i.redd.it/xcrk8us4oq4i1.png",
+     "url": "https://redd.it/1y96ajv",
      "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "technicallyCorrect",
-     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
-     "url": "https://redd.it/1y5vntt",
-     "ups": 1591,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "getsBetterEveryHourIRefresh",
-     "image": "https://i.redd.it/sj3zl7x8wq3i1.png",
-     "url": "https://redd.it/1y557cw",
-     "ups": 8884,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "It was always the same",
-     "image": "https://i.redd.it/0egmffra0e4i1.png",
-     "url": "https://redd.it/1y7rakh",
-     "ups": 452,
+     "title": "Trying to manyfist it",
+     "image": "https://i.redd.it/e8vm3zeyac4i1.png",
+     "url": "https://redd.it/1y7k2xy",
+     "ups": 376,
      "sub": "r/memes"
     },
     {
-     "title": "Yes, my selfish plan worked",
-     "image": "https://i.redd.it/uzw0to522l4i1.gif",
-     "url": "https://redd.it/1y8jk4u",
-     "ups": 5514,
+     "title": "How it feels starting a show you swore you wouldn't get into",
+     "image": "https://i.redd.it/85bxihf03h4i1.png",
+     "url": "https://redd.it/1y84olb",
+     "ups": 287,
      "sub": "r/memes"
     },
     {
-     "title": "Frollo is a very relatable villain; uncomfortably, yes, but relatable.",
-     "image": "https://i.redd.it/x6oimcqpzk4i1.png",
-     "url": "https://redd.it/1y8jkk4",
-     "ups": 530,
+     "title": "and feel free to throw in some groceries in my stockings!",
+     "image": "https://i.redd.it/w1gy175p3p4i1.png",
+     "url": "https://redd.it/1y917gi",
+     "ups": 1108,
      "sub": "r/memes"
     },
     {
-     "title": "Still waiting to play my Switch 2 for the first time",
-     "image": "https://i.redd.it/xvq2tf0ozf4i1.png",
-     "url": "https://redd.it/1y80bn5",
-     "ups": 42,
-     "sub": "r/memes"
-    },
-    {
-     "title": "I lowkey feel bad for them",
-     "image": "https://i.redd.it/nn4c1qsnxe4i1.gif",
-     "url": "https://redd.it/1y7vp43",
-     "ups": 854,
+     "title": "You either die a Chrome user or live long enough to install Firefox",
+     "image": "https://i.redd.it/yqoq0p9m7f4i1.png",
+     "url": "https://redd.it/1y7wygs",
+     "ups": 16337,
      "sub": "r/memes"
     },
     {
@@ -175,11 +168,18 @@
      "url": "https://redd.it/1y77gxl",
      "ups": 2354,
      "sub": "r/memes"
+    },
+    {
+     "title": "I lowkey feel bad for them",
+     "image": "https://i.redd.it/nn4c1qsnxe4i1.gif",
+     "url": "https://redd.it/1y7vp43",
+     "ups": 854,
+     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-30T13:45:56.878881+00:00",
+   "fetched_at": "2026-11-30T13:46:13.416418+00:00",
    "stale": false,
    "items": [
     {
@@ -313,43 +313,43 @@
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-30T13:45:57.507789+00:00",
+   "fetched_at": "2026-11-30T13:46:14.111966+00:00",
    "stale": false,
    "items": [
     {
-     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
+     "text": "ASCII silly question, get a silly ANSI.",
      "source": "Programming joke"
     },
     {
-     "text": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
+     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
      "source": "Programming joke"
     },
     {
-     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
+     "text": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
      "source": "Programming joke"
     },
     {
-     "text": "\"We messed up the keming again guys.\"",
+     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
      "source": "Programming joke"
     },
     {
-     "text": "Debugging: Removing the needles from the haystack.",
+     "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
      "source": "Programming joke"
     },
     {
-     "text": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
+     "text": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
      "source": "Programming joke"
     },
     {
-     "text": "What do you call a magician who has lost their magic? Ian.",
+     "text": "It takes guts to be an organ donor.",
      "source": "Dad joke"
     },
     {
-     "text": "Just read a few facts about frogs. They were ribbiting.",
+     "text": "Why do crabs never give to charity? Because they\u2019re shellfish.",
      "source": "Dad joke"
     },
     {
-     "text": "What do you call a droid that takes the long way around? R2 detour.",
+     "text": "A red and a blue ship have just collided in the Caribbean. Apparently the survivors are marooned.",
      "source": "Dad joke"
     }
    ]
