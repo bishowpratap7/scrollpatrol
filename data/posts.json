@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T21:17:57.858369+00:00",
+ "generated_at": "2026-11-30T21:48:04.029379+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,78 +89,50 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-30T21:17:53.266124+00:00",
+   "fetched_at": "2026-11-30T21:48:00.084597+00:00",
    "stale": false,
    "items": [
     {
-     "title": "ninetyNineBottlesofBugs",
-     "image": "https://i.redd.it/dtrsows5ek2i1.png",
-     "url": "https://redd.it/1y08eoq",
-     "ups": 632,
+     "title": "pythonSlow",
+     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
+     "url": "https://redd.it/1y2krvn",
+     "ups": 12102,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "theNumberOfAiSlopAppsCloggingAppStoreIsTooDamnHigh",
-     "image": "https://i.redd.it/ivyre6s2xr3i1.png",
-     "url": "https://redd.it/1y59j8p",
+     "title": "theOfficialWebsiteOfGTA6UsesJSONasAReferenceToOneOfItsCharactersBeingNamedJason",
+     "image": "https://i.redd.it/q5z7xpv1yr3i1.png",
+     "url": "https://redd.it/1y59oah",
      "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "nothingIsMorePermanentThanATemporaryFix",
-     "image": "https://i.redd.it/unfdlds1sr3i1.png",
-     "url": "https://redd.it/1y58vju",
-     "ups": 1831,
+     "title": "dutchAiTranslatedJustFinishedAsHeJustCame",
+     "image": "https://i.redd.it/mihtmnz2fs2i1.png",
+     "url": "https://redd.it/1y16m3c",
+     "ups": 22,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "approvedLgtm",
-     "image": "https://i.redd.it/e3qxiueyus3i1.png",
-     "url": "https://redd.it/1y5ehbi",
-     "ups": 594,
+     "title": "versionControl",
+     "image": "https://i.redd.it/8oyh0yrg144i1.png",
+     "url": "https://redd.it/1y6nka4",
+     "ups": 1591,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "weAllHaveThisAbility",
-     "image": "https://i.redd.it/0t8l11pa053i1.png",
-     "url": "https://redd.it/1y2lttc",
-     "ups": 300,
+     "title": "whenTheBottomSheetAndTheBugReportBothNeedToExpand",
+     "image": "https://i.redd.it/m4xn2pgrm34i1.png",
+     "url": "https://redd.it/1y6m8ms",
+     "ups": 10,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "interestingTimes",
-     "image": "https://i.redd.it/6s2ekr7mut2i1.png",
-     "url": "https://redd.it/1y1dz0b",
-     "ups": 3860,
+     "title": "diffVsCodeReviewNowadaysDotMD",
+     "image": "https://i.redd.it/ts8yatkr6r3i1.png",
+     "url": "https://redd.it/1y56a13",
+     "ups": 264,
      "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "Isaac Newton has the same question...",
-     "image": "https://i.redd.it/ls5nbfdwtg4i1.png",
-     "url": "https://redd.it/1y83pgv",
-     "ups": 1094,
-     "sub": "r/memes"
-    },
-    {
-     "title": "I lost count how many times I heard that.",
-     "image": "https://i.redd.it/xxaz9yavks4i1.png",
-     "url": "https://redd.it/1y9fibw",
-     "ups": 7,
-     "sub": "r/memes"
-    },
-    {
-     "title": "We don't talk about it",
-     "image": "https://i.redd.it/jqyqsecjas4i1.png",
-     "url": "https://redd.it/1y9dy3y",
-     "ups": 12,
-     "sub": "r/memes"
-    },
-    {
-     "title": "You either die a Chrome user or live long enough to install Firefox",
-     "image": "https://i.redd.it/yqoq0p9m7f4i1.png",
-     "url": "https://redd.it/1y7wygs",
-     "ups": 17610,
-     "sub": "r/memes"
     },
     {
      "title": "It was always the same",
@@ -170,31 +142,75 @@
      "sub": "r/memes"
     },
     {
-     "title": "A Muppet Family Christmas' Bad Ending",
-     "image": "https://i.redd.it/90p27sq0el4i1.png",
-     "url": "https://redd.it/1y8l7uq",
-     "ups": 154,
+     "title": "Suddenly everything tastes better..",
+     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
+     "url": "https://redd.it/1y98dqb",
+     "ups": 3100,
+     "sub": "r/memes"
+    },
+    {
+     "title": "How it feels starting a show you swore you wouldn't get into",
+     "image": "https://i.redd.it/85bxihf03h4i1.png",
+     "url": "https://redd.it/1y84olb",
+     "ups": 315,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Playing racing games with a keyboard.",
+     "image": "https://i.redd.it/i0vc6mzfqs4i1.png",
+     "url": "https://redd.it/1y9gi8r",
+     "ups": 128,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Reminder about your daily quest",
+     "image": "https://i.redd.it/ej2k9cf9vr4i1.png",
+     "url": "https://redd.it/1y9bnlc",
+     "ups": 143,
+     "sub": "r/memes"
+    },
+    {
+     "title": "We don't talk about it",
+     "image": "https://i.redd.it/jqyqsecjas4i1.png",
+     "url": "https://redd.it/1y9dy3y",
+     "ups": 12,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-30T21:17:56.127209+00:00",
+   "fetched_at": "2026-11-30T21:48:02.584687+00:00",
    "stale": false,
    "items": [
     {
      "kind": "Bluesky trend",
-     "text": "BAAJA permitting reform bill",
+     "text": "Things missed from the 2000s",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9c4fc14181b0",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/16f104c3763b",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Alleged abuse in ICE detention",
+     "text": "Flash flood risk for Southern California",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/57488c531adf",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Russia's war in Ukraine continues",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Van Hollen challenges Schumer",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
      "likes": 0,
      "image": ""
     },
@@ -224,14 +240,6 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Flash flood risk for Southern California",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
      "text": "Knicks skip White House visit",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/20c54bb24e96",
@@ -240,9 +248,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Things missed from the 2000s",
+     "text": "First look at live-action Voltron",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/16f104c3763b",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7537dcc8be09",
      "likes": 0,
      "image": ""
     },
@@ -256,14 +264,6 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Bird photography",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
      "text": "Melania Trump unveils White House Christmas decor",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/067678d9b69d",
@@ -272,84 +272,84 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Van Hollen challenges Schumer",
+     "text": "Spain votes in general election",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/924ca54a3f43",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Lemmy post",
-     "text": "Stealth level 30",
-     "author": "cats",
-     "url": "https://lemmy.dbzer0.com/post/79178817",
-     "likes": 77,
-     "image": "https://lemmy.world/pictrs/image/f0a50942-d3e6-4fa5-ab1c-5ad97ad9f07c.webp"
+     "text": "Make it stop!",
+     "author": "TenForward: Where Every Vulcan Knows Your Name",
+     "url": "https://piefed.world/c/tenforward/p/1565854/make-it-stop",
+     "likes": 23,
+     "image": "https://lemmy.world/pictrs/image/c27d82f5-337c-477a-a4a7-ab1c764b01fd.webp"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "doctors said it's terminal \ud83d\ude14",
+     "author": "Femcel Memes",
+     "url": "https://sh.itjust.works/post/70732982",
+     "likes": 25,
+     "image": "https://lemmy.world/pictrs/image/1ffc72e6-90a6-4d6e-9650-ac235add9679.jpeg"
     },
     {
      "kind": "Lemmy post",
      "text": "Apex ruletor",
      "author": "196",
      "url": "https://lemmy.dbzer0.com/post/79179536",
-     "likes": 32,
+     "likes": 76,
      "image": "https://lemmy.world/pictrs/image/9a452b7d-773b-4cb6-a2a2-0fc8274864f6.webp"
     },
     {
      "kind": "Lemmy post",
-     "text": "Fact.",
-     "author": "Political Memes",
-     "url": "https://lemmy.dbzer0.com/post/79179156",
-     "likes": 58,
-     "image": "https://lemmy.world/pictrs/image/2f89f637-6c8e-4308-8bda-d7e115934cd5.webp"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Democrat fumes after House Intel panel excluded from Jensen Huang interview",
-     "author": "politics ",
-     "url": "https://lemmy.world/post/55051096",
-     "likes": 25,
-     "image": "https://lemmy.world/pictrs/image/7b84fa88-9f3a-4f0c-b5fd-028f3fe9a459.jpeg"
+     "text": "It Was a Big Month for Cranberries, and It Will Undoubtedly Continue Forever",
+     "author": "The Onion",
+     "url": "https://lemmus.org/post/27296338",
+     "likes": 22,
+     "image": "https://lemmy.world/pictrs/image/0a2ea404-128f-46ec-9c29-0a3f14472df8.png"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-30T21:17:56.537836+00:00",
+   "fetched_at": "2026-11-30T21:48:03.079368+00:00",
    "stale": false,
    "items": [
     {
-     "text": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
+     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
      "source": "Programming joke"
     },
     {
-     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
+     "text": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
      "source": "Programming joke"
     },
     {
-     "text": "// This line doesn't actually do anything, but the code stops working when I delete it.",
+     "text": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
      "source": "Programming joke"
     },
     {
-     "text": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
+     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
      "source": "Programming joke"
     },
     {
-     "text": "ASCII silly question, get a silly ANSI.",
+     "text": "The generation of random numbers is too important to be left to chance.",
      "source": "Programming joke"
     },
     {
-     "text": "\"We messed up the keming again guys.\"",
+     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
      "source": "Programming joke"
     },
     {
-     "text": "A police officer caught two kids playing with a firework and a car battery. He charged one and let the other one off.",
+     "text": "How do you make a hankie dance? Put a little boogie in it.",
      "source": "Dad joke"
     },
     {
-     "text": "I just wrote a book on reverse psychology. Do not read it!",
+     "text": "People are making apocalypse jokes like there\u2019s no tomorrow.",
      "source": "Dad joke"
     },
     {
-     "text": "I hate perforated lines, they're tearable.",
+     "text": "How did Darth Vader know what Luke was getting for Christmas? He felt his presents.",
      "source": "Dad joke"
     }
    ]
