@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T17:16:57.574143+00:00",
+ "generated_at": "2026-11-30T17:47:03.334951+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,42 +89,21 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-30T17:16:54.030709+00:00",
+   "fetched_at": "2026-11-30T17:47:00.149394+00:00",
    "stale": false,
    "items": [
     {
-     "title": "interestingTimes",
-     "image": "https://i.redd.it/6s2ekr7mut2i1.png",
-     "url": "https://redd.it/1y1dz0b",
-     "ups": 3856,
+     "title": "whenTheBottomSheetAndTheBugReportBothNeedToExpand",
+     "image": "https://i.redd.it/m4xn2pgrm34i1.png",
+     "url": "https://redd.it/1y6m8ms",
+     "ups": 9,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "compilersHateThisOneTrick",
-     "image": "https://i.redd.it/jmm944uup73i1.png",
-     "url": "https://redd.it/1y2x5i2",
-     "ups": 0,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "itIsWithGreatPleasureToAnnounceMyFirstCommit",
-     "image": "https://i.redd.it/pxb629pb9o2i1.gif",
-     "url": "https://redd.it/1y0qxvd",
-     "ups": 525,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "heDiscoveredCoding",
-     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
-     "url": "https://redd.it/1y7dg1q",
-     "ups": 17180,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "versionControl",
-     "image": "https://i.redd.it/8oyh0yrg144i1.png",
-     "url": "https://redd.it/1y6nka4",
-     "ups": 1581,
+     "title": "approvedLgtm",
+     "image": "https://i.redd.it/e3qxiueyus3i1.png",
+     "url": "https://redd.it/1y5ehbi",
+     "ups": 597,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -135,25 +114,25 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "Day 16 of NNN",
-     "image": "https://i.redd.it/kk5qqez6vr4i1.png",
-     "url": "https://redd.it/1y9bn1q",
-     "ups": 1,
-     "sub": "r/memes"
+     "title": "jobMarketRightNow",
+     "image": "https://i.redd.it/xgtpa27mkz2i1.png",
+     "url": "https://redd.it/1y200xx",
+     "ups": 590,
+     "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "Seems like 90% of child names in fiction are either Timmy or Jimmy.",
-     "image": "https://i.redd.it/94nnk5iow84i1.png",
-     "url": "https://redd.it/1y785vm",
-     "ups": 4175,
-     "sub": "r/memes"
+     "title": "getsBetterEveryHourIRefresh",
+     "image": "https://i.redd.it/sj3zl7x8wq3i1.png",
+     "url": "https://redd.it/1y557cw",
+     "ups": 8892,
+     "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "Isaac Newton has the same question...",
-     "image": "https://i.redd.it/ls5nbfdwtg4i1.png",
-     "url": "https://redd.it/1y83pgv",
-     "ups": 1086,
-     "sub": "r/memes"
+     "title": "learnedTheHardWay",
+     "image": "https://i.redd.it/u5lcmze1m94i1.png",
+     "url": "https://redd.it/1y7aw01",
+     "ups": 294,
+     "sub": "r/ProgrammerHumor"
     },
     {
      "title": "How it feels starting a show you swore you wouldn't get into",
@@ -163,23 +142,44 @@
      "sub": "r/memes"
     },
     {
-     "title": "Still waiting to play my Switch 2 for the first time",
-     "image": "https://i.redd.it/xvq2tf0ozf4i1.png",
-     "url": "https://redd.it/1y80bn5",
-     "ups": 47,
+     "title": "Gotta answer the bat signal",
+     "image": "https://i.redd.it/cub3b0a3cf4i1.png",
+     "url": "https://redd.it/1y7xi5f",
+     "ups": 247,
      "sub": "r/memes"
     },
     {
-     "title": "Hell nah, I ain't doing this shit",
-     "image": "https://i.redd.it/a9c478drqq4i1.png",
-     "url": "https://redd.it/1y96l58",
-     "ups": 38,
+     "title": "Suddenly everything tastes better..",
+     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
+     "url": "https://redd.it/1y98dqb",
+     "ups": 1463,
+     "sub": "r/memes"
+    },
+    {
+     "title": "It was always the same",
+     "image": "https://i.redd.it/0egmffra0e4i1.png",
+     "url": "https://redd.it/1y7rakh",
+     "ups": 465,
+     "sub": "r/memes"
+    },
+    {
+     "title": "and feel free to throw in some groceries in my stockings!",
+     "image": "https://i.redd.it/w1gy175p3p4i1.png",
+     "url": "https://redd.it/1y917gi",
+     "ups": 2562,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Built for off-road conditions btw",
+     "image": "https://i.redd.it/w143269g4e4i1.gif",
+     "url": "https://redd.it/1y7rtu6",
+     "ups": 327,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-30T17:16:56.168743+00:00",
+   "fetched_at": "2026-11-30T17:47:01.877380+00:00",
    "stale": false,
    "items": [
     {
@@ -200,9 +200,33 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "Arsenal vs. Manchester City",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6e818e7ebeb8",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Star Wars: Starfighter trailer",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ed1df5db2c3a",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Rebel canners and botulism risks",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ea6ba0bc1b41",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Viral dry-canned burgers post",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/acd0c1506715",
      "likes": 0,
      "image": ""
     },
@@ -224,38 +248,6 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Cryptographers probe AI encryption rumor",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Mike Love dies at 85",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2917eb4fd266",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Viral dry-canned burgers post",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/acd0c1506715",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "NFL Week 12 Sunday games",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5dc4a32df54a",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
      "text": "Flash flood risk for Southern California",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
@@ -264,42 +256,50 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "UK Home Office tightens crossbow laws",
+     "text": "Holiday food bank donations",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/95244674b57c",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8ba284217058",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Alleged abuse in ICE detention",
+     "text": "Burnham links benefits cyberattack to AI",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/57488c531adf",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2c26cca1e3f3",
      "likes": 0,
      "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "BAAJA permitting reform bill",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9c4fc14181b0",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Trump\u2019s Cuts to the Department of Justice Are Coming Back to Bite Him",
+     "author": "politics ",
+     "url": "https://pawb.social/post/53504907",
+     "likes": 34,
+     "image": "https://lemmy.world/pictrs/image/05fa387c-9d4d-435a-ba45-d33b484b0c27.jpeg"
     },
     {
      "kind": "Lemmy post",
      "text": "Management [FlorkOfCows]",
      "author": "Comic Strips",
      "url": "https://sh.itjust.works/post/70721827",
-     "likes": 22,
+     "likes": 44,
      "image": "https://lemmy.world/pictrs/image/83a46a96-9f22-4ac5-b047-f2d2c074b3d5.png"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "You'll thank yourself later.",
-     "author": "Lemmy Shitpost",
-     "url": "https://lemmy.zip/post/75937530",
-     "likes": 56,
-     "image": "https://lemmy.zip/pictrs/image/f5cc4681-3d20-4e44-8924-3f27dac39692.avif"
     },
     {
      "kind": "Lemmy post",
      "text": "Yes they do",
      "author": "196",
      "url": "https://reddthat.com/post/77488743",
-     "likes": 30,
+     "likes": 67,
      "image": "https://lemmy.world/pictrs/image/ae0a3e50-dc3e-44c7-a5d9-38faec094247.jpeg"
     },
     {
@@ -307,21 +307,29 @@
      "text": "hmmm",
      "author": "hmmm",
      "url": "https://lemmy.zip/post/75938746",
-     "likes": 19,
+     "likes": 48,
      "image": "https://lemmy.zip/pictrs/image/8bcbdbac-c6bd-4b23-9d23-2be46ef86bab.avif"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-30T17:16:56.825888+00:00",
+   "fetched_at": "2026-11-30T17:47:02.578315+00:00",
    "stale": false,
    "items": [
     {
-     "text": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+     "text": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
      "source": "Programming joke"
     },
     {
-     "text": "I've got a really good UDP joke to tell you but I don\u2019t know if you'll get it.",
+     "text": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "\"We messed up the keming again guys.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
      "source": "Programming joke"
     },
     {
@@ -329,27 +337,19 @@
      "source": "Programming joke"
     },
     {
-     "text": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
-     "source": "Programming joke"
-    },
-    {
      "text": "Debugging: Removing the needles from the haystack.",
      "source": "Programming joke"
     },
     {
-     "text": "I had a pair of racing snails. I removed their shells to make them more aerodynamic, but they became sluggish.",
+     "text": "Why don't skeletons ride roller coasters? They don't have the stomach for it.",
      "source": "Dad joke"
     },
     {
-     "text": "What do you do on a remote island? Try and find the TV island it belongs to.",
+     "text": "Why do we tell actors to \u201cbreak a leg?\u201d Because every play has a cast.",
      "source": "Dad joke"
     },
     {
-     "text": "Where do fish keep their money? In the riverbank",
+     "text": "Why did the melons plan a big wedding? Because they cantaloupe!",
      "source": "Dad joke"
     }
    ]
