@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T01:42:50.909266+00:00",
+ "generated_at": "2026-11-30T02:12:56.931537+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,14 +89,42 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-30T01:42:47.690667+00:00",
+   "fetched_at": "2026-11-30T02:12:53.698037+00:00",
    "stale": false,
    "items": [
     {
-     "title": "commentsInJson",
-     "image": "https://i.redd.it/qpbfr7yx6x2i1.png",
-     "url": "https://redd.it/1y1rd5z",
-     "ups": 5980,
+     "title": "approvedLgtm",
+     "image": "https://i.redd.it/e3qxiueyus3i1.png",
+     "url": "https://redd.it/1y5ehbi",
+     "ups": 572,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "technicallyCorrect",
+     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
+     "url": "https://redd.it/1y5vntt",
+     "ups": 1524,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "theOfficialWebsiteOfGTA6UsesJSONasAReferenceToOneOfItsCharactersBeingNamedJason",
+     "image": "https://i.redd.it/q5z7xpv1yr3i1.png",
+     "url": "https://redd.it/1y59oah",
+     "ups": 0,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "dutchAiTranslatedJustFinishedAsHeJustCame",
+     "image": "https://i.redd.it/mihtmnz2fs2i1.png",
+     "url": "https://redd.it/1y16m3c",
+     "ups": 23,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "oOfOnePrimeChecker",
+     "image": "https://i.redd.it/dw8z1onwt73i1.png",
+     "url": "https://redd.it/1y2xogr",
+     "ups": 6371,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -107,81 +135,61 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "nonAIMeme",
-     "image": "https://i.redd.it/y1m4ytaqyx3i1.png",
-     "url": "https://redd.it/1y5ywa5",
-     "ups": 2255,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "pythonSlow",
-     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
-     "url": "https://redd.it/1y2krvn",
-     "ups": 12092,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "compilersHateThisOneTrick",
-     "image": "https://i.redd.it/jmm944uup73i1.png",
-     "url": "https://redd.it/1y2x5i2",
-     "ups": 0,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "getsBetterEveryHourIRefresh",
-     "image": "https://i.redd.it/sj3zl7x8wq3i1.png",
-     "url": "https://redd.it/1y557cw",
-     "ups": 8863,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "Now, it is brutal.",
-     "image": "https://i.redd.it/msntpo4g2m4i1.gif",
-     "url": "https://redd.it/1y8ok6o",
-     "ups": 4004,
+     "title": "Built for off-road conditions btw",
+     "image": "https://i.redd.it/w143269g4e4i1.gif",
+     "url": "https://redd.it/1y7rtu6",
+     "ups": 310,
      "sub": "r/memes"
     },
     {
-     "title": "It WAS one time, though (OC creator)",
-     "image": "https://i.redd.it/uaz5aijuyg4i1.gif",
-     "url": "https://redd.it/1y848ik",
-     "ups": 9,
+     "title": "Kindred of my car.",
+     "image": "https://i.redd.it/zx9xylzxw54i1.gif",
+     "url": "https://redd.it/1y6u3ho",
+     "ups": 4384,
      "sub": "r/memes"
     },
     {
-     "title": "Trying to manyfist it",
-     "image": "https://i.redd.it/e8vm3zeyac4i1.png",
-     "url": "https://redd.it/1y7k2xy",
-     "ups": 345,
+     "title": "Seems like 90% of child names in fiction are either Timmy or Jimmy.",
+     "image": "https://i.redd.it/94nnk5iow84i1.png",
+     "url": "https://redd.it/1y785vm",
+     "ups": 4055,
      "sub": "r/memes"
     },
     {
-     "title": "Getting sentenced speedrun",
-     "image": "https://i.redd.it/hbw62lkx6m4i1.png",
-     "url": "https://redd.it/1y8p6e0",
+     "title": "\"we're not fake! We just try to keep a good mood\"",
+     "image": "https://i.redd.it/fme29y217n4i1.png",
+     "url": "https://redd.it/1y8tof4",
      "ups": 0,
      "sub": "r/memes"
     },
     {
-     "title": "Isaac Newton has the same question...",
-     "image": "https://i.redd.it/ls5nbfdwtg4i1.png",
-     "url": "https://redd.it/1y83pgv",
-     "ups": 940,
+     "title": "Gotta answer the bat signal",
+     "image": "https://i.redd.it/cub3b0a3cf4i1.png",
+     "url": "https://redd.it/1y7xi5f",
+     "ups": 222,
      "sub": "r/memes"
     },
     {
-     "title": "How it feels starting a show you swore you wouldn't get into",
-     "image": "https://i.redd.it/85bxihf03h4i1.png",
-     "url": "https://redd.it/1y84olb",
-     "ups": 217,
+     "title": "You either die a Chrome user or live long enough to install Firefox",
+     "image": "https://i.redd.it/yqoq0p9m7f4i1.png",
+     "url": "https://redd.it/1y7wygs",
+     "ups": 15029,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-30T01:42:49.552617+00:00",
+   "fetched_at": "2026-11-30T02:12:55.642973+00:00",
    "stale": false,
    "items": [
+    {
+     "kind": "Bluesky trend",
+     "text": "Alleged abuse in ICE detention",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/57488c531adf",
+     "likes": 0,
+     "image": ""
+    },
     {
      "kind": "Bluesky trend",
      "text": "Spain heads to snap election",
@@ -192,9 +200,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Victoria holds state election",
+     "text": "Thanksgiving Day celebrations",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
      "likes": 0,
      "image": ""
     },
@@ -216,6 +224,22 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "Bird photography",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Flash flood risk for Southern California",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "GTA VI's Jason and Lucia",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
@@ -232,49 +256,25 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Thanksgiving Day celebrations",
+     "text": "CBS reveals China-owned Nvidia buyers",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "\"Define cinema with a photo\" trend",
+     "text": "Victoria holds state election",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/062b0da2c4f0",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Hobbies women find attractive",
+     "text": "Van Hollen challenges Schumer",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b91d9d2c1b60",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Flash flood risk for Southern California",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Iran Starlink use allegations",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8cafa36f19d8",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
      "likes": 0,
      "image": ""
     },
@@ -283,7 +283,7 @@
      "text": "Goodnight",
      "author": "Comic Strips",
      "url": "https://eviltoast.org/post/33901617",
-     "likes": 152,
+     "likes": 182,
      "image": "https://lemmy.world/pictrs/image/36432369-bd84-437b-ae5a-e7401c148c8b.jpeg"
     },
     {
@@ -291,7 +291,7 @@
      "text": "Header and footer combined",
      "author": "Microblog Memes",
      "url": "https://eviltoast.org/post/33901511",
-     "likes": 152,
+     "likes": 174,
      "image": "https://lemmy.world/pictrs/image/1db9d56a-c127-4528-a808-ed6cf865243c.webp"
     },
     {
@@ -299,7 +299,7 @@
      "text": "Young people look for AI-proof jobs as career uncertainty grows",
      "author": "Australia",
      "url": "https://aussie.zone/post/38888066",
-     "likes": 44,
+     "likes": 49,
      "image": "https://lemmy.world/pictrs/image/ad40d4be-eb20-44be-beba-65347698447c.jpeg"
     },
     {
@@ -307,29 +307,17 @@
      "text": "Careful, guys and girls!  It turns out showing people evidence of TikTok supporting Trump is *racism!*",
      "author": "MeanwhileOnGrad",
      "url": "https://feddit.online/c/meanwhileongrad@sh.itjust.works/p/2151134/careful-guys-and-girls-it-turns-out-showing-people-evidence-of-tiktok-supporting-trump",
-     "likes": 16,
+     "likes": 21,
      "image": "https://lemmy.world/pictrs/image/dbfd20dc-4fe7-4669-930d-4e96614579b5.png"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-30T01:42:50.226429+00:00",
+   "fetched_at": "2026-11-30T02:12:56.301972+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
-     "source": "Programming joke"
-    },
-    {
-     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Have a great weekend!\nI hope your code behaves the same on Monday as it did on Friday.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
+     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
      "source": "Programming joke"
     },
     {
@@ -337,28 +325,40 @@
      "source": "Programming joke"
     },
     {
-     "text": "Knock knock.\nWho's there?\nRecursion.\nRecursion who?\nKnock knock.",
+     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
      "source": "Programming joke"
     },
     {
-     "text": "A man walked in to a bar with some asphalt on his arm. He said \u201cTwo beers please, one for me and one for the road.\u201d",
+     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Why was the robot angry? Because someone kept pressing his buttons!",
      "source": "Dad joke"
     },
     {
-     "text": "Why is there always a gate around cemeteries? Because people are always dying to get in.",
+     "text": "Where do you take someone who has been injured in a Peek-a-boo accident? To the I.C.U.",
      "source": "Dad joke"
     },
     {
-     "text": "What's the difference between roast beef and pea soup. Anyone can roast beef, but nobody can pee soup.",
+     "text": "Where does batman go to the bathroom? The batroom.",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "Booked for excessive virality. No bail.",
-  "meme_stash": "Contraband humor, seized hourly.",
-  "elsewhere": "Witness reports from across the social streets.",
-  "interrogation": "We asked the jokes nicely. They confessed."
+  "most_wanted": "Caught red-handed farming engagement.",
+  "meme_stash": "The stash grows. Nobody snitches.",
+  "elsewhere": "They post there. The party, however, is on X.",
+  "interrogation": "No dad joke survives interrogation."
  }
 }
