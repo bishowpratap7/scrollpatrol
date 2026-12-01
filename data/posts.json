@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T19:55:16.238658+00:00",
+ "generated_at": "2026-12-01T19:55:32.958043+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,28 +89,21 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-01T19:55:11.672161+00:00",
+   "fetched_at": "2026-12-01T19:55:29.096915+00:00",
    "stale": false,
    "items": [
     {
-     "title": "interestingTimes",
-     "image": "https://i.redd.it/6s2ekr7mut2i1.png",
-     "url": "https://redd.it/1y1dz0b",
-     "ups": 3855,
+     "title": "learnedTheHardWay",
+     "image": "https://i.redd.it/u5lcmze1m94i1.png",
+     "url": "https://redd.it/1y7aw01",
+     "ups": 332,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "heDiscoveredCoding",
-     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
-     "url": "https://redd.it/1y7dg1q",
-     "ups": 18238,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "fuckItWeBall",
-     "image": "https://i.redd.it/olciohqbhf3i1.png",
-     "url": "https://redd.it/1y3ug0u",
-     "ups": 204,
+     "title": "weAllHaveThisAbility",
+     "image": "https://i.redd.it/0t8l11pa053i1.png",
+     "url": "https://redd.it/1y2lttc",
+     "ups": 300,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -121,31 +114,31 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "yetAnotherJsonCommentsJoke",
-     "image": "https://i.redd.it/ipspl4jtve3i1.png",
-     "url": "https://redd.it/1y3r8ws",
-     "ups": 492,
+     "title": "rewriteItInRustTitanicEdition",
+     "image": "https://i.redd.it/rhdgtrw8574i1.png",
+     "url": "https://redd.it/1y70278",
+     "ups": 2106,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "letClaudeFixProduction",
-     "image": "https://i.redd.it/lr2vumalvy4i1.png",
-     "url": "https://redd.it/1ya6aas",
-     "ups": 3,
+     "title": "pythonSlow",
+     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
+     "url": "https://redd.it/1y2krvn",
+     "ups": 12103,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "I just want to have fun :(",
-     "image": "https://i.redd.it/qflq3fmh9y4i1.png",
-     "url": "https://redd.it/1ya3ac4",
-     "ups": 253,
-     "sub": "r/memes"
+     "title": "commentsInJson",
+     "image": "https://i.redd.it/qpbfr7yx6x2i1.png",
+     "url": "https://redd.it/1y1rd5z",
+     "ups": 5990,
+     "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "Suddenly everything tastes better..",
-     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
-     "url": "https://redd.it/1y98dqb",
-     "ups": 5976,
+     "title": "I stand prepared",
+     "image": "https://i.redd.it/a45vtw0evt4i1.png",
+     "url": "https://redd.it/1y9m9l1",
+     "ups": 172,
      "sub": "r/memes"
     },
     {
@@ -156,17 +149,17 @@
      "sub": "r/memes"
     },
     {
-     "title": "Survived another \"end of the world\"",
-     "image": "https://i.redd.it/wmh443lpey4i1.png",
-     "url": "https://redd.it/1ya3x52",
-     "ups": 2010,
+     "title": "Hell nah, I ain't doing this shit",
+     "image": "https://i.redd.it/a9c478drqq4i1.png",
+     "url": "https://redd.it/1y96l58",
+     "ups": 117,
      "sub": "r/memes"
     },
     {
-     "title": "renters will understand",
-     "image": "https://i.redd.it/044bc9w6gz4i1.png",
-     "url": "https://redd.it/1ya9cnq",
-     "ups": 14,
+     "title": "the real monsters of the outback",
+     "image": "https://i.redd.it/5t1ggsz2nu4i1.gif",
+     "url": "https://redd.it/1y9pths",
+     "ups": 58,
      "sub": "r/memes"
     },
     {
@@ -175,11 +168,18 @@
      "url": "https://redd.it/1y99plh",
      "ups": 56,
      "sub": "r/memes"
+    },
+    {
+     "title": "Yes, my selfish plan worked",
+     "image": "https://i.redd.it/uzw0to522l4i1.gif",
+     "url": "https://redd.it/1y8jk4u",
+     "ups": 6433,
+     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-01T19:55:14.869241+00:00",
+   "fetched_at": "2026-12-01T19:55:31.340528+00:00",
    "stale": false,
    "items": [
     {
@@ -299,7 +299,7 @@
      "text": "Misdirection",
      "author": "Microblog Memes",
      "url": "https://lemmy.world/post/55087886",
-     "likes": 74,
+     "likes": 75,
      "image": "https://lemmy.world/pictrs/image/e2ce82c8-7adb-4a28-a81c-ed5f72183cc3.jpeg"
     },
     {
@@ -313,15 +313,11 @@
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-01T19:55:15.666528+00:00",
+   "fetched_at": "2026-12-01T19:55:32.254555+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "\"We messed up the keming again guys.\"",
+     "text": "Debugging: Removing the needles from the haystack.",
      "source": "Programming joke"
     },
     {
@@ -329,27 +325,31 @@
      "source": "Programming joke"
     },
     {
-     "text": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
+     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
      "source": "Programming joke"
     },
     {
-     "text": "Knock knock.\nWho's there?\nRecursion.\nRecursion who?\nKnock knock.",
+     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
      "source": "Programming joke"
     },
     {
-     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
+     "text": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
      "source": "Programming joke"
     },
     {
-     "text": "My boss told me that he was going to fire the person with the worst posture. I have a hunch, it might be me.",
+     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
+     "source": "Programming joke"
+    },
+    {
+     "text": "I asked a frenchman if he played video games. He said \"Wii\"",
      "source": "Dad joke"
     },
     {
-     "text": "A farmer had 297 cows, when he rounded them up, he found he had 300",
+     "text": "Whiteboards ... are remarkable.",
      "source": "Dad joke"
     },
     {
-     "text": "Where do owls go to buy their baby clothes? The owlet malls.",
+     "text": "What does an angry pepper do? It gets jalape\u00f1o face.",
      "source": "Dad joke"
     }
    ]
