@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:52:22.811547+00:00",
+ "generated_at": "2026-12-01T11:22:29.455467+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,77 +89,56 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-01T10:52:19.173055+00:00",
+   "fetched_at": "2026-12-01T11:22:26.149483+00:00",
    "stale": false,
    "items": [
     {
-     "title": "versionControl",
-     "image": "https://i.redd.it/8oyh0yrg144i1.png",
-     "url": "https://redd.it/1y6nka4",
-     "ups": 1629,
+     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
+     "image": "https://i.redd.it/oc8vke7eel3i1.png",
+     "url": "https://redd.it/1y4ipsn",
+     "ups": 2943,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "rewriteItInRustTitanicEdition",
-     "image": "https://i.redd.it/rhdgtrw8574i1.png",
-     "url": "https://redd.it/1y70278",
-     "ups": 2058,
+     "title": "pythonSlow",
+     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
+     "url": "https://redd.it/1y2krvn",
+     "ups": 12101,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "aiProductivity",
-     "image": "https://i.redd.it/zclx20rsh34i1.png",
-     "url": "https://redd.it/1y6lqcs",
+     "title": "whenTheBottomSheetAndTheBugReportBothNeedToExpand",
+     "image": "https://i.redd.it/m4xn2pgrm34i1.png",
+     "url": "https://redd.it/1y6m8ms",
+     "ups": 11,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "toShellOrNotToShell",
+     "image": "https://i.redd.it/b9vil1p6t44i1.png",
+     "url": "https://redd.it/1y6q0yt",
+     "ups": 1539,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "devAndProject",
+     "image": "https://i.redd.it/6necvnddcp3i1.png",
+     "url": "https://redd.it/1y507pk",
+     "ups": 7746,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "thesePeopleAnnoyMe",
+     "image": "https://i.redd.it/6obc3sa54l3i1.png",
+     "url": "https://redd.it/1y4h7t0",
      "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "interestingTimes",
-     "image": "https://i.redd.it/6s2ekr7mut2i1.png",
-     "url": "https://redd.it/1y1dz0b",
-     "ups": 3854,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "riemannHypothesisSolved",
-     "image": "https://i.redd.it/7313n4ui5y2i1.png",
-     "url": "https://redd.it/1y1udm4",
-     "ups": 3710,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "jobMarketRightNow",
-     "image": "https://i.redd.it/xgtpa27mkz2i1.png",
-     "url": "https://redd.it/1y200xx",
-     "ups": 588,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "I stand prepared",
-     "image": "https://i.redd.it/a45vtw0evt4i1.png",
-     "url": "https://redd.it/1y9m9l1",
-     "ups": 129,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Isaac Newton has the same question...",
-     "image": "https://i.redd.it/ls5nbfdwtg4i1.png",
-     "url": "https://redd.it/1y83pgv",
-     "ups": 1144,
-     "sub": "r/memes"
-    },
-    {
-     "title": "You either die a Chrome user or live long enough to install Firefox",
-     "image": "https://i.redd.it/yqoq0p9m7f4i1.png",
-     "url": "https://redd.it/1y7wygs",
-     "ups": 18785,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Hell nah, I ain't doing this shit",
-     "image": "https://i.redd.it/a9c478drqq4i1.png",
-     "url": "https://redd.it/1y96l58",
-     "ups": 98,
+     "title": "This happened to me today, dafuq is wrong with me?",
+     "image": "https://i.redd.it/xg9y0q7fvq4i1.gif",
+     "url": "https://redd.it/1y972ly",
+     "ups": 217,
      "sub": "r/memes"
     },
     {
@@ -167,6 +146,27 @@
      "image": "https://i.redd.it/xxaz9yavks4i1.png",
      "url": "https://redd.it/1y9fibw",
      "ups": 28,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Suddenly everything tastes better..",
+     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
+     "url": "https://redd.it/1y98dqb",
+     "ups": 5477,
+     "sub": "r/memes"
+    },
+    {
+     "title": "A Muppet Family Christmas' Bad Ending",
+     "image": "https://i.redd.it/90p27sq0el4i1.png",
+     "url": "https://redd.it/1y8l7uq",
+     "ups": 166,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Now, it is brutal.",
+     "image": "https://i.redd.it/msntpo4g2m4i1.gif",
+     "url": "https://redd.it/1y8ok6o",
+     "ups": 18254,
      "sub": "r/memes"
     },
     {
@@ -179,22 +179,38 @@
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-01T10:52:21.240394+00:00",
+   "fetched_at": "2026-12-01T11:22:28.223951+00:00",
    "stale": false,
    "items": [
-    {
-     "kind": "Bluesky trend",
-     "text": "Russia's war in Ukraine continues",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
-     "likes": 0,
-     "image": ""
-    },
     {
      "kind": "Bluesky trend",
      "text": "World AIDS Day",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/da4608a5afb3",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Greens eye Victorian opposition role",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Steam cancels February Next Fest",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e86fab79578f",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Jensen Huang heads to Capitol Hill",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
      "likes": 0,
      "image": ""
     },
@@ -216,41 +232,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Channel 4 Huw Edwards documentary",
+     "text": "Bird photography",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/658416053524",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Canada detects AI-enabled cyber intrusion",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/06fa988e8657",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Haloti Ngata dies at 42",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c29251e1bb5b",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Rebel canners and botulism risks",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ea6ba0bc1b41",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Zelda: Ocarina of Time remake",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/62d26dc0b57e",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
      "likes": 0,
      "image": ""
     },
@@ -264,17 +248,33 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Spain votes in general election",
+     "text": "Canada detects AI-enabled cyber intrusion",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/924ca54a3f43",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/06fa988e8657",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Van Hollen challenges Schumer",
+     "text": "Manchester City writes to Pro Ref",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6e818e7ebeb8",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Russia's war in Ukraine continues",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Spain votes in general election",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/924ca54a3f43",
      "likes": 0,
      "image": ""
     },
@@ -283,82 +283,82 @@
      "text": "OH, RICHARD!",
      "author": "Fuck AI",
      "url": "https://feddit.nl/post/66883448",
-     "likes": 20,
+     "likes": 40,
      "image": "https://lemmy.world/pictrs/image/2e50a831-04b1-475f-82af-a976d05a8a72.png"
     },
     {
      "kind": "Lemmy post",
-     "text": "Student referred to counter-terrorism programme after singing Irish rebel song at UK school",
-     "author": "World News",
-     "url": "https://lemmy.dbzer0.com/post/79203022",
-     "likes": 13,
-     "image": "https://lemmy.world/pictrs/image/662e2c30-bd11-439d-9298-fd3100ad554e.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Innenministerkonferenz in Hamburg: SPD-Minister wollen AfD-Verbot auf den Weg bringen",
+     "text": "Vorbild Schweiz - B\u00f6llerverbot auch in Deutschland?",
      "author": "DACH - Deutschsprachige Community f\u00fcr Deutschland, \u00d6sterreich, Schweiz",
-     "url": "https://feddit.org/post/38702462",
-     "likes": 12,
-     "image": "https://lemmy.world/pictrs/image/53c45bf6-5aed-4154-b4cb-a5e7c3de9036.jpeg"
+     "url": "https://feddit.org/post/38703173",
+     "likes": 10,
+     "image": "https://lemmy.world/pictrs/image/850fca12-aee0-4b31-b2bc-486755c62e2f.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Fuck work",
-     "author": "Lemmy Shitpost",
-     "url": "https://lemmy.world/post/55069834",
-     "likes": 19,
-     "image": ""
+     "text": "Hi! My name is Brooke Autumn Fields, and ive been here one year!",
+     "author": "Trans Joy",
+     "url": "https://lemmy.blahaj.zone/post/51159676",
+     "likes": 8,
+     "image": "https://lemmy.world/pictrs/image/51da04a4-8f98-4eef-be83-178fb341156d.webp"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "\"Chinese investments carry the risk of debt, environmental damage, political influence\": Bulgarian lawmaker warns of Beijing as partner, citing examples from Montenegro, Hungary, Serbia",
+     "author": "Europe",
+     "url": "https://scribe.disroot.org/post/12771259",
+     "likes": 13,
+     "image": "https://cdn4.focus.bg/fakti/photos/fb/2f0/bojanov-kitaiskite-investicii-nosat-risk-ot-dalgove-i-vlianie-1.webp"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-01T10:52:21.781440+00:00",
+   "fetched_at": "2026-12-01T11:22:28.722552+00:00",
    "stale": false,
    "items": [
     {
-     "text": "// This line doesn't actually do anything, but the code stops working when I delete it.",
+     "text": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
      "source": "Programming joke"
     },
     {
-     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
+     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
      "source": "Programming joke"
     },
     {
-     "text": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
+     "text": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
      "source": "Programming joke"
     },
     {
-     "text": "ASCII silly question, get a silly ANSI.",
+     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
      "source": "Programming joke"
     },
     {
-     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
+     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
      "source": "Programming joke"
     },
     {
-     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
+     "text": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
      "source": "Programming joke"
     },
     {
-     "text": "Two fish are in a tank, one turns to the other and says, \"how do you drive this thing?\"",
+     "text": "\"Hey, dad, did you get a haircut?\" \"No, I got them all cut.\"",
      "source": "Dad joke"
     },
     {
-     "text": "What did one wall say to the other wall? I'll meet you at the corner!",
+     "text": "Atheism is a non-prophet organisation.",
      "source": "Dad joke"
     },
     {
-     "text": "What do you call a boy who stopped digging holes? Douglas.",
+     "text": "I\u2019ll tell you something about German sausages, they\u2019re the wurst",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "Booked for excessive virality. No bail.",
-  "meme_stash": "Contraband humor, seized hourly.",
-  "elsewhere": "Witness reports from across the social streets.",
-  "interrogation": "We asked the jokes nicely. They confessed."
+  "most_wanted": "Caught red-handed farming engagement.",
+  "meme_stash": "The stash grows. Nobody snitches.",
+  "elsewhere": "They post there. The party, however, is on X.",
+  "interrogation": "No dad joke survives interrogation."
  }
 }
