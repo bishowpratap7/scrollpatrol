@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T19:25:09.134715+00:00",
+ "generated_at": "2026-12-01T19:55:16.238658+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,56 +89,56 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-01T19:25:05.380779+00:00",
+   "fetched_at": "2026-12-01T19:55:11.672161+00:00",
    "stale": false,
    "items": [
     {
-     "title": "cantDeployDueToUbuntuMirrorOutageButAtLeastGithubIsUp",
-     "image": "https://i.redd.it/xkf8oalwsy4i1.png",
-     "url": "https://redd.it/1ya5w39",
-     "ups": 149,
+     "title": "interestingTimes",
+     "image": "https://i.redd.it/6s2ekr7mut2i1.png",
+     "url": "https://redd.it/1y1dz0b",
+     "ups": 3855,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "heDiscoveredCoding",
+     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
+     "url": "https://redd.it/1y7dg1q",
+     "ups": 18238,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "fuckItWeBall",
+     "image": "https://i.redd.it/olciohqbhf3i1.png",
+     "url": "https://redd.it/1y3ug0u",
+     "ups": 204,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "technicallyCorrect",
+     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
+     "url": "https://redd.it/1y5vntt",
+     "ups": 1658,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "yetAnotherJsonCommentsJoke",
+     "image": "https://i.redd.it/ipspl4jtve3i1.png",
+     "url": "https://redd.it/1y3r8ws",
+     "ups": 492,
      "sub": "r/ProgrammerHumor"
     },
     {
      "title": "letClaudeFixProduction",
      "image": "https://i.redd.it/lr2vumalvy4i1.png",
      "url": "https://redd.it/1ya6aas",
-     "ups": 2,
+     "ups": 3,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "toShellOrNotToShell",
-     "image": "https://i.redd.it/b9vil1p6t44i1.png",
-     "url": "https://redd.it/1y6q0yt",
-     "ups": 1551,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "devAndProject",
-     "image": "https://i.redd.it/6necvnddcp3i1.png",
-     "url": "https://redd.it/1y507pk",
-     "ups": 7778,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "everySoftwareProjectEver",
-     "image": "https://i.redd.it/3r4d7hx80r4i1.png",
-     "url": "https://redd.it/1y97lqv",
-     "ups": 110,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "nothingIsMorePermanentThanATemporaryFix",
-     "image": "https://i.redd.it/unfdlds1sr3i1.png",
-     "url": "https://redd.it/1y58vju",
-     "ups": 1877,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "I stand prepared",
-     "image": "https://i.redd.it/a45vtw0evt4i1.png",
-     "url": "https://redd.it/1y9m9l1",
-     "ups": 172,
+     "title": "I just want to have fun :(",
+     "image": "https://i.redd.it/qflq3fmh9y4i1.png",
+     "url": "https://redd.it/1ya3ac4",
+     "ups": 253,
      "sub": "r/memes"
     },
     {
@@ -149,44 +149,44 @@
      "sub": "r/memes"
     },
     {
-     "title": "*my inner Sarah Connor intensifies*",
-     "image": "https://i.redd.it/nt99lj2m3z4i1.png",
-     "url": "https://redd.it/1ya7gvf",
-     "ups": 575,
+     "title": "We don't talk about it",
+     "image": "https://i.redd.it/jqyqsecjas4i1.png",
+     "url": "https://redd.it/1y9dy3y",
+     "ups": 27,
      "sub": "r/memes"
     },
     {
-     "title": "Hell nah, I ain't doing this shit",
-     "image": "https://i.redd.it/a9c478drqq4i1.png",
-     "url": "https://redd.it/1y96l58",
-     "ups": 117,
+     "title": "Survived another \"end of the world\"",
+     "image": "https://i.redd.it/wmh443lpey4i1.png",
+     "url": "https://redd.it/1ya3x52",
+     "ups": 2010,
      "sub": "r/memes"
     },
     {
-     "title": "The position is highly preferable for guys",
-     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
-     "url": "https://redd.it/1y97kco",
-     "ups": 5281,
+     "title": "renters will understand",
+     "image": "https://i.redd.it/044bc9w6gz4i1.png",
+     "url": "https://redd.it/1ya9cnq",
+     "ups": 14,
      "sub": "r/memes"
     },
     {
-     "title": "Proof that good engineering &amp; good maintenance go a long way.",
-     "image": "https://i.redd.it/3ykinhrfgw4i1.png",
-     "url": "https://redd.it/1y9wz59",
-     "ups": 243,
+     "title": "I don't even know who you are",
+     "image": "https://i.redd.it/azcckd98hr4i1.png",
+     "url": "https://redd.it/1y99plh",
+     "ups": 56,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-01T19:25:07.788790+00:00",
+   "fetched_at": "2026-12-01T19:55:14.869241+00:00",
    "stale": false,
    "items": [
     {
      "kind": "Bluesky trend",
-     "text": "Michael Caine dies",
+     "text": "Congressional support for Israel",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/758b71fa0a7c",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6892efa81150",
      "likes": 0,
      "image": ""
     },
@@ -200,17 +200,33 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Powerful storm hits Los Angeles",
+     "text": "Favorite YouTube wormholes",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c2b0e1d260ae",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "JD Vance's Birmingham speech",
+     "text": "Alice Huang-linked Nvidia chips",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/613348d80c57",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Jeffries opposes stock trading ban bill",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8da15c7389a2",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Powerful storm hits Los Angeles",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
      "likes": 0,
      "image": ""
     },
@@ -232,9 +248,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "This year's personal accomplishments",
+     "text": "Anthropic details AI cryptography attack",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
      "likes": 0,
      "image": ""
     },
@@ -248,80 +264,64 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "NFL Week 12 recap",
+     "text": "Mamdani unveils NYC Streets Plan",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5dc4a32df54a",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/728f3dd29c05",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Live-action Voltron movie poster",
+     "text": "Michael Caine dies",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7537dcc8be09",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Senate Democrats' secret leadership vote",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/758b71fa0a7c",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Lemmy post",
-     "text": "Misdirection",
-     "author": "Microblog Memes",
-     "url": "https://lemmy.world/post/55087886",
-     "likes": 27,
-     "image": "https://lemmy.world/pictrs/image/e2ce82c8-7adb-4a28-a81c-ed5f72183cc3.jpeg"
+     "text": "James Russell, inventor whose work paved the way for CDs and DVDs, dies aged 95",
+     "author": "PC Gaming",
+     "url": "https://lemmy.ca/post/74645025",
+     "likes": 38,
+     "image": "https://lemmy.world/pictrs/image/7cfd21bb-f34e-48a2-92bf-ee751094646b.png"
     },
     {
      "kind": "Lemmy post",
      "text": "Why Ads Be Like That",
      "author": "Lemmy Shitpost",
      "url": "https://lemmy.world/post/55088181",
-     "likes": 16,
+     "likes": 52,
      "image": "https://lemmy.world/pictrs/image/842e85f2-88d1-440d-beab-5ba38f90e493.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Canadian police arrest 88 individuals after raiding a Marxist event for Palestine solidarity group in Toronto",
-     "author": "News",
-     "url": "https://sh.itjust.works/post/70776527",
-     "likes": 49,
-     "image": "https://lemmy.world/pictrs/image/d806ecb6-ae33-4d4a-95ee-634a81e14eb2.png"
+     "text": "Misdirection",
+     "author": "Microblog Memes",
+     "url": "https://lemmy.world/post/55087886",
+     "likes": 74,
+     "image": "https://lemmy.world/pictrs/image/e2ce82c8-7adb-4a28-a81c-ed5f72183cc3.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Michael Caine, icon of British cinema, dies aged 93",
-     "author": "News",
-     "url": "https://startrek.website/post/47499274",
-     "likes": 100,
-     "image": "https://lemmy.world/pictrs/image/64f328c2-4453-4cca-8b28-0d5d8cc57e1e.jpeg"
+     "text": "Sir Michael Caine dies at 93",
+     "author": "Movies",
+     "url": "https://feddit.uk/post/59208970",
+     "likes": 23,
+     "image": "https://lemmy.world/pictrs/image/369eb5d6-3913-428e-8446-0810c74b4ccb.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-01T19:25:08.394034+00:00",
+   "fetched_at": "2026-12-01T19:55:15.666528+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
+     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
      "source": "Programming joke"
     },
     {
-     "text": "I'd tell you a joke about NAT but I would have to translate.",
+     "text": "\"We messed up the keming again guys.\"",
      "source": "Programming joke"
     },
     {
@@ -329,27 +329,27 @@
      "source": "Programming joke"
     },
     {
-     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
+     "text": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
      "source": "Programming joke"
     },
     {
-     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
+     "text": "Knock knock.\nWho's there?\nRecursion.\nRecursion who?\nKnock knock.",
      "source": "Programming joke"
     },
     {
-     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
+     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
      "source": "Programming joke"
     },
     {
-     "text": "People are making apocalypse jokes like there\u2019s no tomorrow.",
+     "text": "My boss told me that he was going to fire the person with the worst posture. I have a hunch, it might be me.",
      "source": "Dad joke"
     },
     {
-     "text": "Dad died because he couldn't remember his blood type. I will never forget his last words. Be positive.",
+     "text": "A farmer had 297 cows, when he rounded them up, he found he had 300",
      "source": "Dad joke"
     },
     {
-     "text": "For Valentine's day, I decided to get my wife some beads for an abacus.  It's the little things that count.",
+     "text": "Where do owls go to buy their baby clothes? The owlet malls.",
      "source": "Dad joke"
     }
    ]
