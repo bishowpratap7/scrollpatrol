@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:26:07.959142+00:00",
+ "generated_at": "2026-12-01T22:56:15.826278+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,14 +89,35 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-01T22:26:03.078577+00:00",
+   "fetched_at": "2026-12-01T22:56:11.302128+00:00",
    "stale": false,
    "items": [
     {
-     "title": "cantDeployDueToUbuntuMirrorOutageButAtLeastGithubIsUp",
-     "image": "https://i.redd.it/xkf8oalwsy4i1.png",
-     "url": "https://redd.it/1ya5w39",
-     "ups": 378,
+     "title": "getsBetterEveryHourIRefresh",
+     "image": "https://i.redd.it/sj3zl7x8wq3i1.png",
+     "url": "https://redd.it/1y557cw",
+     "ups": 8929,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "nothingIsMorePermanentThanATemporaryFix",
+     "image": "https://i.redd.it/unfdlds1sr3i1.png",
+     "url": "https://redd.it/1y58vju",
+     "ups": 1884,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "polyglotProgrammers",
+     "image": "https://i.redd.it/l0d4dxnjf05i1.gif",
+     "url": "https://redd.it/1yaem7l",
+     "ups": 184,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "letClaudeFixProduction",
+     "image": "https://i.redd.it/lr2vumalvy4i1.png",
+     "url": "https://redd.it/1ya6aas",
+     "ups": 3,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -107,45 +128,24 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "theNumberOfAiSlopAppsCloggingAppStoreIsTooDamnHigh",
-     "image": "https://i.redd.it/ivyre6s2xr3i1.png",
-     "url": "https://redd.it/1y59j8p",
-     "ups": 0,
+     "title": "toShellOrNotToShell",
+     "image": "https://i.redd.it/b9vil1p6t44i1.png",
+     "url": "https://redd.it/1y6q0yt",
+     "ups": 1558,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "nonAIMeme",
-     "image": "https://i.redd.it/y1m4ytaqyx3i1.png",
-     "url": "https://redd.it/1y5ywa5",
-     "ups": 2449,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "learnedTheHardWay",
-     "image": "https://i.redd.it/u5lcmze1m94i1.png",
-     "url": "https://redd.it/1y7aw01",
-     "ups": 332,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "rewriteItInRustTitanicEdition",
-     "image": "https://i.redd.it/rhdgtrw8574i1.png",
-     "url": "https://redd.it/1y70278",
-     "ups": 2104,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "Yes I understand the irony of this post",
-     "image": "https://i.redd.it/3z8vgj7s105i1.gif",
-     "url": "https://redd.it/1yacp37",
-     "ups": 30,
+     "title": "Ok one more gone",
+     "image": "https://i.redd.it/eahis1mfnt4i1.gif",
+     "url": "https://redd.it/1y9l5kt",
+     "ups": 57,
      "sub": "r/memes"
     },
     {
-     "title": "Reminder about your daily quest",
-     "image": "https://i.redd.it/ej2k9cf9vr4i1.png",
-     "url": "https://redd.it/1y9bnlc",
-     "ups": 312,
+     "title": "renters will understand",
+     "image": "https://i.redd.it/044bc9w6gz4i1.png",
+     "url": "https://redd.it/1ya9cnq",
+     "ups": 14,
      "sub": "r/memes"
     },
     {
@@ -156,53 +156,61 @@
      "sub": "r/memes"
     },
     {
-     "title": "*my inner Sarah Connor intensifies*",
-     "image": "https://i.redd.it/nt99lj2m3z4i1.png",
-     "url": "https://redd.it/1ya7gvf",
-     "ups": 2524,
+     "title": "The position is highly preferable for guys",
+     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
+     "url": "https://redd.it/1y97kco",
+     "ups": 5443,
      "sub": "r/memes"
     },
     {
-     "title": "and feel free to throw in some groceries in my stockings!",
-     "image": "https://i.redd.it/w1gy175p3p4i1.png",
-     "url": "https://redd.it/1y917gi",
-     "ups": 4683,
+     "title": "Reminder about your daily quest",
+     "image": "https://i.redd.it/ej2k9cf9vr4i1.png",
+     "url": "https://redd.it/1y9bnlc",
+     "ups": 312,
      "sub": "r/memes"
     },
     {
-     "title": "the real monsters of the outback",
-     "image": "https://i.redd.it/5t1ggsz2nu4i1.gif",
-     "url": "https://redd.it/1y9pths",
-     "ups": 59,
+     "title": "Survived another \"end of the world\"",
+     "image": "https://i.redd.it/wmh443lpey4i1.png",
+     "url": "https://redd.it/1ya3x52",
+     "ups": 3907,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-01T22:26:06.472435+00:00",
+   "fetched_at": "2026-12-01T22:56:14.191660+00:00",
    "stale": false,
    "items": [
+    {
+     "kind": "Bluesky trend",
+     "text": "Alice Huang-linked Nvidia chips",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Caine and Curry's Muppet roles",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c2cff915d12c",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Arson at West Bank churches",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e2a69c6a8630",
+     "likes": 0,
+     "image": ""
+    },
     {
      "kind": "Bluesky trend",
      "text": "ICE plans social media monitoring",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4478c87e2fc",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "John Wayne Airport renaming vote",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2833fe578505",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Powerful storm hits Los Angeles",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
      "likes": 0,
      "image": ""
     },
@@ -216,17 +224,25 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Giving Tuesday donation appeals",
+     "text": "First day of December",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8ba284217058",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "First day of December",
+     "text": "Powerful storm hits Los Angeles",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Giving Tuesday donation appeals",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8ba284217058",
      "likes": 0,
      "image": ""
     },
@@ -240,25 +256,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Favorite YouTube wormholes",
+     "text": "World AIDS Day",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c2b0e1d260ae",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Channel 4 Huw Edwards documentary",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/658416053524",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "New Kirby game uses key card",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d414efb58246",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/da4608a5afb3",
      "likes": 0,
      "image": ""
     },
@@ -272,18 +272,10 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "JD Vance's Birmingham speech",
+     "text": "John Wayne Airport renaming vote",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/613348d80c57",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2833fe578505",
      "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Van Hollen says Dems fear opposing Schumer over potential backlash",
-     "author": "politics ",
-     "url": "https://lemmy.world/post/55094053",
-     "likes": 36,
      "image": ""
     },
     {
@@ -291,33 +283,53 @@
      "text": "It\u2019s a little stinker!",
      "author": "aww",
      "url": "https://lemmy.world/post/55094269",
-     "likes": 24,
+     "likes": 67,
      "image": "https://lemmy.world/pictrs/image/ed29272c-9f9a-4757-a28a-5ccdca8355f3.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "When they zig you zag x25",
+     "text": "Me Getting Dragged Outside",
      "author": "Lemmy Shitpost",
-     "url": "https://lemmy.world/post/55092773",
-     "likes": 85,
-     "image": "https://lemmy.world/pictrs/image/59de2dda-6aba-4e62-9519-1cb4032341a4.jpeg"
+     "url": "https://lemmy.world/post/55094894",
+     "likes": 33,
+     "image": "https://lemmy.world/pictrs/image/1ef6bffc-034a-4734-8da8-c6b3f5310740.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Jalapenos!",
-     "author": "Gardening",
-     "url": "https://lemmy.world/post/55093968",
+     "text": "Sanders Lays Out 4 Key Things Democrats Must Do in Wake of Schumer Leadership Win",
+     "author": "politics ",
+     "url": "https://lemmy.world/post/55094893",
      "likes": 25,
-     "image": "https://lemmy.world/pictrs/image/84cc9ed6-4fe8-47c1-a7dd-6a0c662a7a96.jpeg"
+     "image": "https://lemmy.world/pictrs/image/6e326f2c-4f9f-4569-87fe-9fe816f845c7.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Van Hollen says Dems fear opposing Schumer over potential backlash",
+     "author": "politics ",
+     "url": "https://lemmy.world/post/55094053",
+     "likes": 64,
+     "image": ""
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-01T22:26:07.223377+00:00",
+   "fetched_at": "2026-12-01T22:56:15.076389+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
+     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
      "source": "Programming joke"
     },
     {
@@ -325,31 +337,19 @@
      "source": "Programming joke"
     },
     {
-     "text": "Eight bytes walk into a bar.\nThe bartender asks, \"Can I get you anything?\"\n\"Yeah,\" reply the bytes.\n\"Make us a double.\"",
+     "text": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
      "source": "Programming joke"
     },
     {
-     "text": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "My sister bet me $15 that I couldn't build a car out of spaghetti. You should have seen the look on her face as I drove pasta.",
+     "text": "What do you call a group of disorganized cats? A cat-tastrophe.",
      "source": "Dad joke"
     },
     {
-     "text": "Why don't skeletons ride roller coasters? They don't have the stomach for it.",
+     "text": "I used to be addicted to the hokey pokey, but I turned myself around.",
      "source": "Dad joke"
     },
     {
-     "text": "How many seconds are in a year?\r\n12.\r\nJanuary 2nd, February 2nd, March 2nd, April 2nd.... etc",
+     "text": "A man was caught stealing in a supermarket today while balanced on the shoulders of a couple of vampires. He was charged with shoplifting on two counts. ",
      "source": "Dad joke"
     }
    ]
