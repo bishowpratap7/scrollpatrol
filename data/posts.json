@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T07:21:22.632452+00:00",
+ "generated_at": "2026-12-01T07:51:30.119547+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,56 +89,56 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-01T07:21:19.176044+00:00",
+   "fetched_at": "2026-12-01T07:51:24.483267+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "toShellOrNotToShell",
+     "image": "https://i.redd.it/b9vil1p6t44i1.png",
+     "url": "https://redd.it/1y6q0yt",
+     "ups": 1531,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "doesPEqualNp",
+     "image": "https://i.redd.it/2ypi9rxyw74i1.png",
+     "url": "https://redd.it/1y73qx9",
+     "ups": 1266,
+     "sub": "r/ProgrammerHumor"
+    },
     {
      "title": "approvedLgtm",
      "image": "https://i.redd.it/e3qxiueyus3i1.png",
      "url": "https://redd.it/1y5ehbi",
-     "ups": 609,
+     "ups": 620,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "whenTheBottomSheetAndTheBugReportBothNeedToExpand",
-     "image": "https://i.redd.it/m4xn2pgrm34i1.png",
-     "url": "https://redd.it/1y6m8ms",
-     "ups": 11,
+     "title": "gottaKeepThemComing",
+     "image": "https://i.redd.it/avumsv6c9r4i1.gif",
+     "url": "https://redd.it/1y98nnt",
+     "ups": 79,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "jobMarketRightNow",
-     "image": "https://i.redd.it/xgtpa27mkz2i1.png",
-     "url": "https://redd.it/1y200xx",
-     "ups": 591,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "compilersHateThisOneTrick",
-     "image": "https://i.redd.it/jmm944uup73i1.png",
-     "url": "https://redd.it/1y2x5i2",
+     "title": "aiProductivity",
+     "image": "https://i.redd.it/zclx20rsh34i1.png",
+     "url": "https://redd.it/1y6lqcs",
      "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "everySoftwareProjectEver",
-     "image": "https://i.redd.it/3r4d7hx80r4i1.png",
-     "url": "https://redd.it/1y97lqv",
-     "ups": 91,
+     "title": "wakeupBeatsYouToSleep",
+     "image": "https://i.redd.it/rc1eh00g3w4i1.gif",
+     "url": "https://redd.it/1y9vq6e",
+     "ups": 13,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "iWantMyBrowserToBeAMemoryHog",
-     "image": "https://i.redd.it/kc0caqlcym3i1.png",
-     "url": "https://redd.it/1y4qogs",
-     "ups": 701,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "Yes, my selfish plan worked",
-     "image": "https://i.redd.it/uzw0to522l4i1.gif",
-     "url": "https://redd.it/1y8jk4u",
-     "ups": 6272,
+     "title": "The position is highly preferable for guys",
+     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
+     "url": "https://redd.it/1y97kco",
+     "ups": 4303,
      "sub": "r/memes"
     },
     {
@@ -149,10 +149,17 @@
      "sub": "r/memes"
     },
     {
-     "title": "the real monsters of the outback",
-     "image": "https://i.redd.it/5t1ggsz2nu4i1.gif",
-     "url": "https://redd.it/1y9pths",
-     "ups": 40,
+     "title": "This happened to me today, dafuq is wrong with me?",
+     "image": "https://i.redd.it/xg9y0q7fvq4i1.gif",
+     "url": "https://redd.it/1y972ly",
+     "ups": 202,
+     "sub": "r/memes"
+    },
+    {
+     "title": "I lost count how many times I heard that.",
+     "image": "https://i.redd.it/xxaz9yavks4i1.png",
+     "url": "https://redd.it/1y9fibw",
+     "ups": 24,
      "sub": "r/memes"
     },
     {
@@ -163,38 +170,31 @@
      "sub": "r/memes"
     },
     {
-     "title": "Suddenly everything tastes better..",
-     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
-     "url": "https://redd.it/1y98dqb",
-     "ups": 5036,
-     "sub": "r/memes"
-    },
-    {
-     "title": "The position is highly preferable for guys",
-     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
-     "url": "https://redd.it/1y97kco",
-     "ups": 4303,
+     "title": "Hell nah, I ain't doing this shit",
+     "image": "https://i.redd.it/a9c478drqq4i1.png",
+     "url": "https://redd.it/1y96l58",
+     "ups": 90,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-01T07:21:21.712845+00:00",
+   "fetched_at": "2026-12-01T07:51:29.081781+00:00",
    "stale": false,
    "items": [
     {
      "kind": "Bluesky trend",
-     "text": "Spain votes in general election",
+     "text": "Cryptographers probe AI encryption rumor",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/924ca54a3f43",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Russia's war in Ukraine continues",
+     "text": "Spain votes in general election",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/924ca54a3f43",
      "likes": 0,
      "image": ""
     },
@@ -208,9 +208,33 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Cryptographers probe AI encryption rumor",
+     "text": "Russia's war in Ukraine continues",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Boreen daily trivia scores",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6d6ef12d751f",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Bird photography",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Jensen Huang heads to Capitol Hill",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
      "likes": 0,
      "image": ""
     },
@@ -232,33 +256,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Ryan Gosling's Star Wars movie",
+     "text": "Channel 4 Huw Edwards documentary",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ed1df5db2c3a",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/658416053524",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Bird photography",
+     "text": "Musk's USAID cuts and child deaths",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "GTA VI's Jason and Lucia",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Rebel canners and botulism risks",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ea6ba0bc1b41",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/68567f362007",
      "likes": 0,
      "image": ""
     },
@@ -271,19 +279,19 @@
      "image": ""
     },
     {
-     "kind": "Bluesky trend",
-     "text": "Greens eye Victorian opposition role",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
-     "likes": 0,
-     "image": ""
+     "kind": "Lemmy post",
+     "text": "My enemies beware",
+     "author": "Lemmy Shitpost",
+     "url": "https://lemmy.world/post/55066314",
+     "likes": 8,
+     "image": "https://lemmy.world/pictrs/image/62938054-c337-4399-86ad-3e65e41a93e5.jpeg"
     },
     {
      "kind": "Lemmy post",
      "text": "Be careful out there.",
      "author": "Comic Strips",
      "url": "https://lemmy.zip/post/75972150",
-     "likes": 91,
+     "likes": 130,
      "image": "https://lemmy.zip/pictrs/image/3ffdbb83-02bb-4f61-aef8-d06ed9c95d41.avif"
     },
     {
@@ -291,65 +299,57 @@
      "text": "Pregnancy rule",
      "author": "196",
      "url": "https://lemmy.zip/post/75972617",
-     "likes": 43,
+     "likes": 56,
      "image": "https://lemmy.zip/pictrs/image/25d2bfba-a4c5-45da-a88d-27fe39170efa.avif"
     },
     {
      "kind": "Lemmy post",
-     "text": "Time to want something else...",
-     "author": "Femcel Memes",
-     "url": "https://lemmy.zip/post/75971937",
-     "likes": 63,
-     "image": "https://lemmy.zip/pictrs/image/d0c372b8-7a28-4e8c-98c8-951dacca0a76.avif"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Going HAM!",
-     "author": "Lemmy Shitpost",
-     "url": "https://lemmy.zip/post/75971931",
-     "likes": 55,
-     "image": "https://lemmy.zip/pictrs/image/3186363c-7dcf-4f20-812e-554a1acb7275.avif"
+     "text": "200,000 trees and hedgerow plants strengthen nature recovery in Northumberland National Park \u2022 Northumberland National Park",
+     "author": "UK Nature and Environment",
+     "url": "https://feddit.uk/post/59183311",
+     "likes": 7,
+     "image": "https://lemmy.world/pictrs/image/5587bfd4-ee52-411d-9f5d-bc5241d0b15d.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-01T07:21:22.291325+00:00",
+   "fetched_at": "2026-12-01T07:51:29.725906+00:00",
    "stale": false,
    "items": [
-    {
-     "text": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "The generation of random numbers is too important to be left to chance.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
-     "source": "Programming joke"
-    },
     {
      "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
      "source": "Programming joke"
     },
     {
-     "text": "Sore throats are a pain in the neck!",
+     "text": "// This line doesn't actually do anything, but the code stops working when I delete it.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "\"We messed up the keming again guys.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Debugging: Removing the needles from the haystack.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "I'd like to start a diet, but I've got too much on my plate right now.",
      "source": "Dad joke"
     },
     {
-     "text": "Someone broke into my house last night and stole my limbo trophy. How low can you go?",
+     "text": "I asked a frenchman if he played video games. He said \"Wii\"",
      "source": "Dad joke"
     },
     {
-     "text": "I cut my finger cutting cheese. I know it may be a cheesy story but I feel grate now.",
+     "text": "Why did the girl smear peanut butter on the road? To go with the traffic jam.",
      "source": "Dad joke"
     }
    ]
