@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T03:20:26.468317+00:00",
+ "generated_at": "2026-12-01T03:50:30.731746+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,176 +89,104 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-01T03:20:23.426598+00:00",
+   "fetched_at": "2026-12-01T03:50:28.342534+00:00",
    "stale": false,
    "items": [
-    {
-     "title": "compilersHateThisOneTrick",
-     "image": "https://i.redd.it/jmm944uup73i1.png",
-     "url": "https://redd.it/1y2x5i2",
-     "ups": 0,
-     "sub": "r/ProgrammerHumor"
-    },
     {
      "title": "dutchAiTranslatedJustFinishedAsHeJustCame",
      "image": "https://i.redd.it/mihtmnz2fs2i1.png",
      "url": "https://redd.it/1y16m3c",
-     "ups": 22,
+     "ups": 23,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "getsBetterEveryHourIRefresh",
-     "image": "https://i.redd.it/sj3zl7x8wq3i1.png",
-     "url": "https://redd.it/1y557cw",
-     "ups": 8904,
+     "title": "learnedTheHardWay",
+     "image": "https://i.redd.it/u5lcmze1m94i1.png",
+     "url": "https://redd.it/1y7aw01",
+     "ups": 312,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "semiJoinHasCommitmentIssues",
-     "image": "https://i.redd.it/im1qh0ihzx3i1.png",
-     "url": "https://redd.it/1y5yyvz",
+     "title": "heDiscoveredCoding",
+     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
+     "url": "https://redd.it/1y7dg1q",
+     "ups": 17700,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "notASingleCommentInSight",
+     "image": "https://i.redd.it/eonkabnxch3i1.png",
+     "url": "https://redd.it/1y42vx2",
+     "ups": 396,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "theOfficialWebsiteOfGTA6UsesJSONasAReferenceToOneOfItsCharactersBeingNamedJason",
+     "image": "https://i.redd.it/q5z7xpv1yr3i1.png",
+     "url": "https://redd.it/1y59oah",
      "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "gitRestoreWorkLifeBalance",
-     "image": "https://i.redd.it/q1ikmmd7ju4i1.png",
-     "url": "https://redd.it/1y9pe5y",
-     "ups": 54,
+     "title": "riemannHypothesisSolved",
+     "image": "https://i.redd.it/7313n4ui5y2i1.png",
+     "url": "https://redd.it/1y1udm4",
+     "ups": 3707,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "yetAnotherJsonCommentsJoke",
-     "image": "https://i.redd.it/ipspl4jtve3i1.png",
-     "url": "https://redd.it/1y3r8ws",
-     "ups": 483,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "Suddenly everything tastes better..",
-     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
-     "url": "https://redd.it/1y98dqb",
-     "ups": 4438,
+     "title": "the real monsters of the outback",
+     "image": "https://i.redd.it/5t1ggsz2nu4i1.gif",
+     "url": "https://redd.it/1y9pths",
+     "ups": 11,
      "sub": "r/memes"
     },
     {
-     "title": "Isaac Newton has the same question...",
-     "image": "https://i.redd.it/ls5nbfdwtg4i1.png",
-     "url": "https://redd.it/1y83pgv",
-     "ups": 1125,
+     "title": "Reminder about your daily quest",
+     "image": "https://i.redd.it/ej2k9cf9vr4i1.png",
+     "url": "https://redd.it/1y9bnlc",
+     "ups": 230,
      "sub": "r/memes"
     },
     {
-     "title": "We don't talk about it",
-     "image": "https://i.redd.it/jqyqsecjas4i1.png",
-     "url": "https://redd.it/1y9dy3y",
-     "ups": 17,
+     "title": "Playing racing games with a keyboard.",
+     "image": "https://i.redd.it/i0vc6mzfqs4i1.png",
+     "url": "https://redd.it/1y9gi8r",
+     "ups": 577,
      "sub": "r/memes"
     },
     {
-     "title": "I lost count how many times I heard that.",
-     "image": "https://i.redd.it/xxaz9yavks4i1.png",
-     "url": "https://redd.it/1y9fibw",
-     "ups": 13,
+     "title": "I stand prepared",
+     "image": "https://i.redd.it/a45vtw0evt4i1.png",
+     "url": "https://redd.it/1y9m9l1",
+     "ups": 49,
      "sub": "r/memes"
     },
     {
-     "title": "Now, it is brutal.",
-     "image": "https://i.redd.it/msntpo4g2m4i1.gif",
-     "url": "https://redd.it/1y8ok6o",
-     "ups": 17252,
+     "title": "Hell nah, I ain't doing this shit",
+     "image": "https://i.redd.it/a9c478drqq4i1.png",
+     "url": "https://redd.it/1y96l58",
+     "ups": 85,
      "sub": "r/memes"
     },
     {
-     "title": "How it feels starting a show you swore you wouldn't get into",
-     "image": "https://i.redd.it/85bxihf03h4i1.png",
-     "url": "https://redd.it/1y84olb",
-     "ups": 325,
+     "title": "This happened to me today, dafuq is wrong with me?",
+     "image": "https://i.redd.it/xg9y0q7fvq4i1.gif",
+     "url": "https://redd.it/1y972ly",
+     "ups": 180,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-01T03:20:24.960000+00:00",
+   "fetched_at": "2026-12-01T03:50:29.762411+00:00",
    "stale": false,
    "items": [
     {
      "kind": "Bluesky trend",
-     "text": "Melania Trump unveils White House Christmas decor",
+     "text": "Flash flood risk for Southern California",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/067678d9b69d",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Van Hollen challenges Schumer",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Haloti Ngata dies at 42",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c29251e1bb5b",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Earthquake off Manhattan Beach",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Things missed from the 2000s",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/16f104c3763b",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Cryptographers probe AI encryption rumor",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Ryan Gosling's Star Wars movie",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ed1df5db2c3a",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Rebel canners and botulism risks",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ea6ba0bc1b41",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "NFL Week 12 Sunday games",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5dc4a32df54a",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Holiday food bank donations",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8ba284217058",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
      "likes": 0,
      "image": ""
     },
@@ -272,64 +200,124 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
+     "text": "Van Hollen challenges Schumer",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Jensen Huang heads to Capitol Hill",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Haloti Ngata dies at 42",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c29251e1bb5b",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Ryan Gosling's Star Wars movie",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ed1df5db2c3a",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Things missed from the 2000s",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/16f104c3763b",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Rebel canners and botulism risks",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ea6ba0bc1b41",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Steam cancels February Next Fest",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e86fab79578f",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "GTA VI's Jason and Lucia",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Melania Trump unveils White House Christmas decor",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/067678d9b69d",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Greens eye Victorian opposition role",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Lemmy post",
-     "text": "Earth just shattered a worrying temperature record\u2014mere days after setting it",
-     "author": "Climate Crisis, Biosphere & Societal Collapse",
-     "url": "https://toast.ooo/post/17858244",
-     "likes": 26,
-     "image": "https://lemmy.world/pictrs/image/ed1c30a3-8f89-4607-9fdc-8d6654e8a55b.png"
+     "text": "Carlos Latuff drew this in 2006",
+     "author": "Comic Strips",
+     "url": "https://lemmy.world/post/55061004",
+     "likes": 11,
+     "image": "https://lemmy.world/pictrs/image/ec6d6bb7-cd9a-4e28-a775-bcb22236efd8.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Ode to Sleep, Tokuhiro Kawai",
-     "author": "cats",
-     "url": "https://lemmy.zip/post/75965169",
-     "likes": 30,
-     "image": "https://lemmy.zip/api/v3/image_proxy?url=https%3A%2F%2Fhexbear.net%2Fpictrs%2Fimage%2F18ad9b71-ed48-4ca2-9991-3cad18528b6c.webp"
+     "text": "Home-made subs",
+     "author": "Cooking ",
+     "url": "https://piefed.ca/c/cooking@lemmy.world/p/1100647/home-made-subs",
+     "likes": 14,
+     "image": "https://lemmy.world/pictrs/image/eddff6b5-1d57-49c3-9ddb-5b1510161c57.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Having a job is no longer enough: Ontario food bank visits pass 9 million, report shows",
-     "author": "Ontario",
-     "url": "https://lemmy.ca/post/74614075",
-     "likes": 4,
-     "image": ""
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Man who stole Meta glasses accidentally recorded himself with them, Canadian police say",
-     "author": "Not The Onion",
-     "url": "https://thelemmy.club/post/59701913",
+     "text": "Someone gifted this to us. We are trying to lose weight",
+     "author": "Dull Men's Club",
+     "url": "https://lemmy.world/post/55060503",
      "likes": 20,
-     "image": "https://lemmy.world/pictrs/image/7da3a526-00c6-4517-8ea7-b3d49d03902b.jpeg"
+     "image": "https://lemmy.world/pictrs/image/05ddcd8e-f14d-40ac-aae4-1c318d79c029.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Earth just shattered a worrying temperature record\u2014mere days after setting it",
+     "author": "World News",
+     "url": "https://lemmy.ca/post/74614043",
+     "likes": 18,
+     "image": "https://lemmy.world/pictrs/image/9a7495fe-853b-4b59-b995-1477493db797.png"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-01T03:20:25.464804+00:00",
+   "fetched_at": "2026-12-01T03:50:30.215734+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Debugging: Removing the needles from the haystack.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "\"We messed up the keming again guys.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "I'd tell you a joke about NAT but I would have to translate.",
+     "text": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
      "source": "Programming joke"
     },
     {
@@ -337,19 +325,31 @@
      "source": "Programming joke"
     },
     {
-     "text": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
+     "text": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
      "source": "Programming joke"
     },
     {
-     "text": "What do you give a sick lemon? Lemonaid.",
+     "text": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Why did the opera singer go sailing? They wanted to hit the high Cs.",
      "source": "Dad joke"
     },
     {
-     "text": "What do you call cheese by itself? Provolone.",
+     "text": "Yesterday, I accidentally swallowed some food coloring. The doctor says I\u2019m okay, but I feel like I\u2019ve dyed a little inside.",
      "source": "Dad joke"
     },
     {
-     "text": "I'd like to start a diet, but I've got too much on my plate right now.",
+     "text": "What did the drummer name her twin daughters? Anna One, Anna Two...",
      "source": "Dad joke"
     }
    ]
