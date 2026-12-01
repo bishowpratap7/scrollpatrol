@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T09:51:52.321021+00:00",
+ "generated_at": "2026-12-01T09:52:08.861144+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,77 +89,56 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-01T09:51:48.783736+00:00",
+   "fetched_at": "2026-12-01T09:52:04.282318+00:00",
    "stale": false,
    "items": [
     {
-     "title": "nonAIMeme",
-     "image": "https://i.redd.it/y1m4ytaqyx3i1.png",
-     "url": "https://redd.it/1y5ywa5",
-     "ups": 2398,
+     "title": "versionControl",
+     "image": "https://i.redd.it/8oyh0yrg144i1.png",
+     "url": "https://redd.it/1y6nka4",
+     "ups": 1629,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "aiProductivity",
-     "image": "https://i.redd.it/zclx20rsh34i1.png",
-     "url": "https://redd.it/1y6lqcs",
+     "title": "itIsWithGreatPleasureToAnnounceMyFirstCommit",
+     "image": "https://i.redd.it/pxb629pb9o2i1.gif",
+     "url": "https://redd.it/1y0qxvd",
+     "ups": 514,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "nothingIsMorePermanentThanATemporaryFix",
+     "image": "https://i.redd.it/unfdlds1sr3i1.png",
+     "url": "https://redd.it/1y58vju",
+     "ups": 1860,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "heDiscoveredCoding",
+     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
+     "url": "https://redd.it/1y7dg1q",
+     "ups": 17895,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "theNumberOfAiSlopAppsCloggingAppStoreIsTooDamnHigh",
+     "image": "https://i.redd.it/ivyre6s2xr3i1.png",
+     "url": "https://redd.it/1y59j8p",
      "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
-     "image": "https://i.redd.it/oc8vke7eel3i1.png",
-     "url": "https://redd.it/1y4ipsn",
-     "ups": 2943,
+     "title": "theOfficialWebsiteOfGTA6UsesJSONasAReferenceToOneOfItsCharactersBeingNamedJason",
+     "image": "https://i.redd.it/q5z7xpv1yr3i1.png",
+     "url": "https://redd.it/1y59oah",
+     "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "iWantMyBrowserToBeAMemoryHog",
-     "image": "https://i.redd.it/kc0caqlcym3i1.png",
-     "url": "https://redd.it/1y4qogs",
-     "ups": 701,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "toShellOrNotToShell",
-     "image": "https://i.redd.it/b9vil1p6t44i1.png",
-     "url": "https://redd.it/1y6q0yt",
-     "ups": 1539,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "wakeupBeatsYouToSleep",
-     "image": "https://i.redd.it/rc1eh00g3w4i1.gif",
-     "url": "https://redd.it/1y9vq6e",
-     "ups": 19,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "We don't talk about it",
-     "image": "https://i.redd.it/jqyqsecjas4i1.png",
-     "url": "https://redd.it/1y9dy3y",
-     "ups": 20,
-     "sub": "r/memes"
-    },
-    {
-     "title": "and feel free to throw in some groceries in my stockings!",
-     "image": "https://i.redd.it/w1gy175p3p4i1.png",
-     "url": "https://redd.it/1y917gi",
-     "ups": 4447,
-     "sub": "r/memes"
-    },
-    {
-     "title": "I lost count how many times I heard that.",
-     "image": "https://i.redd.it/xxaz9yavks4i1.png",
-     "url": "https://redd.it/1y9fibw",
-     "ups": 23,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Proof that good engineering &amp; good maintenance go a long way.",
-     "image": "https://i.redd.it/3ykinhrfgw4i1.png",
-     "url": "https://redd.it/1y9wz59",
-     "ups": 50,
+     "title": "It's all just boiling water",
+     "image": "https://i.redd.it/oa2djqod5s4i1.png",
+     "url": "https://redd.it/1y9d5r3",
+     "ups": 4226,
      "sub": "r/memes"
     },
     {
@@ -170,16 +149,37 @@
      "sub": "r/memes"
     },
     {
-     "title": "Now, it is brutal.",
-     "image": "https://i.redd.it/msntpo4g2m4i1.gif",
-     "url": "https://redd.it/1y8ok6o",
-     "ups": 18071,
+     "title": "the real monsters of the outback",
+     "image": "https://i.redd.it/5t1ggsz2nu4i1.gif",
+     "url": "https://redd.it/1y9pths",
+     "ups": 43,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Frollo is a very relatable villain; uncomfortably, yes, but relatable.",
+     "image": "https://i.redd.it/x6oimcqpzk4i1.png",
+     "url": "https://redd.it/1y8jkk4",
+     "ups": 689,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Proof that good engineering &amp; good maintenance go a long way.",
+     "image": "https://i.redd.it/3ykinhrfgw4i1.png",
+     "url": "https://redd.it/1y9wz59",
+     "ups": 50,
+     "sub": "r/memes"
+    },
+    {
+     "title": "This happened to me today, dafuq is wrong with me?",
+     "image": "https://i.redd.it/xg9y0q7fvq4i1.gif",
+     "url": "https://redd.it/1y972ly",
+     "ups": 208,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-01T09:51:51.369158+00:00",
+   "fetched_at": "2026-12-01T09:52:07.379496+00:00",
    "stale": false,
    "items": [
     {
@@ -299,7 +299,7 @@
      "text": "Ricing Your Linux",
      "author": "Memes",
      "url": "https://piefed.social/c/memes@sopuli.xyz/p/2663606/ricing-your-linux",
-     "likes": 18,
+     "likes": 19,
      "image": "https://lemmy.world/pictrs/image/56f6ddfe-ad93-44cc-ab20-dce85e7c7cc3.png"
     },
     {
@@ -313,43 +313,43 @@
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-01T09:51:51.939273+00:00",
+   "fetched_at": "2026-12-01T09:52:08.118335+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
+     "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
      "source": "Programming joke"
     },
     {
-     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
+     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
      "source": "Programming joke"
     },
     {
-     "text": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
+     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
      "source": "Programming joke"
     },
     {
-     "text": "Knock knock.\nWho's there?\nRecursion.\nRecursion who?\nKnock knock.",
+     "text": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
      "source": "Programming joke"
     },
     {
-     "text": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+     "text": "\"We messed up the keming again guys.\"",
      "source": "Programming joke"
     },
     {
-     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
+     "text": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
      "source": "Programming joke"
     },
     {
-     "text": "Sometimes I tuck my knees into my chest and lean forward.  That\u2019s just how I roll.",
+     "text": "Egyptians claimed to invent the guitar, but they were such lyres.\ufeff",
      "source": "Dad joke"
     },
     {
-     "text": "Today a man knocked on my door and asked for a small donation towards the local swimming pool. I gave him a glass of water.",
+     "text": "Breaking news! Energizer Bunny arrested \u2013 charged with battery.",
      "source": "Dad joke"
     },
     {
-     "text": "How many tickles does it take to tickle an octopus? Ten-tickles!",
+     "text": "What happens when you anger a brain surgeon? They will give you a piece of your mind.",
      "source": "Dad joke"
     }
    ]
