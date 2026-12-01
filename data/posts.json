@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T20:55:46.286860+00:00",
+ "generated_at": "2026-12-01T21:25:53.282782+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,9 +89,44 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-01T20:55:42.444088+00:00",
+   "fetched_at": "2026-12-01T21:25:49.355803+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "oOfOnePrimeChecker",
+     "image": "https://i.redd.it/dw8z1onwt73i1.png",
+     "url": "https://redd.it/1y2xogr",
+     "ups": 6371,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "notASingleCommentInSight",
+     "image": "https://i.redd.it/eonkabnxch3i1.png",
+     "url": "https://redd.it/1y42vx2",
+     "ups": 390,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "commentsInJson",
+     "image": "https://i.redd.it/qpbfr7yx6x2i1.png",
+     "url": "https://redd.it/1y1rd5z",
+     "ups": 5990,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "wakeupBeatsYouToSleep",
+     "image": "https://i.redd.it/rc1eh00g3w4i1.gif",
+     "url": "https://redd.it/1y9vq6e",
+     "ups": 46,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "heDiscoveredCoding",
+     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
+     "url": "https://redd.it/1y7dg1q",
+     "ups": 18238,
+     "sub": "r/ProgrammerHumor"
+    },
     {
      "title": "learnedTheHardWay",
      "image": "https://i.redd.it/u5lcmze1m94i1.png",
@@ -100,59 +135,10 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "weAllHaveThisAbility",
-     "image": "https://i.redd.it/0t8l11pa053i1.png",
-     "url": "https://redd.it/1y2lttc",
-     "ups": 300,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "versionControl",
-     "image": "https://i.redd.it/8oyh0yrg144i1.png",
-     "url": "https://redd.it/1y6nka4",
-     "ups": 1656,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "rewriteItInRustTitanicEdition",
-     "image": "https://i.redd.it/rhdgtrw8574i1.png",
-     "url": "https://redd.it/1y70278",
-     "ups": 2106,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "semiJoinHasCommitmentIssues",
-     "image": "https://i.redd.it/im1qh0ihzx3i1.png",
-     "url": "https://redd.it/1y5yyvz",
-     "ups": 0,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
-     "image": "https://i.redd.it/oc8vke7eel3i1.png",
-     "url": "https://redd.it/1y4ipsn",
-     "ups": 2948,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "This happened to me today, dafuq is wrong with me?",
-     "image": "https://i.redd.it/xg9y0q7fvq4i1.gif",
-     "url": "https://redd.it/1y972ly",
-     "ups": 229,
-     "sub": "r/memes"
-    },
-    {
      "title": "Proof that good engineering &amp; good maintenance go a long way.",
      "image": "https://i.redd.it/3ykinhrfgw4i1.png",
      "url": "https://redd.it/1y9wz59",
      "ups": 254,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Suddenly everything tastes better..",
-     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
-     "url": "https://redd.it/1y98dqb",
-     "ups": 6026,
      "sub": "r/memes"
     },
     {
@@ -163,23 +149,37 @@
      "sub": "r/memes"
     },
     {
-     "title": "Ok one more gone",
-     "image": "https://i.redd.it/eahis1mfnt4i1.gif",
-     "url": "https://redd.it/1y9l5kt",
-     "ups": 56,
+     "title": "Honkin Bazongas",
+     "image": "https://i.redd.it/whusxpziuy4i1.png",
+     "url": "https://redd.it/1ya64iz",
+     "ups": 3330,
      "sub": "r/memes"
     },
     {
-     "title": "The position is highly preferable for guys",
-     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
-     "url": "https://redd.it/1y97kco",
-     "ups": 5377,
+     "title": "This happened to me today, dafuq is wrong with me?",
+     "image": "https://i.redd.it/xg9y0q7fvq4i1.gif",
+     "url": "https://redd.it/1y972ly",
+     "ups": 229,
+     "sub": "r/memes"
+    },
+    {
+     "title": "and feel free to throw in some groceries in my stockings!",
+     "image": "https://i.redd.it/w1gy175p3p4i1.png",
+     "url": "https://redd.it/1y917gi",
+     "ups": 4666,
+     "sub": "r/memes"
+    },
+    {
+     "title": "It's all just boiling water",
+     "image": "https://i.redd.it/oa2djqod5s4i1.png",
+     "url": "https://redd.it/1y9d5r3",
+     "ups": 5051,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-01T20:55:44.598809+00:00",
+   "fetched_at": "2026-12-01T21:25:51.757061+00:00",
    "stale": false,
    "items": [
     {
@@ -200,17 +200,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Congressional support for Israel",
+     "text": "Possible Uncrustables shortage",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6892efa81150",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1198ba09841e",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "First day of December",
+     "text": "Mamdani unveils NYC Streets Plan",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/728f3dd29c05",
      "likes": 0,
      "image": ""
     },
@@ -224,25 +224,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Michael Caine dies",
+     "text": "Alice Huang-linked Nvidia chips",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7756a124ecb7",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Favorite YouTube wormholes",
+     "text": "Anthropic details AI cryptography attack",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c2b0e1d260ae",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "New Kirby game uses key card",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d414efb58246",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
      "likes": 0,
      "image": ""
     },
@@ -256,9 +248,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Kraken sign Simon Edvinsson to offer sheet",
+     "text": "New Kirby game uses key card",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7ab807dc08a8",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d414efb58246",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Caine and Curry's Muppet roles",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c2cff915d12c",
      "likes": 0,
      "image": ""
     },
@@ -272,18 +272,34 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "JD Vance's Birmingham speech",
+     "text": "Congressional support for Israel",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/613348d80c57",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6892efa81150",
      "likes": 0,
      "image": ""
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Thanks for nearly 13.5 great years together, Whisky.",
+     "author": "cats",
+     "url": "https://lemmy.world/post/55091513",
+     "likes": 52,
+     "image": "https://lemmy.world/pictrs/image/d26c7156-0c73-4e22-9e06-9def812430ed.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "That rating is tough but fair.",
+     "author": "Dogs",
+     "url": "https://lemmy.dbzer0.com/post/79226229",
+     "likes": 23,
+     "image": "https://lemmy.world/pictrs/image/3f3e5d65-ad45-479a-9b95-c1f44c0570a5.webp"
     },
     {
      "kind": "Lemmy post",
      "text": "artist rule",
      "author": "196",
      "url": "https://pawb.social/post/53557167",
-     "likes": 63,
+     "likes": 104,
      "image": "https://lemmy.world/pictrs/image/33048af5-1d12-45bb-b8e2-6c42d8ce8ea1.png"
     },
     {
@@ -291,41 +307,25 @@
      "text": "53 years together",
      "author": "memes",
      "url": "https://lemmy.world/post/55090202",
-     "likes": 74,
+     "likes": 115,
      "image": "https://lemmy.world/pictrs/image/37e77d83-fbc6-47bc-81c7-82b7f32d2e1b.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "The cruelty",
-     "author": "Lemmy Shitpost",
-     "url": "https://piefed.zip/c/lemmyshitpost@lemmy.world/p/2051080/the-cruelty",
-     "likes": 80,
-     "image": "https://lemmy.world/pictrs/image/ad5b920a-ed18-4ac7-97e8-68fc1977e1bf.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "ich\ud83e\uddb7iel",
-     "author": "ich_iel",
-     "url": "https://discuss.tchncs.de/post/71756735",
-     "likes": 11,
-     "image": "https://lemmy.world/pictrs/image/d2630e1c-91d0-488f-9b36-802c57abfa10.webp"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-01T20:55:45.562714+00:00",
+   "fetched_at": "2026-12-01T21:25:52.527173+00:00",
    "stale": false,
    "items": [
     {
-     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
+     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
      "source": "Programming joke"
     },
     {
-     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
+     "text": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
      "source": "Programming joke"
     },
     {
-     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
+     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
      "source": "Programming joke"
     },
     {
@@ -333,32 +333,32 @@
      "source": "Programming joke"
     },
     {
-     "text": "Debugging: Removing the needles from the haystack.",
+     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
      "source": "Programming joke"
     },
     {
-     "text": "The generation of random numbers is too important to be left to chance.",
+     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
      "source": "Programming joke"
     },
     {
-     "text": "What's black and white and read all over? The newspaper.",
+     "text": "Why do nurses carry around red crayons? Sometimes they need to draw blood.",
      "source": "Dad joke"
     },
     {
-     "text": "How come a man driving a train got struck by lightning? He was a good conductor.",
+     "text": "Why did the banana go to the doctor? He was not \"peeling\" well.",
      "source": "Dad joke"
     },
     {
-     "text": "In the news a courtroom artist was arrested today, I'm not surprised, he always seemed sketchy.",
+     "text": "The rotation of earth really makes my day.",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "Caught red-handed farming engagement.",
-  "meme_stash": "The stash grows. Nobody snitches.",
-  "elsewhere": "They post there. The party, however, is on X.",
-  "interrogation": "No dad joke survives interrogation."
+  "most_wanted": "All suspects are trending until proven funny.",
+  "meme_stash": "Evidence bags full of memes. Again.",
+  "elsewhere": "Other platforms are talking. We listen so you don't have to.",
+  "interrogation": "Under the lamp, every joke talks."
  }
 }
