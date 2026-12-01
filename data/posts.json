@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T14:23:11.766626+00:00",
+ "generated_at": "2026-12-01T14:53:18.589519+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,35 +89,28 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-01T14:23:08.457168+00:00",
+   "fetched_at": "2026-12-01T14:53:15.187272+00:00",
    "stale": false,
    "items": [
     {
-     "title": "gottaKeepThemComing",
-     "image": "https://i.redd.it/avumsv6c9r4i1.gif",
-     "url": "https://redd.it/1y98nnt",
-     "ups": 114,
+     "title": "whenTheBottomSheetAndTheBugReportBothNeedToExpand",
+     "image": "https://i.redd.it/m4xn2pgrm34i1.png",
+     "url": "https://redd.it/1y6m8ms",
+     "ups": 8,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "getsBetterEveryHourIRefresh",
-     "image": "https://i.redd.it/sj3zl7x8wq3i1.png",
-     "url": "https://redd.it/1y557cw",
-     "ups": 8913,
+     "title": "technicallyCorrect",
+     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
+     "url": "https://redd.it/1y5vntt",
+     "ups": 1649,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "interestingTimes",
-     "image": "https://i.redd.it/6s2ekr7mut2i1.png",
-     "url": "https://redd.it/1y1dz0b",
-     "ups": 3862,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "learnedTheHardWay",
-     "image": "https://i.redd.it/u5lcmze1m94i1.png",
-     "url": "https://redd.it/1y7aw01",
-     "ups": 328,
+     "title": "doesPEqualNp",
+     "image": "https://i.redd.it/2ypi9rxyw74i1.png",
+     "url": "https://redd.it/1y73qx9",
+     "ups": 1272,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -128,10 +121,17 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "rewriteItInRustTitanicEdition",
-     "image": "https://i.redd.it/rhdgtrw8574i1.png",
-     "url": "https://redd.it/1y70278",
-     "ups": 2083,
+     "title": "diffVsCodeReviewNowadaysDotMD",
+     "image": "https://i.redd.it/ts8yatkr6r3i1.png",
+     "url": "https://redd.it/1y56a13",
+     "ups": 270,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "notASingleCommentInSight",
+     "image": "https://i.redd.it/eonkabnxch3i1.png",
+     "url": "https://redd.it/1y42vx2",
+     "ups": 389,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -142,75 +142,51 @@
      "sub": "r/memes"
     },
     {
-     "title": "I lost count how many times I heard that.",
-     "image": "https://i.redd.it/xxaz9yavks4i1.png",
-     "url": "https://redd.it/1y9fibw",
-     "ups": 31,
-     "sub": "r/memes"
-    },
-    {
-     "title": "he was only 22",
-     "image": "https://i.redd.it/fsqv2wb9ot4i1.png",
-     "url": "https://redd.it/1y9l9qc",
-     "ups": 38,
-     "sub": "r/memes"
-    },
-    {
-     "title": "thats heavy stuff man",
-     "image": "https://i.redd.it/ku04ss3u3y4i1.png",
-     "url": "https://redd.it/1ya2l9q",
-     "ups": 0,
-     "sub": "r/memes"
-    },
-    {
-     "title": "It's all just boiling water",
-     "image": "https://i.redd.it/oa2djqod5s4i1.png",
-     "url": "https://redd.it/1y9d5r3",
-     "ups": 4730,
-     "sub": "r/memes"
-    },
-    {
      "title": "I stand prepared",
      "image": "https://i.redd.it/a45vtw0evt4i1.png",
      "url": "https://redd.it/1y9m9l1",
      "ups": 155,
      "sub": "r/memes"
+    },
+    {
+     "title": "Yes, my selfish plan worked",
+     "image": "https://i.redd.it/uzw0to522l4i1.gif",
+     "url": "https://redd.it/1y8jk4u",
+     "ups": 6381,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Every single time!",
+     "image": "https://i.redd.it/b8q0col60y4i1.png",
+     "url": "https://redd.it/1ya271p",
+     "ups": 0,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Ok one more gone",
+     "image": "https://i.redd.it/eahis1mfnt4i1.gif",
+     "url": "https://redd.it/1y9l5kt",
+     "ups": 56,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Survived another \"end of the world\"",
+     "image": "https://i.redd.it/wmh443lpey4i1.png",
+     "url": "https://redd.it/1ya3x52",
+     "ups": 13,
+     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-01T14:23:10.544756+00:00",
+   "fetched_at": "2026-12-01T14:53:17.300233+00:00",
    "stale": false,
    "items": [
     {
      "kind": "Bluesky trend",
-     "text": "Kirby and the World Beyond announced",
+     "text": "Flash flood risk for Southern California",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d414efb58246",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "This year's personal accomplishments",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "World AIDS Day",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/da4608a5afb3",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Israeli attacks continue in Gaza",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e2a69c6a8630",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
      "likes": 0,
      "image": ""
     },
@@ -224,25 +200,25 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "Israeli attacks continue in Gaza",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e2a69c6a8630",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "World AIDS Day",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/da4608a5afb3",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Holiday food bank donations",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8ba284217058",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Flash flood risk for Southern California",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Channel 4 Huw Edwards documentary",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/658416053524",
      "likes": 0,
      "image": ""
     },
@@ -256,6 +232,22 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "First look at live-action Voltron",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7537dcc8be09",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Cryptographers probe AI encryption rumor",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Bird photography",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
@@ -264,34 +256,50 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Russia's war in Ukraine continues",
+     "text": "This year's personal accomplishments",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Alleged abuse in ICE detention",
+     "text": "Jeffries opposes stock trading ban bill",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/57488c531adf",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8da15c7389a2",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Trump family crypto token crash",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Lemmy post",
-     "text": "This *Is* the Easy Way...",
-     "author": "Superbowl",
-     "url": "https://lemmy.world/post/55075192",
-     "likes": 49,
-     "image": "https://lemmy.world/pictrs/image/1ba3c25f-60bd-4bfa-8505-8f67e75e82c4.jpeg"
+     "text": "10 Senate Democrats Join Republicans in Confirming Trump Judge to Lifetime Seat",
+     "author": "politics ",
+     "url": "https://lemmy.world/post/55076512",
+     "likes": 26,
+     "image": "https://lemmy.world/pictrs/image/dedccb1e-ad84-412e-a496-8c4840b46a8e.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "workout",
+     "author": "Lemmy Shitpost",
+     "url": "https://sopuli.xyz/post/55338458",
+     "likes": 24,
+     "image": "https://lemmy.world/pictrs/image/9674971d-0237-42dd-a71c-2f730c084195.webp"
     },
     {
      "kind": "Lemmy post",
      "text": "to the NNN weirdos",
      "author": "196",
      "url": "https://lemmy.world/post/55075423",
-     "likes": 39,
+     "likes": 73,
      "image": "https://lemmy.world/pictrs/image/f6e042ff-660e-4286-88ae-b05fdfc33ee3.jpeg"
     },
     {
@@ -299,41 +307,25 @@
      "text": "No thank you for your service",
      "author": "Memes",
      "url": "https://lemmy.ml/post/55971485",
-     "likes": 17,
+     "likes": 31,
      "image": "https://lemmy.world/pictrs/image/3c454332-2f37-4931-98fe-0f9b305c919f.webp"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "In the Palm of the Hand",
-     "author": "Superbowl",
-     "url": "https://lemmy.world/post/55075294",
-     "likes": 33,
-     "image": "https://lemmy.world/pictrs/image/c54add3d-770c-4229-a182-7767d1f492a3.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-01T14:23:11.014680+00:00",
+   "fetched_at": "2026-12-01T14:53:17.869980+00:00",
    "stale": false,
    "items": [
     {
-     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
+     "text": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
      "source": "Programming joke"
     },
     {
-     "text": "ASCII silly question, get a silly ANSI.",
+     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
      "source": "Programming joke"
     },
     {
-     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
+     "text": "Debugging: Removing the needles from the haystack.",
      "source": "Programming joke"
     },
     {
@@ -341,15 +333,23 @@
      "source": "Programming joke"
     },
     {
-     "text": "I got fired from the transmission factor, turns out I didn't put on enough shifts...",
+     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Why does a chicken coop only have two doors? Because if it had four doors it would be a chicken sedan.",
      "source": "Dad joke"
     },
     {
-     "text": "Sore throats are a pain in the neck!",
+     "text": "What do you call someone with no nose? Nobody knows.",
      "source": "Dad joke"
     },
     {
-     "text": "To the person who stole my anti-depressant pills: I hope you're happy now.",
+     "text": "Why couldn't the kid see the pirate movie? Because it was rated arrr!",
      "source": "Dad joke"
     }
    ]
