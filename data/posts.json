@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T23:49:43.856236+00:00",
+ "generated_at": "2026-12-01T00:19:49.964999+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,16 +89,9 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-11-30T23:49:40.456632+00:00",
+   "fetched_at": "2026-12-01T00:19:45.685334+00:00",
    "stale": false,
    "items": [
-    {
-     "title": "riemannHypothesisSolved",
-     "image": "https://i.redd.it/7313n4ui5y2i1.png",
-     "url": "https://redd.it/1y1udm4",
-     "ups": 3708,
-     "sub": "r/ProgrammerHumor"
-    },
     {
      "title": "jobMarketRightNow",
      "image": "https://i.redd.it/xgtpa27mkz2i1.png",
@@ -107,10 +100,31 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "versionControl",
-     "image": "https://i.redd.it/8oyh0yrg144i1.png",
-     "url": "https://redd.it/1y6nka4",
-     "ups": 1607,
+     "title": "diffVsCodeReviewNowadaysDotMD",
+     "image": "https://i.redd.it/ts8yatkr6r3i1.png",
+     "url": "https://redd.it/1y56a13",
+     "ups": 268,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "dutchAiTranslatedJustFinishedAsHeJustCame",
+     "image": "https://i.redd.it/mihtmnz2fs2i1.png",
+     "url": "https://redd.it/1y16m3c",
+     "ups": 23,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "thesePeopleAnnoyMe",
+     "image": "https://i.redd.it/6obc3sa54l3i1.png",
+     "url": "https://redd.it/1y4h7t0",
+     "ups": 0,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "ninetyNineBottlesofBugs",
+     "image": "https://i.redd.it/dtrsows5ek2i1.png",
+     "url": "https://redd.it/1y08eoq",
+     "ups": 630,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -121,67 +135,69 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "commentsInJson",
-     "image": "https://i.redd.it/qpbfr7yx6x2i1.png",
-     "url": "https://redd.it/1y1rd5z",
-     "ups": 5977,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
-     "image": "https://i.redd.it/oc8vke7eel3i1.png",
-     "url": "https://redd.it/1y4ipsn",
-     "ups": 2924,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "The position is highly preferable for guys",
-     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
-     "url": "https://redd.it/1y97kco",
-     "ups": 2888,
+     "title": "and feel free to throw in some groceries in my stockings!",
+     "image": "https://i.redd.it/w1gy175p3p4i1.png",
+     "url": "https://redd.it/1y917gi",
+     "ups": 3774,
      "sub": "r/memes"
     },
     {
-     "title": "Isaac Newton has the same question...",
-     "image": "https://i.redd.it/ls5nbfdwtg4i1.png",
-     "url": "https://redd.it/1y83pgv",
-     "ups": 1098,
+     "title": "A Muppet Family Christmas' Bad Ending",
+     "image": "https://i.redd.it/90p27sq0el4i1.png",
+     "url": "https://redd.it/1y8l7uq",
+     "ups": 163,
      "sub": "r/memes"
     },
     {
-     "title": "he was only 22",
-     "image": "https://i.redd.it/fsqv2wb9ot4i1.png",
-     "url": "https://redd.it/1y9l9qc",
-     "ups": 4,
+     "title": "I don't even know who you are",
+     "image": "https://i.redd.it/azcckd98hr4i1.png",
+     "url": "https://redd.it/1y99plh",
+     "ups": 28,
      "sub": "r/memes"
     },
     {
-     "title": "Yes, my selfish plan worked",
-     "image": "https://i.redd.it/uzw0to522l4i1.gif",
-     "url": "https://redd.it/1y8jk4u",
-     "ups": 6102,
+     "title": "Playing racing games with a keyboard.",
+     "image": "https://i.redd.it/i0vc6mzfqs4i1.png",
+     "url": "https://redd.it/1y9gi8r",
+     "ups": 482,
      "sub": "r/memes"
     },
     {
-     "title": "Frollo is a very relatable villain; uncomfortably, yes, but relatable.",
-     "image": "https://i.redd.it/x6oimcqpzk4i1.png",
-     "url": "https://redd.it/1y8jkk4",
-     "ups": 666,
+     "title": "Now, it is brutal.",
+     "image": "https://i.redd.it/msntpo4g2m4i1.gif",
+     "url": "https://redd.it/1y8ok6o",
+     "ups": 16875,
      "sub": "r/memes"
     },
     {
-     "title": "We don't talk about it",
-     "image": "https://i.redd.it/jqyqsecjas4i1.png",
-     "url": "https://redd.it/1y9dy3y",
-     "ups": 17,
+     "title": "You either die a Chrome user or live long enough to install Firefox",
+     "image": "https://i.redd.it/yqoq0p9m7f4i1.png",
+     "url": "https://redd.it/1y7wygs",
+     "ups": 18043,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-11-30T23:49:42.510081+00:00",
+   "fetched_at": "2026-12-01T00:19:48.621457+00:00",
    "stale": false,
    "items": [
+    {
+     "kind": "Bluesky trend",
+     "text": "Alleged abuse in ICE detention",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/57488c531adf",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Trump's agenda after midterm elections",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b032580ca23d",
+     "likes": 0,
+     "image": ""
+    },
     {
      "kind": "Bluesky trend",
      "text": "Cryptographers probe AI encryption rumor",
@@ -192,41 +208,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Van Hollen challenges Schumer",
+     "text": "Viral dry-canned burgers post",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Flash flood risk for Southern California",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Jensen Huang heads to Capitol Hill",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Rebel canners and botulism risks",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ea6ba0bc1b41",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/acd0c1506715",
      "likes": 0,
      "image": ""
     },
@@ -240,14 +224,6 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Ryan Gosling's Star Wars movie",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ed1df5db2c3a",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
      "text": "Steam cancels February Next Fest",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e86fab79578f",
@@ -256,9 +232,41 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Deshaun Watson suffers significant injury",
+     "text": "Ryan Gosling's Star Wars movie",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/feaa8f366ee0",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ed1df5db2c3a",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Jensen Huang heads to Capitol Hill",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Earthquake off Manhattan Beach",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Rebel canners and botulism risks",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ea6ba0bc1b41",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Van Hollen challenges Schumer",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
      "likes": 0,
      "image": ""
     },
@@ -271,19 +279,27 @@
      "image": ""
     },
     {
-     "kind": "Bluesky trend",
-     "text": "Trump's agenda after midterm elections",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b032580ca23d",
-     "likes": 0,
+     "kind": "Lemmy post",
+     "text": "A cyclist takes an unconventional approach to dealing with a vehicle that's parked in a bus lane",
+     "author": "Fuck Cars",
+     "url": "https://lemmy.zip/post/75958899",
+     "likes": 36,
      "image": ""
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+     "author": "Games",
+     "url": "https://sh.itjust.works/post/70738862",
+     "likes": 33,
+     "image": "https://lemmy.world/pictrs/image/1fef872e-a936-41aa-8156-bf149b005e60.png"
     },
     {
      "kind": "Lemmy post",
      "text": "Anon Sees Them",
      "author": "Greentext",
      "url": "https://lemmy.world/post/55055333",
-     "likes": 76,
+     "likes": 115,
      "image": "https://lemmy.world/pictrs/image/0dd9f4a0-7051-4a64-9873-3105eb845c16.jpeg"
     },
     {
@@ -291,74 +307,58 @@
      "text": "The Good Place rules",
      "author": "196",
      "url": "https://lemmy.dbzer0.com/post/79185320",
-     "likes": 41,
+     "likes": 69,
      "image": "https://lemmy.world/pictrs/image/c6f2a95c-6bca-4058-8bac-7d4b7bcc6c46.webp"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "The Little Mermaid",
-     "author": "Comic Strips",
-     "url": "https://sh.itjust.works/post/70737422",
-     "likes": 83,
-     "image": "https://lemmy.world/pictrs/image/713fb3ab-996d-4246-acf0-53656e12791e.webp"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Why isn\u2019t a painted bike lane enough? Here\u2019s a pretty damn good example",
-     "author": "Fuck Cars",
-     "url": "https://lemmy.zip/post/75958277",
-     "likes": 19,
-     "image": "https://lemmy.zip/pictrs/image/79d94e3c-d009-419e-9174-3205a47b6b74.avif"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-11-30T23:49:43.342480+00:00",
+   "fetched_at": "2026-12-01T00:19:49.179884+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
+     "text": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
      "source": "Programming joke"
     },
     {
-     "text": "Knock knock.\nWho's there?\nRecursion.\nRecursion who?\nKnock knock.",
+     "text": "I've got a really good UDP joke to tell you but I don\u2019t know if you'll get it.",
      "source": "Programming joke"
     },
     {
-     "text": "// This line doesn't actually do anything, but the code stops working when I delete it.",
+     "text": "Have a great weekend!\nI hope your code behaves the same on Monday as it did on Friday.",
      "source": "Programming joke"
     },
     {
-     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
+     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
      "source": "Programming joke"
     },
     {
-     "text": "Eight bytes walk into a bar.\nThe bartender asks, \"Can I get you anything?\"\n\"Yeah,\" reply the bytes.\n\"Make us a double.\"",
+     "text": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
      "source": "Programming joke"
     },
     {
-     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
+     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
      "source": "Programming joke"
     },
     {
-     "text": "I went to a Foo Fighters Concert once... It was Everlong...",
+     "text": "Frankenstein enters a bodybuilding competition and finds he has seriously misunderstood the objective.",
      "source": "Dad joke"
     },
     {
-     "text": "Why was the picture sent to prison? It was framed.",
+     "text": "What is red and smells like blue paint?\r\nRed paint!",
      "source": "Dad joke"
     },
     {
-     "text": "Why don't skeletons ride roller coasters? They don't have the stomach for it.",
+     "text": "A man got hit in the head with a can of Coke, but he was alright because it was a soft drink.",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "Caught red-handed farming engagement.",
-  "meme_stash": "The stash grows. Nobody snitches.",
-  "elsewhere": "They post there. The party, however, is on X.",
-  "interrogation": "No dad joke survives interrogation."
+  "most_wanted": "All suspects are trending until proven funny.",
+  "meme_stash": "Evidence bags full of memes. Again.",
+  "elsewhere": "Other platforms are talking. We listen so you don't have to.",
+  "interrogation": "Under the lamp, every joke talks."
  }
 }
