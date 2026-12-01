@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T13:22:57.717279+00:00",
+ "generated_at": "2026-12-01T13:53:05.293556+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,71 +89,50 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-01T13:22:54.196847+00:00",
+   "fetched_at": "2026-12-01T13:53:00.719328+00:00",
    "stale": false,
    "items": [
     {
-     "title": "technicallyCorrect",
-     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
-     "url": "https://redd.it/1y5vntt",
-     "ups": 1641,
+     "title": "toShellOrNotToShell",
+     "image": "https://i.redd.it/b9vil1p6t44i1.png",
+     "url": "https://redd.it/1y6q0yt",
+     "ups": 1546,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "riemannHypothesisSolved",
-     "image": "https://i.redd.it/7313n4ui5y2i1.png",
-     "url": "https://redd.it/1y1udm4",
-     "ups": 3708,
+     "title": "diffVsCodeReviewNowadaysDotMD",
+     "image": "https://i.redd.it/ts8yatkr6r3i1.png",
+     "url": "https://redd.it/1y56a13",
+     "ups": 270,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "doesPEqualNp",
-     "image": "https://i.redd.it/2ypi9rxyw74i1.png",
-     "url": "https://redd.it/1y73qx9",
-     "ups": 1269,
+     "title": "dutchAiTranslatedJustFinishedAsHeJustCame",
+     "image": "https://i.redd.it/mihtmnz2fs2i1.png",
+     "url": "https://redd.it/1y16m3c",
+     "ups": 21,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "learnedTheHardWay",
-     "image": "https://i.redd.it/u5lcmze1m94i1.png",
-     "url": "https://redd.it/1y7aw01",
-     "ups": 327,
+     "title": "iWantMyBrowserToBeAMemoryHog",
+     "image": "https://i.redd.it/kc0caqlcym3i1.png",
+     "url": "https://redd.it/1y4qogs",
+     "ups": 713,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "approvedLgtm",
-     "image": "https://i.redd.it/e3qxiueyus3i1.png",
-     "url": "https://redd.it/1y5ehbi",
-     "ups": 627,
+     "title": "oOfOnePrimeChecker",
+     "image": "https://i.redd.it/dw8z1onwt73i1.png",
+     "url": "https://redd.it/1y2xogr",
+     "ups": 6377,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "thesePeopleAnnoyMe",
-     "image": "https://i.redd.it/6obc3sa54l3i1.png",
-     "url": "https://redd.it/1y4h7t0",
+     "title": "aiProductivity",
+     "image": "https://i.redd.it/zclx20rsh34i1.png",
+     "url": "https://redd.it/1y6lqcs",
      "ups": 0,
      "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "I don't even know who you are",
-     "image": "https://i.redd.it/azcckd98hr4i1.png",
-     "url": "https://redd.it/1y99plh",
-     "ups": 47,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Proof that good engineering &amp; good maintenance go a long way.",
-     "image": "https://i.redd.it/3ykinhrfgw4i1.png",
-     "url": "https://redd.it/1y9wz59",
-     "ups": 123,
-     "sub": "r/memes"
-    },
-    {
-     "title": "This happened to me today, dafuq is wrong with me?",
-     "image": "https://i.redd.it/xg9y0q7fvq4i1.gif",
-     "url": "https://redd.it/1y972ly",
-     "ups": 219,
-     "sub": "r/memes"
     },
     {
      "title": "he was only 22",
@@ -170,18 +149,47 @@
      "sub": "r/memes"
     },
     {
-     "title": "I stand prepared",
-     "image": "https://i.redd.it/a45vtw0evt4i1.png",
-     "url": "https://redd.it/1y9m9l1",
-     "ups": 143,
+     "title": "financially recovering from black friday was apparently not an option",
+     "image": "https://i.redd.it/gdlnyfqyjv4i1.png",
+     "url": "https://redd.it/1y9tnd5",
+     "ups": 0,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Reminder about your daily quest",
+     "image": "https://i.redd.it/ej2k9cf9vr4i1.png",
+     "url": "https://redd.it/1y9bnlc",
+     "ups": 283,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Suddenly everything tastes better..",
+     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
+     "url": "https://redd.it/1y98dqb",
+     "ups": 5631,
+     "sub": "r/memes"
+    },
+    {
+     "title": "I don't even know who you are",
+     "image": "https://i.redd.it/azcckd98hr4i1.png",
+     "url": "https://redd.it/1y99plh",
+     "ups": 47,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-01T13:22:56.566338+00:00",
+   "fetched_at": "2026-12-01T13:53:04.052271+00:00",
    "stale": false,
    "items": [
+    {
+     "kind": "Bluesky trend",
+     "text": "Russia's war in Ukraine continues",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
+     "likes": 0,
+     "image": ""
+    },
     {
      "kind": "Bluesky trend",
      "text": "Alleged abuse in ICE detention",
@@ -192,33 +200,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Jensen Huang heads to Capitol Hill",
+     "text": "Flash flood risk for Southern California",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "World AIDS Day",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/da4608a5afb3",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Holiday food bank donations",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8ba284217058",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Israeli attacks continue in Gaza",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e2a69c6a8630",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
      "likes": 0,
      "image": ""
     },
@@ -232,6 +216,14 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "World AIDS Day",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/da4608a5afb3",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Channel 4 Huw Edwards documentary",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/658416053524",
@@ -240,88 +232,104 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Bird photography",
+     "text": "Holiday food bank donations",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8ba284217058",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Knicks skip White House visit",
+     "text": "Viral dry-canned burgers post",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/20c54bb24e96",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/acd0c1506715",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Steam cancels February Next Fest",
+     "text": "Blade Runner 2099 on Prime Video",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e86fab79578f",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/40b3fbb40d6b",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Russia's war in Ukraine continues",
+     "text": "Ryan Gosling's Star Wars movie",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ed1df5db2c3a",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Van Hollen challenges Schumer",
+     "text": "UN cites possible Israeli war crimes in Lebanon",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6df8674705f3",
      "likes": 0,
      "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Israeli attacks continue in Gaza",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e2a69c6a8630",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "December",
+     "author": "Comic Strips",
+     "url": "https://sh.itjust.works/post/70761937",
+     "likes": 26,
+     "image": "https://lemmy.world/pictrs/image/c4dea4d3-6019-4809-b7bc-919f651f3923.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Firm Handshake Diff \ud83e\udd1d",
+     "author": "Memes",
+     "url": "https://lemmy.dbzer0.com/post/79206738",
+     "likes": 36,
+     "image": "https://lemmy.world/pictrs/image/21909a80-acc4-43a7-ab49-ac7a4ca6847b.webp"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "This *Is* the Easy Way...",
+     "author": "Superbowl",
+     "url": "https://lemmy.world/post/55075192",
+     "likes": 10,
+     "image": "https://lemmy.world/pictrs/image/1ba3c25f-60bd-4bfa-8505-8f67e75e82c4.jpeg"
     },
     {
      "kind": "Lemmy post",
      "text": "Good imagination",
      "author": "memes",
      "url": "https://lemmy.ca/post/74627918",
-     "likes": 65,
+     "likes": 110,
      "image": "https://lemmy.world/pictrs/image/54268905-bc2e-4af3-aa16-eccbb8b18115.png"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Last words",
-     "author": "Comic Strips",
-     "url": "https://lemmy.ca/post/74627971",
-     "likes": 44,
-     "image": "https://lemmy.world/pictrs/image/29dcc0a6-cd2a-46b7-ab55-d5cc82dfe857.png"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Lmao",
-     "author": "Fuck AI",
-     "url": "https://lemmy.world/post/55072693",
-     "likes": 92,
-     "image": "https://lemmy.world/pictrs/image/4f0f683d-7cb2-48dd-940a-e1892eed86ea.png"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "ich\ud83c\udf99\ufe0fiel",
-     "author": "ich_iel",
-     "url": "https://feddit.org/post/38705307",
-     "likes": 20,
-     "image": "https://lemmy.world/pictrs/image/010b1632-e3f2-4c6a-bc6f-1a978b5e8f26.png"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-01T13:22:57.011423+00:00",
+   "fetched_at": "2026-12-01T13:53:04.543648+00:00",
    "stale": false,
    "items": [
     {
-     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
+     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
      "source": "Programming joke"
     },
     {
-     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
+     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "// This line doesn't actually do anything, but the code stops working when I delete it.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Knock knock.\nWho's there?\nRecursion.\nRecursion who?\nKnock knock.",
      "source": "Programming joke"
     },
     {
@@ -329,27 +337,19 @@
      "source": "Programming joke"
     },
     {
-     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
+     "text": "The generation of random numbers is too important to be left to chance.",
      "source": "Programming joke"
     },
     {
-     "text": "ASCII silly question, get a silly ANSI.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
-     "source": "Programming joke"
-    },
-    {
-     "text": "I remember when I was a kid, I opened my fridge and noticed one of my vegetables were crying. I guess I have some emotional cabbage.",
+     "text": "Why did the barber win the race? He took a short cut.",
      "source": "Dad joke"
     },
     {
-     "text": "Have you heard about the owl sanctuary job opening? It\u2019s all night shifts but they\u2019re all a hoot over there.",
+     "text": "Doctor you've got to help me, I'm addicted to Twitter. Doctor: I don't follow you.",
      "source": "Dad joke"
     },
     {
-     "text": "Why are skeletons so calm? Because nothing gets under their skin.",
+     "text": "If I could name myself after any Egyptian god, I'd be Set.",
      "source": "Dad joke"
     }
    ]
