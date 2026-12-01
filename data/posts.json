@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T11:22:29.455467+00:00",
+ "generated_at": "2026-12-01T11:52:37.929887+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,63 +89,70 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-01T11:22:26.149483+00:00",
+   "fetched_at": "2026-12-01T11:52:32.550793+00:00",
    "stale": false,
    "items": [
     {
-     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
-     "image": "https://i.redd.it/oc8vke7eel3i1.png",
-     "url": "https://redd.it/1y4ipsn",
-     "ups": 2943,
+     "title": "theOfficialWebsiteOfGTA6UsesJSONasAReferenceToOneOfItsCharactersBeingNamedJason",
+     "image": "https://i.redd.it/q5z7xpv1yr3i1.png",
+     "url": "https://redd.it/1y59oah",
+     "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "pythonSlow",
-     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
-     "url": "https://redd.it/1y2krvn",
-     "ups": 12101,
+     "title": "semiJoinHasCommitmentIssues",
+     "image": "https://i.redd.it/im1qh0ihzx3i1.png",
+     "url": "https://redd.it/1y5yyvz",
+     "ups": 0,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "approvedLgtm",
+     "image": "https://i.redd.it/e3qxiueyus3i1.png",
+     "url": "https://redd.it/1y5ehbi",
+     "ups": 627,
      "sub": "r/ProgrammerHumor"
     },
     {
      "title": "whenTheBottomSheetAndTheBugReportBothNeedToExpand",
      "image": "https://i.redd.it/m4xn2pgrm34i1.png",
      "url": "https://redd.it/1y6m8ms",
-     "ups": 11,
+     "ups": 10,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "dutchAiTranslatedJustFinishedAsHeJustCame",
+     "image": "https://i.redd.it/mihtmnz2fs2i1.png",
+     "url": "https://redd.it/1y16m3c",
+     "ups": 23,
      "sub": "r/ProgrammerHumor"
     },
     {
      "title": "toShellOrNotToShell",
      "image": "https://i.redd.it/b9vil1p6t44i1.png",
      "url": "https://redd.it/1y6q0yt",
-     "ups": 1539,
+     "ups": 1541,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "devAndProject",
-     "image": "https://i.redd.it/6necvnddcp3i1.png",
-     "url": "https://redd.it/1y507pk",
-     "ups": 7746,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "thesePeopleAnnoyMe",
-     "image": "https://i.redd.it/6obc3sa54l3i1.png",
-     "url": "https://redd.it/1y4h7t0",
-     "ups": 0,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "This happened to me today, dafuq is wrong with me?",
-     "image": "https://i.redd.it/xg9y0q7fvq4i1.gif",
-     "url": "https://redd.it/1y972ly",
-     "ups": 217,
+     "title": "I don't even know who you are",
+     "image": "https://i.redd.it/azcckd98hr4i1.png",
+     "url": "https://redd.it/1y99plh",
+     "ups": 43,
      "sub": "r/memes"
     },
     {
-     "title": "I lost count how many times I heard that.",
-     "image": "https://i.redd.it/xxaz9yavks4i1.png",
-     "url": "https://redd.it/1y9fibw",
-     "ups": 28,
+     "title": "It's all just boiling water",
+     "image": "https://i.redd.it/oa2djqod5s4i1.png",
+     "url": "https://redd.it/1y9d5r3",
+     "ups": 4408,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Proof that good engineering &amp; good maintenance go a long way.",
+     "image": "https://i.redd.it/3ykinhrfgw4i1.png",
+     "url": "https://redd.it/1y9wz59",
+     "ups": 87,
      "sub": "r/memes"
     },
     {
@@ -156,17 +163,10 @@
      "sub": "r/memes"
     },
     {
-     "title": "A Muppet Family Christmas' Bad Ending",
-     "image": "https://i.redd.it/90p27sq0el4i1.png",
-     "url": "https://redd.it/1y8l7uq",
-     "ups": 166,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Now, it is brutal.",
-     "image": "https://i.redd.it/msntpo4g2m4i1.gif",
-     "url": "https://redd.it/1y8ok6o",
-     "ups": 18254,
+     "title": "The position is highly preferable for guys",
+     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
+     "url": "https://redd.it/1y97kco",
+     "ups": 4778,
      "sub": "r/memes"
     },
     {
@@ -179,62 +179,22 @@
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-01T11:22:28.223951+00:00",
+   "fetched_at": "2026-12-01T11:52:36.673247+00:00",
    "stale": false,
    "items": [
     {
      "kind": "Bluesky trend",
-     "text": "World AIDS Day",
+     "text": "Spain votes in general election",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/da4608a5afb3",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/924ca54a3f43",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Greens eye Victorian opposition role",
+     "text": "Van Hollen challenges Schumer",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Steam cancels February Next Fest",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e86fab79578f",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Jensen Huang heads to Capitol Hill",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "This year's personal accomplishments",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Israeli attacks continue in Gaza",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e2a69c6a8630",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Bird photography",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
      "likes": 0,
      "image": ""
     },
@@ -248,6 +208,30 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "World AIDS Day",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/da4608a5afb3",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Jensen Huang heads to Capitol Hill",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Boreen daily trivia scores",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6d6ef12d751f",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Canada detects AI-enabled cyber intrusion",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/06fa988e8657",
@@ -256,9 +240,33 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Manchester City writes to Pro Ref",
+     "text": "This year's personal accomplishments",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6e818e7ebeb8",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Flash flood risk for Southern California",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Zelda: Ocarina of Time remake",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/62d26dc0b57e",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Musk's USAID cuts and child deaths",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/68567f362007",
      "likes": 0,
      "image": ""
     },
@@ -271,57 +279,57 @@
      "image": ""
     },
     {
-     "kind": "Bluesky trend",
-     "text": "Spain votes in general election",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/924ca54a3f43",
-     "likes": 0,
+     "kind": "Lemmy post",
+     "text": "Happy holidays \ud83c\udf84",
+     "author": "Comic Strips",
+     "url": "https://reddthat.com/post/77528972",
+     "likes": 16,
+     "image": "https://lemmy.world/pictrs/image/b6b0e197-fb6a-4d23-a5a8-5b7e37762ea7.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Rule",
+     "author": "196",
+     "url": "https://lemmy.today/post/64154971",
+     "likes": 19,
+     "image": "https://lemmy.world/pictrs/image/d7394e31-873b-47fe-9e59-e27c7c968c6c.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "An update on itch.io mega-posts",
+     "author": "Free Video Game Giveaways",
+     "url": "https://feddit.uk/post/59189288",
+     "likes": 11,
      "image": ""
     },
     {
      "kind": "Lemmy post",
-     "text": "OH, RICHARD!",
-     "author": "Fuck AI",
-     "url": "https://feddit.nl/post/66883448",
-     "likes": 40,
-     "image": "https://lemmy.world/pictrs/image/2e50a831-04b1-475f-82af-a976d05a8a72.png"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Vorbild Schweiz - B\u00f6llerverbot auch in Deutschland?",
-     "author": "DACH - Deutschsprachige Community f\u00fcr Deutschland, \u00d6sterreich, Schweiz",
-     "url": "https://feddit.org/post/38703173",
-     "likes": 10,
-     "image": "https://lemmy.world/pictrs/image/850fca12-aee0-4b31-b2bc-486755c62e2f.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Hi! My name is Brooke Autumn Fields, and ive been here one year!",
-     "author": "Trans Joy",
-     "url": "https://lemmy.blahaj.zone/post/51159676",
-     "likes": 8,
-     "image": "https://lemmy.world/pictrs/image/51da04a4-8f98-4eef-be83-178fb341156d.webp"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "\"Chinese investments carry the risk of debt, environmental damage, political influence\": Bulgarian lawmaker warns of Beijing as partner, citing examples from Montenegro, Hungary, Serbia",
-     "author": "Europe",
-     "url": "https://scribe.disroot.org/post/12771259",
-     "likes": 13,
-     "image": "https://cdn4.focus.bg/fakti/photos/fb/2f0/bojanov-kitaiskite-investicii-nosat-risk-ot-dalgove-i-vlianie-1.webp"
+     "text": "Schumer and Van Hollen are facing off in a vote to become Senate Democratic leader",
+     "author": "politics ",
+     "url": "https://lemmy.world/post/55071293",
+     "likes": 16,
+     "image": "https://lemmy.world/pictrs/image/3a1e2433-4fa2-4149-a4be-1b5d61d8377a.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-01T11:22:28.722552+00:00",
+   "fetched_at": "2026-12-01T11:52:37.210696+00:00",
    "stale": false,
    "items": [
     {
-     "text": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
+     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
      "source": "Programming joke"
     },
     {
-     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
+     "text": "Debugging: Removing the needles from the haystack.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
      "source": "Programming joke"
     },
     {
@@ -329,27 +337,19 @@
      "source": "Programming joke"
     },
     {
-     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
+     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
      "source": "Programming joke"
     },
     {
-     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
-     "source": "Programming joke"
+     "text": "Shout out to my grandma, that's the only way she can hear.",
+     "source": "Dad joke"
     },
     {
-     "text": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "\"Hey, dad, did you get a haircut?\" \"No, I got them all cut.\"",
+     "text": "I knew I shouldn't steal a mixer from work, but it was a whisk I was willing to take.",
      "source": "Dad joke"
     },
     {
      "text": "Atheism is a non-prophet organisation.",
-     "source": "Dad joke"
-    },
-    {
-     "text": "I\u2019ll tell you something about German sausages, they\u2019re the wurst",
      "source": "Dad joke"
     }
    ]
