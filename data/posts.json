@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T09:21:46.501138+00:00",
+ "generated_at": "2026-12-01T09:51:52.321021+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,63 +89,56 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-01T09:21:41.967380+00:00",
+   "fetched_at": "2026-12-01T09:51:48.783736+00:00",
    "stale": false,
    "items": [
     {
-     "title": "everySoftwareProjectEver",
-     "image": "https://i.redd.it/3r4d7hx80r4i1.png",
-     "url": "https://redd.it/1y97lqv",
-     "ups": 95,
+     "title": "nonAIMeme",
+     "image": "https://i.redd.it/y1m4ytaqyx3i1.png",
+     "url": "https://redd.it/1y5ywa5",
+     "ups": 2398,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "aiProductivity",
+     "image": "https://i.redd.it/zclx20rsh34i1.png",
+     "url": "https://redd.it/1y6lqcs",
+     "ups": 0,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
+     "image": "https://i.redd.it/oc8vke7eel3i1.png",
+     "url": "https://redd.it/1y4ipsn",
+     "ups": 2943,
      "sub": "r/ProgrammerHumor"
     },
     {
      "title": "iWantMyBrowserToBeAMemoryHog",
      "image": "https://i.redd.it/kc0caqlcym3i1.png",
      "url": "https://redd.it/1y4qogs",
-     "ups": 698,
+     "ups": 701,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "gottaKeepThemComing",
-     "image": "https://i.redd.it/avumsv6c9r4i1.gif",
-     "url": "https://redd.it/1y98nnt",
-     "ups": 79,
+     "title": "toShellOrNotToShell",
+     "image": "https://i.redd.it/b9vil1p6t44i1.png",
+     "url": "https://redd.it/1y6q0yt",
+     "ups": 1539,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "riemannHypothesisSolved",
-     "image": "https://i.redd.it/7313n4ui5y2i1.png",
-     "url": "https://redd.it/1y1udm4",
-     "ups": 3704,
+     "title": "wakeupBeatsYouToSleep",
+     "image": "https://i.redd.it/rc1eh00g3w4i1.gif",
+     "url": "https://redd.it/1y9vq6e",
+     "ups": 19,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "fuckItWeBall",
-     "image": "https://i.redd.it/olciohqbhf3i1.png",
-     "url": "https://redd.it/1y3ug0u",
-     "ups": 206,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "semiJoinHasCommitmentIssues",
-     "image": "https://i.redd.it/im1qh0ihzx3i1.png",
-     "url": "https://redd.it/1y5yyvz",
-     "ups": 0,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "I don't even know who you are",
-     "image": "https://i.redd.it/azcckd98hr4i1.png",
-     "url": "https://redd.it/1y99plh",
-     "ups": 36,
-     "sub": "r/memes"
-    },
-    {
-     "title": "It's all just boiling water",
-     "image": "https://i.redd.it/oa2djqod5s4i1.png",
-     "url": "https://redd.it/1y9d5r3",
-     "ups": 4226,
+     "title": "We don't talk about it",
+     "image": "https://i.redd.it/jqyqsecjas4i1.png",
+     "url": "https://redd.it/1y9dy3y",
+     "ups": 20,
      "sub": "r/memes"
     },
     {
@@ -156,32 +149,47 @@
      "sub": "r/memes"
     },
     {
-     "title": "The position is highly preferable for guys",
-     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
-     "url": "https://redd.it/1y97kco",
-     "ups": 4574,
+     "title": "I lost count how many times I heard that.",
+     "image": "https://i.redd.it/xxaz9yavks4i1.png",
+     "url": "https://redd.it/1y9fibw",
+     "ups": 23,
      "sub": "r/memes"
     },
     {
-     "title": "Hell nah, I ain't doing this shit",
-     "image": "https://i.redd.it/a9c478drqq4i1.png",
-     "url": "https://redd.it/1y96l58",
-     "ups": 91,
+     "title": "Proof that good engineering &amp; good maintenance go a long way.",
+     "image": "https://i.redd.it/3ykinhrfgw4i1.png",
+     "url": "https://redd.it/1y9wz59",
+     "ups": 50,
      "sub": "r/memes"
     },
     {
-     "title": "Ok one more gone",
-     "image": "https://i.redd.it/eahis1mfnt4i1.gif",
-     "url": "https://redd.it/1y9l5kt",
-     "ups": 51,
+     "title": "he was only 22",
+     "image": "https://i.redd.it/fsqv2wb9ot4i1.png",
+     "url": "https://redd.it/1y9l9qc",
+     "ups": 35,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Now, it is brutal.",
+     "image": "https://i.redd.it/msntpo4g2m4i1.gif",
+     "url": "https://redd.it/1y8ok6o",
+     "ups": 18071,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-01T09:21:45.563360+00:00",
+   "fetched_at": "2026-12-01T09:51:51.369158+00:00",
    "stale": false,
    "items": [
+    {
+     "kind": "Bluesky trend",
+     "text": "Israeli attacks continue in Gaza",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e2a69c6a8630",
+     "likes": 0,
+     "image": ""
+    },
     {
      "kind": "Bluesky trend",
      "text": "Russia's war in Ukraine continues",
@@ -192,17 +200,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "This year's personal accomplishments",
+     "text": "Things missed from the 2000s",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Spain votes in general election",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/924ca54a3f43",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/16f104c3763b",
      "likes": 0,
      "image": ""
     },
@@ -216,6 +216,14 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "This year's personal accomplishments",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Channel 4 Huw Edwards documentary",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/658416053524",
@@ -224,132 +232,124 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Zelda: Ocarina of Time remake",
+     "text": "Ryan Gosling's Star Wars movie",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/62d26dc0b57e",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ed1df5db2c3a",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "GTA VI's Jason and Lucia",
+     "text": "Viral dry-canned burgers post",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/acd0c1506715",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Manchester City writes to Pro Ref",
+     "text": "Jensen Huang heads to Capitol Hill",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6e818e7ebeb8",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Nvidia adds GPU location tracking",
+     "text": "Flash flood risk for Southern California",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Bird photography",
+     "text": "Greens eye Victorian opposition role",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Van Hollen challenges Schumer",
+     "text": "Spain votes in general election",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/924ca54a3f43",
      "likes": 0,
      "image": ""
     },
     {
-     "kind": "Bluesky trend",
-     "text": "Israeli attacks continue in Gaza",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e2a69c6a8630",
-     "likes": 0,
-     "image": ""
+     "kind": "Lemmy post",
+     "text": "Careful now",
+     "author": "TenForward: Where Every Vulcan Knows Your Name",
+     "url": "https://lemmy.world/post/55068855",
+     "likes": 16,
+     "image": "https://lemmy.world/pictrs/image/bb53c282-a2ad-4dc7-8feb-3bd31b000347.jpeg"
     },
     {
      "kind": "Lemmy post",
      "text": "she's never had to get a code from her authenticator app",
      "author": "memes",
      "url": "https://lemmy.blahaj.zone/post/51157441",
-     "likes": 15,
+     "likes": 39,
      "image": "https://lemmy.world/pictrs/image/2926b43f-5621-4f80-a8a4-e127e174656f.webp"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Ricing Your Linux",
+     "author": "Memes",
+     "url": "https://piefed.social/c/memes@sopuli.xyz/p/2663606/ricing-your-linux",
+     "likes": 18,
+     "image": "https://lemmy.world/pictrs/image/56f6ddfe-ad93-44cc-ab20-dce85e7c7cc3.png"
     },
     {
      "kind": "Lemmy post",
      "text": "Guidance",
      "author": "Microblog Memes",
      "url": "https://lemmy.today/post/64151071",
-     "likes": 16,
+     "likes": 28,
      "image": "https://lemmy.world/pictrs/image/5015da43-9143-40fd-9352-c9824dbc4d1f.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Rule truth",
-     "author": "196",
-     "url": "https://lemmy.ml/post/55962807",
-     "likes": 43,
-     "image": "https://lemmy.world/pictrs/image/5eecec31-3719-4918-baf8-522fd1588a8a.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "My enemies beware",
-     "author": "Lemmy Shitpost",
-     "url": "https://lemmy.world/post/55066314",
-     "likes": 107,
-     "image": "https://lemmy.world/pictrs/image/62938054-c337-4399-86ad-3e65e41a93e5.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-01T09:21:46.147176+00:00",
+   "fetched_at": "2026-12-01T09:51:51.939273+00:00",
    "stale": false,
    "items": [
+    {
+     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Knock knock.\nWho's there?\nRecursion.\nRecursion who?\nKnock knock.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+     "source": "Programming joke"
+    },
     {
      "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
      "source": "Programming joke"
     },
     {
-     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Eight bytes walk into a bar.\nThe bartender asks, \"Can I get you anything?\"\n\"Yeah,\" reply the bytes.\n\"Make us a double.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "What kind of dinosaur loves to sleep? A stega-snore-us.",
+     "text": "Sometimes I tuck my knees into my chest and lean forward.  That\u2019s just how I roll.",
      "source": "Dad joke"
     },
     {
-     "text": "Past, present, and future walked into a bar.... It was tense.",
+     "text": "Today a man knocked on my door and asked for a small donation towards the local swimming pool. I gave him a glass of water.",
      "source": "Dad joke"
     },
     {
-     "text": "Nurse: Doctor, there's a patient that says he's invisible. Doctor: Well, tell him I can't see him right now!",
+     "text": "How many tickles does it take to tickle an octopus? Ten-tickles!",
      "source": "Dad joke"
     }
    ]
