@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:19:49.964999+00:00",
+ "generated_at": "2026-12-01T00:49:56.580103+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,9 +89,44 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-01T00:19:45.685334+00:00",
+   "fetched_at": "2026-12-01T00:49:52.157625+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "riemannHypothesisSolved",
+     "image": "https://i.redd.it/7313n4ui5y2i1.png",
+     "url": "https://redd.it/1y1udm4",
+     "ups": 3708,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "yetAnotherJsonCommentsJoke",
+     "image": "https://i.redd.it/ipspl4jtve3i1.png",
+     "url": "https://redd.it/1y3r8ws",
+     "ups": 490,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "getsBetterEveryHourIRefresh",
+     "image": "https://i.redd.it/sj3zl7x8wq3i1.png",
+     "url": "https://redd.it/1y557cw",
+     "ups": 8904,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "versionControl",
+     "image": "https://i.redd.it/8oyh0yrg144i1.png",
+     "url": "https://redd.it/1y6nka4",
+     "ups": 1607,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "toShellOrNotToShell",
+     "image": "https://i.redd.it/b9vil1p6t44i1.png",
+     "url": "https://redd.it/1y6q0yt",
+     "ups": 1520,
+     "sub": "r/ProgrammerHumor"
+    },
     {
      "title": "jobMarketRightNow",
      "image": "https://i.redd.it/xgtpa27mkz2i1.png",
@@ -100,59 +135,17 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "diffVsCodeReviewNowadaysDotMD",
-     "image": "https://i.redd.it/ts8yatkr6r3i1.png",
-     "url": "https://redd.it/1y56a13",
-     "ups": 268,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "dutchAiTranslatedJustFinishedAsHeJustCame",
-     "image": "https://i.redd.it/mihtmnz2fs2i1.png",
-     "url": "https://redd.it/1y16m3c",
-     "ups": 23,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "thesePeopleAnnoyMe",
-     "image": "https://i.redd.it/6obc3sa54l3i1.png",
-     "url": "https://redd.it/1y4h7t0",
-     "ups": 0,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "ninetyNineBottlesofBugs",
-     "image": "https://i.redd.it/dtrsows5ek2i1.png",
-     "url": "https://redd.it/1y08eoq",
-     "ups": 630,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "semiJoinHasCommitmentIssues",
-     "image": "https://i.redd.it/im1qh0ihzx3i1.png",
-     "url": "https://redd.it/1y5yyvz",
-     "ups": 0,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "and feel free to throw in some groceries in my stockings!",
-     "image": "https://i.redd.it/w1gy175p3p4i1.png",
-     "url": "https://redd.it/1y917gi",
-     "ups": 3774,
+     "title": "Frollo is a very relatable villain; uncomfortably, yes, but relatable.",
+     "image": "https://i.redd.it/x6oimcqpzk4i1.png",
+     "url": "https://redd.it/1y8jkk4",
+     "ups": 672,
      "sub": "r/memes"
     },
     {
-     "title": "A Muppet Family Christmas' Bad Ending",
-     "image": "https://i.redd.it/90p27sq0el4i1.png",
-     "url": "https://redd.it/1y8l7uq",
-     "ups": 163,
-     "sub": "r/memes"
-    },
-    {
-     "title": "I don't even know who you are",
-     "image": "https://i.redd.it/azcckd98hr4i1.png",
-     "url": "https://redd.it/1y99plh",
-     "ups": 28,
+     "title": "Suddenly everything tastes better..",
+     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
+     "url": "https://redd.it/1y98dqb",
+     "ups": 4062,
      "sub": "r/memes"
     },
     {
@@ -163,38 +156,37 @@
      "sub": "r/memes"
     },
     {
-     "title": "Now, it is brutal.",
-     "image": "https://i.redd.it/msntpo4g2m4i1.gif",
-     "url": "https://redd.it/1y8ok6o",
-     "ups": 16875,
+     "title": "and feel free to throw in some groceries in my stockings!",
+     "image": "https://i.redd.it/w1gy175p3p4i1.png",
+     "url": "https://redd.it/1y917gi",
+     "ups": 3774,
      "sub": "r/memes"
     },
     {
-     "title": "You either die a Chrome user or live long enough to install Firefox",
-     "image": "https://i.redd.it/yqoq0p9m7f4i1.png",
-     "url": "https://redd.it/1y7wygs",
-     "ups": 18043,
+     "title": "Hell nah, I ain't doing this shit",
+     "image": "https://i.redd.it/a9c478drqq4i1.png",
+     "url": "https://redd.it/1y96l58",
+     "ups": 67,
+     "sub": "r/memes"
+    },
+    {
+     "title": "This happened to me today, dafuq is wrong with me?",
+     "image": "https://i.redd.it/xg9y0q7fvq4i1.gif",
+     "url": "https://redd.it/1y972ly",
+     "ups": 175,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-01T00:19:48.621457+00:00",
+   "fetched_at": "2026-12-01T00:49:55.199062+00:00",
    "stale": false,
    "items": [
     {
      "kind": "Bluesky trend",
-     "text": "Alleged abuse in ICE detention",
+     "text": "Flash flood risk for Southern California",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/57488c531adf",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Trump's agenda after midterm elections",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b032580ca23d",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
      "likes": 0,
      "image": ""
     },
@@ -208,25 +200,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Viral dry-canned burgers post",
+     "text": "Melania Trump unveils White House Christmas decor",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/acd0c1506715",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Things missed from the 2000s",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/16f104c3763b",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Steam cancels February Next Fest",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e86fab79578f",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/067678d9b69d",
      "likes": 0,
      "image": ""
     },
@@ -240,6 +216,22 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "Things missed from the 2000s",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/16f104c3763b",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Greens eye Victorian opposition role",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Jensen Huang heads to Capitol Hill",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
@@ -248,9 +240,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Earthquake off Manhattan Beach",
+     "text": "Knicks skip White House visit",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/20c54bb24e96",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Steam cancels February Next Fest",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e86fab79578f",
      "likes": 0,
      "image": ""
     },
@@ -272,9 +272,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Melania Trump unveils White House Christmas decor",
+     "text": "Trump nominates Louie Gohmert",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/067678d9b69d",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/984702addb0b",
      "likes": 0,
      "image": ""
     },
@@ -283,7 +283,7 @@
      "text": "A cyclist takes an unconventional approach to dealing with a vehicle that's parked in a bus lane",
      "author": "Fuck Cars",
      "url": "https://lemmy.zip/post/75958899",
-     "likes": 36,
+     "likes": 68,
      "image": ""
     },
     {
@@ -291,7 +291,7 @@
      "text": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
      "author": "Games",
      "url": "https://sh.itjust.works/post/70738862",
-     "likes": 33,
+     "likes": 65,
      "image": "https://lemmy.world/pictrs/image/1fef872e-a936-41aa-8156-bf149b005e60.png"
     },
     {
@@ -299,7 +299,7 @@
      "text": "Anon Sees Them",
      "author": "Greentext",
      "url": "https://lemmy.world/post/55055333",
-     "likes": 115,
+     "likes": 152,
      "image": "https://lemmy.world/pictrs/image/0dd9f4a0-7051-4a64-9873-3105eb845c16.jpeg"
     },
     {
@@ -307,17 +307,21 @@
      "text": "The Good Place rules",
      "author": "196",
      "url": "https://lemmy.dbzer0.com/post/79185320",
-     "likes": 69,
+     "likes": 94,
      "image": "https://lemmy.world/pictrs/image/c6f2a95c-6bca-4058-8bac-7d4b7bcc6c46.webp"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-01T00:19:49.179884+00:00",
+   "fetched_at": "2026-12-01T00:49:55.822191+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
+     "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "ASCII silly question, get a silly ANSI.",
      "source": "Programming joke"
     },
     {
@@ -325,7 +329,7 @@
      "source": "Programming joke"
     },
     {
-     "text": "Have a great weekend!\nI hope your code behaves the same on Monday as it did on Friday.",
+     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
      "source": "Programming joke"
     },
     {
@@ -333,23 +337,19 @@
      "source": "Programming joke"
     },
     {
-     "text": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+     "text": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
      "source": "Programming joke"
     },
     {
-     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Frankenstein enters a bodybuilding competition and finds he has seriously misunderstood the objective.",
+     "text": "What type of music do balloons hate? Pop music!",
      "source": "Dad joke"
     },
     {
-     "text": "What is red and smells like blue paint?\r\nRed paint!",
+     "text": "Why was Pavlov's beard so soft?  Because he conditioned it.",
      "source": "Dad joke"
     },
     {
-     "text": "A man got hit in the head with a can of Coke, but he was alright because it was a soft drink.",
+     "text": "Did you hear about the submarine industry? It really took a dive...",
      "source": "Dad joke"
     }
    ]
