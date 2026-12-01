@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T21:25:53.282782+00:00",
+ "generated_at": "2026-12-01T21:56:00.200033+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,77 +89,56 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-01T21:25:49.355803+00:00",
+   "fetched_at": "2026-12-01T21:55:56.465035+00:00",
    "stale": false,
    "items": [
     {
-     "title": "oOfOnePrimeChecker",
-     "image": "https://i.redd.it/dw8z1onwt73i1.png",
-     "url": "https://redd.it/1y2xogr",
-     "ups": 6371,
+     "title": "polyglotProgrammers",
+     "image": "https://i.redd.it/l0d4dxnjf05i1.gif",
+     "url": "https://redd.it/1yaem7l",
+     "ups": 184,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "cantDeployDueToUbuntuMirrorOutageButAtLeastGithubIsUp",
+     "image": "https://i.redd.it/xkf8oalwsy4i1.png",
+     "url": "https://redd.it/1ya5w39",
+     "ups": 378,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "nothingIsMorePermanentThanATemporaryFix",
+     "image": "https://i.redd.it/unfdlds1sr3i1.png",
+     "url": "https://redd.it/1y58vju",
+     "ups": 1884,
      "sub": "r/ProgrammerHumor"
     },
     {
      "title": "notASingleCommentInSight",
      "image": "https://i.redd.it/eonkabnxch3i1.png",
      "url": "https://redd.it/1y42vx2",
-     "ups": 390,
+     "ups": 392,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "commentsInJson",
-     "image": "https://i.redd.it/qpbfr7yx6x2i1.png",
-     "url": "https://redd.it/1y1rd5z",
-     "ups": 5990,
+     "title": "gottaKeepThemComing",
+     "image": "https://i.redd.it/avumsv6c9r4i1.gif",
+     "url": "https://redd.it/1y98nnt",
+     "ups": 151,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "wakeupBeatsYouToSleep",
-     "image": "https://i.redd.it/rc1eh00g3w4i1.gif",
-     "url": "https://redd.it/1y9vq6e",
-     "ups": 46,
+     "title": "rewriteItInRustTitanicEdition",
+     "image": "https://i.redd.it/rhdgtrw8574i1.png",
+     "url": "https://redd.it/1y70278",
+     "ups": 2104,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "heDiscoveredCoding",
-     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
-     "url": "https://redd.it/1y7dg1q",
-     "ups": 18238,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "learnedTheHardWay",
-     "image": "https://i.redd.it/u5lcmze1m94i1.png",
-     "url": "https://redd.it/1y7aw01",
-     "ups": 332,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "Proof that good engineering &amp; good maintenance go a long way.",
-     "image": "https://i.redd.it/3ykinhrfgw4i1.png",
-     "url": "https://redd.it/1y9wz59",
-     "ups": 254,
-     "sub": "r/memes"
-    },
-    {
-     "title": "guys i solved it",
-     "image": "https://i.redd.it/1mlqj67drz4i1.gif",
-     "url": "https://redd.it/1yab1qe",
-     "ups": 5,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Honkin Bazongas",
-     "image": "https://i.redd.it/whusxpziuy4i1.png",
-     "url": "https://redd.it/1ya64iz",
-     "ups": 3330,
-     "sub": "r/memes"
-    },
-    {
-     "title": "This happened to me today, dafuq is wrong with me?",
-     "image": "https://i.redd.it/xg9y0q7fvq4i1.gif",
-     "url": "https://redd.it/1y972ly",
-     "ups": 229,
+     "title": "I just want to have fun :(",
+     "image": "https://i.redd.it/qflq3fmh9y4i1.png",
+     "url": "https://redd.it/1ya3ac4",
+     "ups": 283,
      "sub": "r/memes"
     },
     {
@@ -170,16 +149,37 @@
      "sub": "r/memes"
     },
     {
-     "title": "It's all just boiling water",
-     "image": "https://i.redd.it/oa2djqod5s4i1.png",
-     "url": "https://redd.it/1y9d5r3",
-     "ups": 5051,
+     "title": "Now, it is brutal.",
+     "image": "https://i.redd.it/msntpo4g2m4i1.gif",
+     "url": "https://redd.it/1y8ok6o",
+     "ups": 18812,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Reminder about your daily quest",
+     "image": "https://i.redd.it/ej2k9cf9vr4i1.png",
+     "url": "https://redd.it/1y9bnlc",
+     "ups": 305,
+     "sub": "r/memes"
+    },
+    {
+     "title": "guys i solved it",
+     "image": "https://i.redd.it/1mlqj67drz4i1.gif",
+     "url": "https://redd.it/1yab1qe",
+     "ups": 5,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Hell nah, I ain't doing this shit",
+     "image": "https://i.redd.it/a9c478drqq4i1.png",
+     "url": "https://redd.it/1y96l58",
+     "ups": 114,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-01T21:25:51.757061+00:00",
+   "fetched_at": "2026-12-01T21:55:58.691065+00:00",
    "stale": false,
    "items": [
     {
@@ -192,9 +192,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Arson at West Bank churches",
+     "text": "ICE plans social media monitoring",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e2a69c6a8630",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4478c87e2fc",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Michael Caine dies",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/758b71fa0a7c",
      "likes": 0,
      "image": ""
     },
@@ -208,9 +216,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Mamdani unveils NYC Streets Plan",
+     "text": "First day of December",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/728f3dd29c05",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Michael Caine dies",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7756a124ecb7",
      "likes": 0,
      "image": ""
     },
@@ -224,25 +240,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Alice Huang-linked Nvidia chips",
+     "text": "This year's personal accomplishments",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Anthropic details AI cryptography attack",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Channel 4 Huw Edwards documentary",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/658416053524",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5",
      "likes": 0,
      "image": ""
     },
@@ -264,9 +264,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Michael Caine dies",
+     "text": "JD Vance's Birmingham speech",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/758b71fa0a7c",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/613348d80c57",
      "likes": 0,
      "image": ""
     },
@@ -280,48 +280,48 @@
     },
     {
      "kind": "Lemmy post",
+     "text": "When they zig you zag x25",
+     "author": "Lemmy Shitpost",
+     "url": "https://lemmy.world/post/55092773",
+     "likes": 45,
+     "image": "https://lemmy.world/pictrs/image/59de2dda-6aba-4e62-9519-1cb4032341a4.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "It's that time of the year",
+     "author": "memes",
+     "url": "https://lemmy.dbzer0.com/post/79227150",
+     "likes": 46,
+     "image": "https://lemmy.world/pictrs/image/d046ce3a-68a6-4019-998c-6f80d8186c9a.webp"
+    },
+    {
+     "kind": "Lemmy post",
      "text": "Thanks for nearly 13.5 great years together, Whisky.",
      "author": "cats",
      "url": "https://lemmy.world/post/55091513",
-     "likes": 52,
+     "likes": 87,
      "image": "https://lemmy.world/pictrs/image/d26c7156-0c73-4e22-9e06-9def812430ed.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "That rating is tough but fair.",
-     "author": "Dogs",
-     "url": "https://lemmy.dbzer0.com/post/79226229",
-     "likes": 23,
-     "image": "https://lemmy.world/pictrs/image/3f3e5d65-ad45-479a-9b95-c1f44c0570a5.webp"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "artist rule",
-     "author": "196",
-     "url": "https://pawb.social/post/53557167",
-     "likes": 104,
-     "image": "https://lemmy.world/pictrs/image/33048af5-1d12-45bb-b8e2-6c42d8ce8ea1.png"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "53 years together",
-     "author": "memes",
-     "url": "https://lemmy.world/post/55090202",
-     "likes": 115,
-     "image": "https://lemmy.world/pictrs/image/37e77d83-fbc6-47bc-81c7-82b7f32d2e1b.jpeg"
+     "text": "For me, that's about an hour in browsing online",
+     "author": "People Twitter",
+     "url": "https://sh.itjust.works/post/70783396",
+     "likes": 43,
+     "image": "https://lemmy.world/pictrs/image/4be429ae-e2bb-42b5-a3fa-e5e649ddad29.png"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-01T21:25:52.527173+00:00",
+   "fetched_at": "2026-12-01T21:55:59.424930+00:00",
    "stale": false,
    "items": [
     {
-     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
+     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
      "source": "Programming joke"
     },
     {
-     "text": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
+     "text": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
      "source": "Programming joke"
     },
     {
@@ -329,27 +329,27 @@
      "source": "Programming joke"
     },
     {
-     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
-     "source": "Programming joke"
-    },
-    {
      "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
      "source": "Programming joke"
     },
     {
-     "text": "Why do nurses carry around red crayons? Sometimes they need to draw blood.",
+     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "I'd tell you a joke about NAT but I would have to translate.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Why are snake races so exciting? They're always neck and neck.",
      "source": "Dad joke"
     },
     {
-     "text": "Why did the banana go to the doctor? He was not \"peeling\" well.",
+     "text": "Got a new suit recently made entirely of living plants. I wasn\u2019t sure at first, but it\u2019s grown on me",
      "source": "Dad joke"
     },
     {
-     "text": "The rotation of earth really makes my day.",
+     "text": "A Skeleton walked into a bar he said I need a beer and a mop",
      "source": "Dad joke"
     }
    ]
