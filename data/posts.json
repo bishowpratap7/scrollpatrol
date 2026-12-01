@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:24:14.151260+00:00",
+ "generated_at": "2026-12-01T15:54:21.586021+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,160 +89,104 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-01T15:24:11.156286+00:00",
+   "fetched_at": "2026-12-01T15:54:17.165490+00:00",
    "stale": false,
    "items": [
     {
-     "title": "pythonSlow",
-     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
-     "url": "https://redd.it/1y2krvn",
-     "ups": 12100,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "whenTheBottomSheetAndTheBugReportBothNeedToExpand",
-     "image": "https://i.redd.it/m4xn2pgrm34i1.png",
-     "url": "https://redd.it/1y6m8ms",
-     "ups": 8,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "semiJoinHasCommitmentIssues",
-     "image": "https://i.redd.it/im1qh0ihzx3i1.png",
-     "url": "https://redd.it/1y5yyvz",
-     "ups": 0,
+     "title": "weAllHaveThisAbility",
+     "image": "https://i.redd.it/0t8l11pa053i1.png",
+     "url": "https://redd.it/1y2lttc",
+     "ups": 302,
      "sub": "r/ProgrammerHumor"
     },
     {
      "title": "doesPEqualNp",
      "image": "https://i.redd.it/2ypi9rxyw74i1.png",
      "url": "https://redd.it/1y73qx9",
-     "ups": 1272,
+     "ups": 1276,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "versionControl",
-     "image": "https://i.redd.it/8oyh0yrg144i1.png",
-     "url": "https://redd.it/1y6nka4",
-     "ups": 1640,
+     "title": "everySoftwareProjectEver",
+     "image": "https://i.redd.it/3r4d7hx80r4i1.png",
+     "url": "https://redd.it/1y97lqv",
+     "ups": 105,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "itIsWithGreatPleasureToAnnounceMyFirstCommit",
-     "image": "https://i.redd.it/pxb629pb9o2i1.gif",
-     "url": "https://redd.it/1y0qxvd",
-     "ups": 520,
+     "title": "yetAnotherJsonCommentsJoke",
+     "image": "https://i.redd.it/ipspl4jtve3i1.png",
+     "url": "https://redd.it/1y3r8ws",
+     "ups": 485,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "We don't talk about it",
-     "image": "https://i.redd.it/jqyqsecjas4i1.png",
-     "url": "https://redd.it/1y9dy3y",
-     "ups": 25,
+     "title": "gottaKeepThemComing",
+     "image": "https://i.redd.it/avumsv6c9r4i1.gif",
+     "url": "https://redd.it/1y98nnt",
+     "ups": 130,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "interestingTimes",
+     "image": "https://i.redd.it/6s2ekr7mut2i1.png",
+     "url": "https://redd.it/1y1dz0b",
+     "ups": 3847,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "Now, it is brutal.",
+     "image": "https://i.redd.it/msntpo4g2m4i1.gif",
+     "url": "https://redd.it/1y8ok6o",
+     "ups": 18519,
      "sub": "r/memes"
     },
     {
-     "title": "Proof that good engineering &amp; good maintenance go a long way.",
-     "image": "https://i.redd.it/3ykinhrfgw4i1.png",
-     "url": "https://redd.it/1y9wz59",
-     "ups": 174,
+     "title": "the real monsters of the outback",
+     "image": "https://i.redd.it/5t1ggsz2nu4i1.gif",
+     "url": "https://redd.it/1y9pths",
+     "ups": 56,
      "sub": "r/memes"
     },
     {
-     "title": "It's all just boiling water",
-     "image": "https://i.redd.it/oa2djqod5s4i1.png",
-     "url": "https://redd.it/1y9d5r3",
-     "ups": 4730,
+     "title": "Reminder about your daily quest",
+     "image": "https://i.redd.it/ej2k9cf9vr4i1.png",
+     "url": "https://redd.it/1y9bnlc",
+     "ups": 294,
      "sub": "r/memes"
     },
     {
-     "title": "thats heavy stuff man",
-     "image": "https://i.redd.it/ku04ss3u3y4i1.png",
-     "url": "https://redd.it/1ya2l9q",
-     "ups": 0,
+     "title": "Survived another \"end of the world\"",
+     "image": "https://i.redd.it/wmh443lpey4i1.png",
+     "url": "https://redd.it/1ya3x52",
+     "ups": 13,
      "sub": "r/memes"
     },
     {
-     "title": "he was only 22",
-     "image": "https://i.redd.it/fsqv2wb9ot4i1.png",
-     "url": "https://redd.it/1y9l9qc",
-     "ups": 38,
+     "title": "Hell nah, I ain't doing this shit",
+     "image": "https://i.redd.it/a9c478drqq4i1.png",
+     "url": "https://redd.it/1y96l58",
+     "ups": 114,
      "sub": "r/memes"
     },
     {
-     "title": "The position is highly preferable for guys",
-     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
-     "url": "https://redd.it/1y97kco",
-     "ups": 5098,
+     "title": "Yes, my selfish plan worked",
+     "image": "https://i.redd.it/uzw0to522l4i1.gif",
+     "url": "https://redd.it/1y8jk4u",
+     "ups": 6381,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-01T15:24:12.985567+00:00",
+   "fetched_at": "2026-12-01T15:54:20.338178+00:00",
    "stale": false,
    "items": [
     {
      "kind": "Bluesky trend",
-     "text": "Eisenkot rejects Netanyahu unity deal",
+     "text": "Johnson calls Jensen Huang too busy",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8afc6d1e25ea",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Flash flood risk for Southern California",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Favorite YouTube wormholes",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c2b0e1d260ae",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "UN cites possible Israeli war crimes in Lebanon",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6df8674705f3",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "World AIDS Day",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/da4608a5afb3",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "WWE Raw skips Bronson Reed tribute",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/bf77e5900983",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "New Kirby game uses key card",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d414efb58246",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Cryptographers probe AI encryption rumor",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d9e9cbb826f3",
      "likes": 0,
      "image": ""
     },
@@ -256,50 +200,106 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "This year's personal accomplishments",
+     "text": "Eisenkot rejects Netanyahu unity deal",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8afc6d1e25ea",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "US population poised to shrink",
+     "text": "Favorite YouTube wormholes",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/16779a66f17d",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c2b0e1d260ae",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Van Hollen challenges Schumer",
+     "text": "New Kirby game uses key card",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d414efb58246",
      "likes": 0,
      "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Flash flood risk for Southern California",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Steam cancels February Next Fest",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e86fab79578f",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Bird photography",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "World AIDS Day",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/da4608a5afb3",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Nintendo announces Kirby Joy-Con 2",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ffee715a057f",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "UN cites possible Israeli war crimes in Lebanon",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6df8674705f3",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Alleged abuse in ICE detention",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/57488c531adf",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "H&M Shopper Peels Off Price Sticker on a Discounted Dress and Discovers It Originally Cost Less",
+     "author": "Not The Onion",
+     "url": "https://reddthat.com/post/77538086",
+     "likes": 39,
+     "image": "https://lemmy.world/pictrs/image/4deb044a-71d1-4189-831b-19bbacf5b68d.png"
     },
     {
      "kind": "Lemmy post",
      "text": "guess I don't have a desk drawer to use anymore",
      "author": "cats",
      "url": "https://lemmy.world/post/55078296",
-     "likes": 24,
+     "likes": 80,
      "image": "https://lemmy.world/pictrs/image/cb728aa6-5f9d-41dc-ab98-7ee389ec3ded.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "\"It's not just love - it's a commitment.\"",
-     "author": "People Twitter",
-     "url": "https://lemmy.world/post/55077881",
-     "likes": 40,
-     "image": "https://lemmy.world/pictrs/image/28b250fe-defe-4020-9331-b34997112d9c.jpeg"
     },
     {
      "kind": "Lemmy post",
      "text": "It's NOT",
      "author": "Lemmy Shitpost",
      "url": "https://lemmy.zip/post/75990414",
-     "likes": 35,
+     "likes": 84,
      "image": "https://lemmy.zip/pictrs/image/a480f97d-cf49-47a5-aa49-1cfc7a6cd307.avif"
     },
     {
@@ -307,29 +307,21 @@
      "text": "How much do you get into the holiday spirit each year?",
      "author": "memes",
      "url": "https://reddthat.com/post/77536759",
-     "likes": 23,
+     "likes": 65,
      "image": "https://lemmy.world/pictrs/image/3e1d0547-91be-46dc-a259-a6076b608456.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-01T15:24:13.486804+00:00",
+   "fetched_at": "2026-12-01T15:54:20.969766+00:00",
    "stale": false,
    "items": [
     {
-     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
+     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
      "source": "Programming joke"
     },
     {
-     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
+     "text": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
      "source": "Programming joke"
     },
     {
@@ -337,19 +329,27 @@
      "source": "Programming joke"
     },
     {
-     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
+     "text": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
      "source": "Programming joke"
     },
     {
-     "text": "Did you know you should always take an extra pair of pants golfing? Just in case you get a hole in one.",
-     "source": "Dad joke"
+     "text": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
+     "source": "Programming joke"
     },
     {
-     "text": "What do you call a dad that has fallen through the ice? A Popsicle.",
-     "source": "Dad joke"
+     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
+     "source": "Programming joke"
     },
     {
      "text": "It was raining cats and dogs the other day. I almost stepped in a poodle.",
+     "source": "Dad joke"
+    },
+    {
+     "text": "Did you hear about the Mexican train killer? He had loco motives",
+     "source": "Dad joke"
+    },
+    {
+     "text": "How many seconds are in a year?\r\n12.\r\nJanuary 2nd, February 2nd, March 2nd, April 2nd.... etc",
      "source": "Dad joke"
     }
    ]
