@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T17:24:43.876629+00:00",
+ "generated_at": "2026-12-01T17:54:50.601136+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,50 +89,78 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-01T17:24:38.920731+00:00",
+   "fetched_at": "2026-12-01T17:54:46.277187+00:00",
    "stale": false,
    "items": [
     {
-     "title": "weAllHaveThisAbility",
-     "image": "https://i.redd.it/0t8l11pa053i1.png",
-     "url": "https://redd.it/1y2lttc",
-     "ups": 302,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "technicallyCorrect",
-     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
-     "url": "https://redd.it/1y5vntt",
-     "ups": 1648,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "aiProductivity",
-     "image": "https://i.redd.it/zclx20rsh34i1.png",
-     "url": "https://redd.it/1y6lqcs",
+     "title": "theOfficialWebsiteOfGTA6UsesJSONasAReferenceToOneOfItsCharactersBeingNamedJason",
+     "image": "https://i.redd.it/q5z7xpv1yr3i1.png",
+     "url": "https://redd.it/1y59oah",
      "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "whenTheBottomSheetAndTheBugReportBothNeedToExpand",
-     "image": "https://i.redd.it/m4xn2pgrm34i1.png",
-     "url": "https://redd.it/1y6m8ms",
-     "ups": 8,
+     "title": "everySoftwareProjectEver",
+     "image": "https://i.redd.it/3r4d7hx80r4i1.png",
+     "url": "https://redd.it/1y97lqv",
+     "ups": 110,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "versionControl",
-     "image": "https://i.redd.it/8oyh0yrg144i1.png",
-     "url": "https://redd.it/1y6nka4",
-     "ups": 1640,
+     "title": "oOfOnePrimeChecker",
+     "image": "https://i.redd.it/dw8z1onwt73i1.png",
+     "url": "https://redd.it/1y2xogr",
+     "ups": 6372,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
-     "image": "https://i.redd.it/oc8vke7eel3i1.png",
-     "url": "https://redd.it/1y4ipsn",
-     "ups": 2945,
+     "title": "compilersHateThisOneTrick",
+     "image": "https://i.redd.it/jmm944uup73i1.png",
+     "url": "https://redd.it/1y2x5i2",
+     "ups": 0,
      "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "getsBetterEveryHourIRefresh",
+     "image": "https://i.redd.it/sj3zl7x8wq3i1.png",
+     "url": "https://redd.it/1y557cw",
+     "ups": 8925,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "fuckItWeBall",
+     "image": "https://i.redd.it/olciohqbhf3i1.png",
+     "url": "https://redd.it/1y3ug0u",
+     "ups": 208,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "We survived NNN. Respect to all the fallen, and a massive salute to the soldiers who stayed strong",
+     "image": "https://i.redd.it/7vfa80bm4y4i1.gif",
+     "url": "https://redd.it/1ya2oe5",
+     "ups": 55,
+     "sub": "r/memes"
+    },
+    {
+     "title": "he was only 22",
+     "image": "https://i.redd.it/fsqv2wb9ot4i1.png",
+     "url": "https://redd.it/1y9l9qc",
+     "ups": 34,
+     "sub": "r/memes"
+    },
+    {
+     "title": "thats heavy stuff man",
+     "image": "https://i.redd.it/ku04ss3u3y4i1.png",
+     "url": "https://redd.it/1ya2l9q",
+     "ups": 0,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Suddenly everything tastes better..",
+     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
+     "url": "https://redd.it/1y98dqb",
+     "ups": 5872,
+     "sub": "r/memes"
     },
     {
      "title": "I don't even know who you are",
@@ -147,44 +175,24 @@
      "url": "https://redd.it/1ya3ac4",
      "ups": 183,
      "sub": "r/memes"
-    },
-    {
-     "title": "I lost count how many times I heard that.",
-     "image": "https://i.redd.it/xxaz9yavks4i1.png",
-     "url": "https://redd.it/1y9fibw",
-     "ups": 31,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Suddenly everything tastes better..",
-     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
-     "url": "https://redd.it/1y98dqb",
-     "ups": 5872,
-     "sub": "r/memes"
-    },
-    {
-     "title": "thats heavy stuff man",
-     "image": "https://i.redd.it/ku04ss3u3y4i1.png",
-     "url": "https://redd.it/1ya2l9q",
-     "ups": 0,
-     "sub": "r/memes"
-    },
-    {
-     "title": "he was only 22",
-     "image": "https://i.redd.it/fsqv2wb9ot4i1.png",
-     "url": "https://redd.it/1y9l9qc",
-     "ups": 34,
-     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-01T17:24:42.403379+00:00",
+   "fetched_at": "2026-12-01T17:54:49.242140+00:00",
    "stale": false,
    "items": [
     {
      "kind": "Bluesky trend",
-     "text": "Michael Caine dies at 93",
+     "text": "Russian strikes hit Kyiv",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Michael Caine's reported death",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7756a124ecb7",
      "likes": 0,
@@ -208,22 +216,6 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "World AIDS Day",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/da4608a5afb3",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Arson at West Bank churches",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e2a69c6a8630",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
      "text": "New Kirby game uses key card",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d414efb58246",
@@ -240,15 +232,15 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Live-action Voltron movie poster",
+     "text": "World AIDS Day",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7537dcc8be09",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/da4608a5afb3",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Flash flood risk for Southern California",
+     "text": "Powerful storm hits Los Angeles",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
      "likes": 0,
@@ -256,80 +248,80 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Haloti Ngata dies at 42",
+     "text": "Earthquake off Manhattan Beach",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c29251e1bb5b",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/009cb287d0ef",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Senate Democratic leadership vote",
+     "text": "WWE Raw skips Bronson Reed tribute",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/bf77e5900983",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump's agenda after midterm elections",
+     "text": "Arson at West Bank churches",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b032580ca23d",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e2a69c6a8630",
      "likes": 0,
      "image": ""
     },
     {
-     "kind": "Lemmy post",
-     "text": "\"The Real World\"",
-     "author": "A Boring Dystopia",
-     "url": "https://lemmy.world/post/55082379",
-     "likes": 66,
-     "image": "https://lemmy.world/pictrs/image/9226d081-8530-4953-a9a6-cd4da918cca3.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "UK minister rejects call for ban on bosses having sex with staff aged 16 and 17",
-     "author": "World News",
-     "url": "https://lemmy.world/post/55082475",
-     "likes": 34,
-     "image": "https://lemmy.world/pictrs/image/652e94ec-b565-41d6-952f-eedc04f420fe.jpeg"
+     "kind": "Bluesky trend",
+     "text": "Alleged abuse in ICE detention",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/57488c531adf",
+     "likes": 0,
+     "image": ""
     },
     {
      "kind": "Lemmy post",
      "text": "Michael Caine Dies: Oscar-Winning Star Of \u2018Hannah And Her Sisters\u2019, \u2018Alfie\u2019 And Batman Franchise Was 93",
      "author": "movies",
      "url": "https://piefed.ca/c/movies@piefed.social/p/1101716/michael-caine-dies-oscar-winning-star-of-hannah-and-her-sisters-alfie-and-batman-franchise",
-     "likes": 20,
+     "likes": 61,
      "image": "https://lemmy.world/pictrs/image/3f7ece64-39fd-4d7e-96ca-9364585c2ee1.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "EU Governments to Greenlight Chat Control 2.0 Mass Scanning mandate \u2013 Nearly 600 Scientists Issue Urgent Warning",
-     "author": "Europe",
-     "url": "https://lemmy.ca/post/74638493",
-     "likes": 24,
-     "image": "https://lemmy.world/pictrs/image/352e3bc6-ba86-44e2-b27a-276775f01c86.png"
+     "text": "Why do voters not choose leaders of their parties? Because voters can't actually control the opposition, the establishment must. Get ready for MAGA 2.0 when Democrats do nothing. Schumer wins.",
+     "author": "politics ",
+     "url": "https://lemmy.zip/post/75997082",
+     "likes": 48,
+     "image": "https://lemmy.world/pictrs/image/6178c8e0-ed9f-44ad-9cda-5d8fef1f962b.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "\"The Real World\"",
+     "author": "A Boring Dystopia",
+     "url": "https://lemmy.world/post/55082379",
+     "likes": 134,
+     "image": "https://lemmy.world/pictrs/image/9226d081-8530-4953-a9a6-cd4da918cca3.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Well played. But not well enough.",
+     "author": "Funny: Home of the Haha",
+     "url": "https://lemmy.world/post/55082984",
+     "likes": 61,
+     "image": "https://lemmy.world/pictrs/image/99c71003-c330-4728-a4dc-f0ad57d118f2.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-01T17:24:43.076652+00:00",
+   "fetched_at": "2026-12-01T17:54:49.839448+00:00",
    "stale": false,
    "items": [
     {
-     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
+     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
      "source": "Programming joke"
     },
     {
-     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Eight bytes walk into a bar.\nThe bartender asks, \"Can I get you anything?\"\n\"Yeah,\" reply the bytes.\n\"Make us a double.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "\"We messed up the keming again guys.\"",
+     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
      "source": "Programming joke"
     },
     {
@@ -337,19 +329,27 @@
      "source": "Programming joke"
     },
     {
-     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
+     "text": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
      "source": "Programming joke"
     },
     {
-     "text": "Did you hear about the cow who jumped over the barbed wire fence? It was udder destruction.",
+     "text": "Debugging: Removing the needles from the haystack.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "I used to work for a soft drink can crusher. It was soda pressing.",
      "source": "Dad joke"
     },
     {
-     "text": "I have kleptomania, but when it gets bad, I take something for it.",
+     "text": "I broke my finger at work today, on the other hand I'm completely fine.",
      "source": "Dad joke"
     },
     {
-     "text": "My dog used to chase people on a bike a lot. It got so bad I had to take his bike away.",
+     "text": "How do you make a water bed more bouncy. You use Spring Water",
      "source": "Dad joke"
     }
    ]
