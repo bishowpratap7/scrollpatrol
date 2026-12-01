@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T04:50:41.333230+00:00",
+ "generated_at": "2026-12-01T04:50:56.355262+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,35 +89,35 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-01T04:50:37.638366+00:00",
+   "fetched_at": "2026-12-01T04:50:52.763447+00:00",
    "stale": false,
    "items": [
     {
-     "title": "compilersHateThisOneTrick",
-     "image": "https://i.redd.it/jmm944uup73i1.png",
-     "url": "https://redd.it/1y2x5i2",
-     "ups": 0,
+     "title": "getsBetterEveryHourIRefresh",
+     "image": "https://i.redd.it/sj3zl7x8wq3i1.png",
+     "url": "https://redd.it/1y557cw",
+     "ups": 8905,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "approvedLgtm",
-     "image": "https://i.redd.it/e3qxiueyus3i1.png",
-     "url": "https://redd.it/1y5ehbi",
-     "ups": 612,
+     "title": "dutchAiTranslatedJustFinishedAsHeJustCame",
+     "image": "https://i.redd.it/mihtmnz2fs2i1.png",
+     "url": "https://redd.it/1y16m3c",
+     "ups": 23,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "jobMarketRightNow",
-     "image": "https://i.redd.it/xgtpa27mkz2i1.png",
-     "url": "https://redd.it/1y200xx",
-     "ups": 587,
+     "title": "versionControl",
+     "image": "https://i.redd.it/8oyh0yrg144i1.png",
+     "url": "https://redd.it/1y6nka4",
+     "ups": 1611,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "notASingleCommentInSight",
-     "image": "https://i.redd.it/eonkabnxch3i1.png",
-     "url": "https://redd.it/1y42vx2",
-     "ups": 396,
+     "title": "heDiscoveredCoding",
+     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
+     "url": "https://redd.it/1y7dg1q",
+     "ups": 17700,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -128,39 +128,11 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "nonAIMeme",
-     "image": "https://i.redd.it/y1m4ytaqyx3i1.png",
-     "url": "https://redd.it/1y5ywa5",
-     "ups": 2365,
+     "title": "doesPEqualNp",
+     "image": "https://i.redd.it/2ypi9rxyw74i1.png",
+     "url": "https://redd.it/1y73qx9",
+     "ups": 1257,
      "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "the real monsters of the outback",
-     "image": "https://i.redd.it/5t1ggsz2nu4i1.gif",
-     "url": "https://redd.it/1y9pths",
-     "ups": 33,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Ok one more gone",
-     "image": "https://i.redd.it/eahis1mfnt4i1.gif",
-     "url": "https://redd.it/1y9l5kt",
-     "ups": 39,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Isaac Newton has the same question...",
-     "image": "https://i.redd.it/ls5nbfdwtg4i1.png",
-     "url": "https://redd.it/1y83pgv",
-     "ups": 1128,
-     "sub": "r/memes"
-    },
-    {
-     "title": "How it feels starting a show you swore you wouldn't get into",
-     "image": "https://i.redd.it/85bxihf03h4i1.png",
-     "url": "https://redd.it/1y84olb",
-     "ups": 332,
-     "sub": "r/memes"
     },
     {
      "title": "It's all just boiling water",
@@ -170,47 +142,59 @@
      "sub": "r/memes"
     },
     {
-     "title": "I don't even know who you are",
-     "image": "https://i.redd.it/azcckd98hr4i1.png",
-     "url": "https://redd.it/1y99plh",
-     "ups": 31,
+     "title": "The position is highly preferable for guys",
+     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
+     "url": "https://redd.it/1y97kco",
+     "ups": 3994,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Frollo is a very relatable villain; uncomfortably, yes, but relatable.",
+     "image": "https://i.redd.it/x6oimcqpzk4i1.png",
+     "url": "https://redd.it/1y8jkk4",
+     "ups": 678,
+     "sub": "r/memes"
+    },
+    {
+     "title": "he was only 22",
+     "image": "https://i.redd.it/fsqv2wb9ot4i1.png",
+     "url": "https://redd.it/1y9l9qc",
+     "ups": 28,
+     "sub": "r/memes"
+    },
+    {
+     "title": "I stand prepared",
+     "image": "https://i.redd.it/a45vtw0evt4i1.png",
+     "url": "https://redd.it/1y9m9l1",
+     "ups": 64,
+     "sub": "r/memes"
+    },
+    {
+     "title": "I lost count how many times I heard that.",
+     "image": "https://i.redd.it/xxaz9yavks4i1.png",
+     "url": "https://redd.it/1y9fibw",
+     "ups": 14,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-01T04:50:40.344028+00:00",
+   "fetched_at": "2026-12-01T04:50:55.325477+00:00",
    "stale": false,
    "items": [
+    {
+     "kind": "Bluesky trend",
+     "text": "Trump family crypto token crash",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "likes": 0,
+     "image": ""
+    },
     {
      "kind": "Bluesky trend",
      "text": "Van Hollen challenges Schumer",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Flash flood risk for Southern California",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Musk's USAID cuts and child deaths",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/68567f362007",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Haloti Ngata dies at 42",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c29251e1bb5b",
      "likes": 0,
      "image": ""
     },
@@ -224,9 +208,41 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "Flash flood risk for Southern California",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Haloti Ngata dies at 42",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c29251e1bb5b",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Jensen Huang heads to Capitol Hill",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "GTA VI's Jason and Lucia",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Rebel canners and botulism risks",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ea6ba0bc1b41",
      "likes": 0,
      "image": ""
     },
@@ -243,22 +259,6 @@
      "text": "NFL Week 12 Sunday games",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5dc4a32df54a",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Things missed from the 2000s",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/16f104c3763b",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Dream final Spielberg film",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8e1560476470",
      "likes": 0,
      "image": ""
     },
@@ -291,7 +291,7 @@
      "text": "time is a circle",
      "author": "Lemmy Shitpost",
      "url": "https://sh.itjust.works/post/70746749",
-     "likes": 32,
+     "likes": 33,
      "image": "https://lemmy.world/pictrs/image/29c4945d-5e66-4458-8890-84d88e8158bf.png"
     },
     {
@@ -313,27 +313,15 @@
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-01T04:50:40.883984+00:00",
+   "fetched_at": "2026-12-01T04:50:55.914052+00:00",
    "stale": false,
    "items": [
     {
-     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
+     "text": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
      "source": "Programming joke"
     },
     {
-     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "I've got a really good UDP joke to tell you but I don\u2019t know if you'll get it.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
+     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
      "source": "Programming joke"
     },
     {
@@ -341,15 +329,27 @@
      "source": "Programming joke"
     },
     {
-     "text": "A Sandwich walks into a bar, the bartender says \u201cSorry, we don\u2019t serve food here\u201d",
+     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "A book just fell on my head. I only have my shelf to blame.",
      "source": "Dad joke"
     },
     {
-     "text": "Why did Sweden start painting barcodes on the sides of their battleships? So they could Scandinavian.",
+     "text": "What lies at the bottom of the ocean and twitches? A nervous wreck.",
      "source": "Dad joke"
     },
     {
-     "text": "What's the difference between a rooster and a crow? A rooster can crow but a crow cannot rooster.",
+     "text": "What is a vampire's favorite fruit? A blood orange.",
      "source": "Dad joke"
     }
    ]
