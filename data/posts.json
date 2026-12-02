@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T02:27:10.347467+00:00",
+ "generated_at": "2026-12-02T02:57:15.581447+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,42 +89,28 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-02T02:27:07.891383+00:00",
+   "fetched_at": "2026-12-02T02:57:12.595126+00:00",
    "stale": false,
    "items": [
     {
-     "title": "interestingTimes",
-     "image": "https://i.redd.it/6s2ekr7mut2i1.png",
-     "url": "https://redd.it/1y1dz0b",
-     "ups": 3856,
+     "title": "learnedTheHardWay",
+     "image": "https://i.redd.it/u5lcmze1m94i1.png",
+     "url": "https://redd.it/1y7aw01",
+     "ups": 333,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "technicallyCorrect",
-     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
-     "url": "https://redd.it/1y5vntt",
-     "ups": 1670,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "approvedLgtm",
-     "image": "https://i.redd.it/e3qxiueyus3i1.png",
-     "url": "https://redd.it/1y5ehbi",
-     "ups": 635,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
-     "image": "https://i.redd.it/oc8vke7eel3i1.png",
-     "url": "https://redd.it/1y4ipsn",
-     "ups": 2953,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "theNumberOfAiSlopAppsCloggingAppStoreIsTooDamnHigh",
-     "image": "https://i.redd.it/ivyre6s2xr3i1.png",
-     "url": "https://redd.it/1y59j8p",
+     "title": "thesePeopleAnnoyMe",
+     "image": "https://i.redd.it/6obc3sa54l3i1.png",
+     "url": "https://redd.it/1y4h7t0",
      "ups": 0,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "iWantMyBrowserToBeAMemoryHog",
+     "image": "https://i.redd.it/kc0caqlcym3i1.png",
+     "url": "https://redd.it/1y4qogs",
+     "ups": 716,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -135,39 +121,18 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "do married people watch gen z dating and feel like they caught the last chopper out of Nam",
-     "image": "https://i.redd.it/zk44xiziv05i1.gif",
-     "url": "https://redd.it/1yagw3p",
-     "ups": 118,
-     "sub": "r/memes"
+     "title": "technicallyCorrect",
+     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
+     "url": "https://redd.it/1y5vntt",
+     "ups": 1670,
+     "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "I just want to have fun :(",
-     "image": "https://i.redd.it/qflq3fmh9y4i1.png",
-     "url": "https://redd.it/1ya3ac4",
-     "ups": 343,
-     "sub": "r/memes"
-    },
-    {
-     "title": "and feel free to throw in some groceries in my stockings!",
-     "image": "https://i.redd.it/w1gy175p3p4i1.png",
-     "url": "https://redd.it/1y917gi",
-     "ups": 4724,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Yes I understand the irony of this post",
-     "image": "https://i.redd.it/3z8vgj7s105i1.gif",
-     "url": "https://redd.it/1yacp37",
-     "ups": 43,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Proof that good engineering &amp; good maintenance go a long way.",
-     "image": "https://i.redd.it/3ykinhrfgw4i1.png",
-     "url": "https://redd.it/1y9wz59",
-     "ups": 277,
-     "sub": "r/memes"
+     "title": "riemannHypothesisSolved",
+     "image": "https://i.redd.it/7313n4ui5y2i1.png",
+     "url": "https://redd.it/1y1udm4",
+     "ups": 3712,
+     "sub": "r/ProgrammerHumor"
     },
     {
      "title": "If that movie existed, child me would love it.",
@@ -175,26 +140,53 @@
      "url": "https://redd.it/1yalvm8",
      "ups": 5,
      "sub": "r/memes"
+    },
+    {
+     "title": "Ok one more gone",
+     "image": "https://i.redd.it/eahis1mfnt4i1.gif",
+     "url": "https://redd.it/1y9l5kt",
+     "ups": 58,
+     "sub": "r/memes"
+    },
+    {
+     "title": "It's all just boiling water",
+     "image": "https://i.redd.it/oa2djqod5s4i1.png",
+     "url": "https://redd.it/1y9d5r3",
+     "ups": 5308,
+     "sub": "r/memes"
+    },
+    {
+     "title": "I can't multitask",
+     "image": "https://i.redd.it/f6izdfiop05i1.png",
+     "url": "https://redd.it/1yag2mx",
+     "ups": 3,
+     "sub": "r/memes"
+    },
+    {
+     "title": "*my inner Sarah Connor intensifies*",
+     "image": "https://i.redd.it/nt99lj2m3z4i1.png",
+     "url": "https://redd.it/1ya7gvf",
+     "ups": 4503,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Reminder about your daily quest",
+     "image": "https://i.redd.it/ej2k9cf9vr4i1.png",
+     "url": "https://redd.it/1y9bnlc",
+     "ups": 307,
+     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-02T02:27:09.559586+00:00",
+   "fetched_at": "2026-12-02T02:57:14.761387+00:00",
    "stale": false,
    "items": [
     {
      "kind": "Bluesky trend",
-     "text": "Avengers: Doomsday surprise characters reported",
+     "text": "Trump library eyes Red Cross property",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "\"There were six of us\" Avengers meme",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3cb02f46b89d",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/eb16e40f9e6c",
      "likes": 0,
      "image": ""
     },
@@ -208,41 +200,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "ICE plans social media monitoring",
+     "text": "JD Vance's Birmingham speech",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4478c87e2fc",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Calls to revive the Buffett Rule",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/be100b4545f9",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Alice Huang-linked Nvidia chips",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "John Wayne's white supremacy remarks",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2833fe578505",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Powerful storm hits Los Angeles",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/613348d80c57",
      "likes": 0,
      "image": ""
     },
@@ -256,9 +216,57 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "Powerful storm hits Los Angeles",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "John Wayne's racist interview comments",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2833fe578505",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Avengers: Doomsday surprise characters reported",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Giving Tuesday donation appeals",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8ba284217058",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Alice Huang-linked Nvidia chips",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "\"There were six of us\" Avengers meme",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3cb02f46b89d",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "ICE plans social media monitoring",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4478c87e2fc",
      "likes": 0,
      "image": ""
     },
@@ -271,19 +279,11 @@
      "image": ""
     },
     {
-     "kind": "Bluesky trend",
-     "text": "House permitting reform vote",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8da15c7389a2",
-     "likes": 0,
-     "image": ""
-    },
-    {
      "kind": "Lemmy post",
      "text": "Crane game",
      "author": "Lemmy Shitpost",
      "url": "https://lemmy.today/post/64187837",
-     "likes": 203,
+     "likes": 240,
      "image": "https://lemmy.world/pictrs/image/32ed67c8-2aa8-4c0e-b9ea-f6878141150a.jpeg"
     },
     {
@@ -291,7 +291,7 @@
      "text": "Everyone in the past was neurotypical",
      "author": "Autism",
      "url": "https://sh.itjust.works/post/70789508",
-     "likes": 227,
+     "likes": 254,
      "image": "https://lemmy.world/pictrs/image/ae31141c-9d27-4f33-97fe-9f6fb37f50f4.jpeg"
     },
     {
@@ -299,7 +299,7 @@
      "text": "OSHA does not approve!",
      "author": "Comic Strips",
      "url": "https://sh.itjust.works/post/70789357",
-     "likes": 181,
+     "likes": 202,
      "image": "https://lemmy.world/pictrs/image/ba56409a-202a-4217-99a0-8ab518e6a7b1.png"
     },
     {
@@ -307,25 +307,33 @@
      "text": "Roommates",
      "author": "Comic Strips",
      "url": "https://sh.itjust.works/post/70789153",
-     "likes": 267,
+     "likes": 294,
      "image": "https://lemmy.world/pictrs/image/7a16c527-3728-4a01-8f39-310f54f93767.png"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-02T02:27:09.949427+00:00",
+   "fetched_at": "2026-12-02T02:57:15.194474+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
+     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
      "source": "Programming joke"
     },
     {
-     "text": "Debugging: Removing the needles from the haystack.",
+     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
      "source": "Programming joke"
     },
     {
-     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
+     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
      "source": "Programming joke"
     },
     {
@@ -333,23 +341,15 @@
      "source": "Programming joke"
     },
     {
-     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Did you hear the joke about the wandering nun? She was a roman catholic.",
+     "text": "Someone asked me, what's the ninth letter of the alphabet? It was a complete guess, but I was right.",
      "source": "Dad joke"
     },
     {
-     "text": "What is the leading cause of dry skin? Towels",
+     "text": "My son is studying to be a surgeon, I just hope he makes the cut.",
      "source": "Dad joke"
     },
     {
-     "text": "What did the ocean say to the shore? Nothing, it just waved.",
+     "text": "Why was the broom late for the meeting? He overswept.",
      "source": "Dad joke"
     }
    ]
