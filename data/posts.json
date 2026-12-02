@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:32:04.643022+00:00",
+ "generated_at": "2026-12-02T20:02:11.234961+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,78 +89,50 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-02T19:32:00.752932+00:00",
+   "fetched_at": "2026-12-02T20:02:07.861030+00:00",
    "stale": false,
    "items": [
     {
-     "title": "commentsInJson",
-     "image": "https://i.redd.it/qpbfr7yx6x2i1.png",
-     "url": "https://redd.it/1y1rd5z",
-     "ups": 5990,
+     "title": "rewriteItInRustTitanicEdition",
+     "image": "https://i.redd.it/rhdgtrw8574i1.png",
+     "url": "https://redd.it/1y70278",
+     "ups": 2182,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "theNumberOfAiSlopAppsCloggingAppStoreIsTooDamnHigh",
-     "image": "https://i.redd.it/ivyre6s2xr3i1.png",
-     "url": "https://redd.it/1y59j8p",
+     "title": "versionControl",
+     "image": "https://i.redd.it/8oyh0yrg144i1.png",
+     "url": "https://redd.it/1y6nka4",
+     "ups": 1698,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "fuckItWeBall",
+     "image": "https://i.redd.it/olciohqbhf3i1.png",
+     "url": "https://redd.it/1y3ug0u",
+     "ups": 211,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "doesPEqualNp",
+     "image": "https://i.redd.it/2ypi9rxyw74i1.png",
+     "url": "https://redd.it/1y73qx9",
+     "ups": 1311,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "thesePeopleAnnoyMe",
+     "image": "https://i.redd.it/6obc3sa54l3i1.png",
+     "url": "https://redd.it/1y4h7t0",
      "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
-     "image": "https://i.redd.it/oc8vke7eel3i1.png",
-     "url": "https://redd.it/1y4ipsn",
-     "ups": 2953,
+     "title": "oOfOnePrimeChecker",
+     "image": "https://i.redd.it/dw8z1onwt73i1.png",
+     "url": "https://redd.it/1y2xogr",
+     "ups": 6374,
      "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "heDiscoveredCoding",
-     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
-     "url": "https://redd.it/1y7dg1q",
-     "ups": 18810,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "getsBetterEveryHourIRefresh",
-     "image": "https://i.redd.it/sj3zl7x8wq3i1.png",
-     "url": "https://redd.it/1y557cw",
-     "ups": 8957,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "wakeupBeatsYouToSleep",
-     "image": "https://i.redd.it/rc1eh00g3w4i1.gif",
-     "url": "https://redd.it/1y9vq6e",
-     "ups": 56,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "*my inner Sarah Connor intensifies*",
-     "image": "https://i.redd.it/nt99lj2m3z4i1.png",
-     "url": "https://redd.it/1ya7gvf",
-     "ups": 8324,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Suddenly everything tastes better..",
-     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
-     "url": "https://redd.it/1y98dqb",
-     "ups": 6354,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Honkin Bazongas",
-     "image": "https://i.redd.it/whusxpziuy4i1.png",
-     "url": "https://redd.it/1ya64iz",
-     "ups": 8649,
-     "sub": "r/memes"
-    },
-    {
-     "title": "If that movie existed, child me would love it.",
-     "image": "https://i.redd.it/tumib7bdy15i1.png",
-     "url": "https://redd.it/1yalvm8",
-     "ups": 23,
-     "sub": "r/memes"
     },
     {
      "title": "I just want to have fun :(",
@@ -170,16 +142,44 @@
      "sub": "r/memes"
     },
     {
+     "title": "renters will understand",
+     "image": "https://i.redd.it/044bc9w6gz4i1.png",
+     "url": "https://redd.it/1ya9cnq",
+     "ups": 22,
+     "sub": "r/memes"
+    },
+    {
+     "title": "We survived NNN. Respect to all the fallen, and a massive salute to the soldiers who stayed strong",
+     "image": "https://i.redd.it/7vfa80bm4y4i1.gif",
+     "url": "https://redd.it/1ya2oe5",
+     "ups": 77,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Little known fact about a famous Olympian",
+     "image": "https://i.redd.it/t2houc1jx15i1.png",
+     "url": "https://redd.it/1yalrqz",
+     "ups": 59,
+     "sub": "r/memes"
+    },
+    {
      "title": "Reddit nowadays",
      "image": "https://i.redd.it/g1m1b4s5w55i1.png",
      "url": "https://redd.it/1yb0zi5",
      "ups": 185,
      "sub": "r/memes"
+    },
+    {
+     "title": "The position is highly preferable for guys",
+     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
+     "url": "https://redd.it/1y97kco",
+     "ups": 5990,
+     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-02T19:32:03.499602+00:00",
+   "fetched_at": "2026-12-02T20:02:09.818914+00:00",
    "stale": false,
    "items": [
     {
@@ -187,14 +187,6 @@
      "text": "This year's personal accomplishments",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Epstein Files Transparency Act vote",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d7f243f87a79",
      "likes": 0,
      "image": ""
     },
@@ -208,41 +200,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Alice Huang-linked Nvidia chips",
+     "text": "ICE plans social media monitoring",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4478c87e2fc",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Apple Watch AI listens to conversations",
+     "text": "Michael Caine dies",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e2a506d7a796",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Spotify Wrapped audio twins",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/660b9ffdfeed",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "First day of December",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Maceo Parker dies at 83",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f64f95ec033c",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/100e2bcf-4b4c-4726-8b69-c39c9449359d",
      "likes": 0,
      "image": ""
     },
@@ -256,72 +224,104 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Avengers: Doomsday surprise characters reported",
+     "text": "First day of December",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "ICE plans social media monitoring",
+     "text": "Dan Clancy resigns as Twitch CEO",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4478c87e2fc",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a6260f0bd177",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Senate Democrats leadership vote",
+     "text": "Apple Watch AI listens to conversations",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cb82f17d9be4",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e2a506d7a796",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Maceo Parker dies at 83",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f64f95ec033c",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "AEW Revolution heads to SoFi Stadium",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/46314c224906",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Jensen Huang's congressional testimony",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Congress energy permitting overhaul vote",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8da15c7389a2",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Lemmy post",
-     "text": "ICE detention centers are the new concentration camps",
-     "author": "News",
-     "url": "https://infosec.pub/post/55662353",
+     "text": "Enter Sandman",
+     "author": "Comic Strips",
+     "url": "https://lemmy.world/post/55131824",
      "likes": 51,
-     "image": "https://lemmy.world/pictrs/image/01ded55d-2382-4890-b7af-078ba7509957.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Jensen Huang Admits Selling AI Chips to China Under Oath, After Years of Forceful Denials: The hypocrisy has become undeniable.",
-     "author": "News",
-     "url": "https://lemmy.world/post/55129830",
-     "likes": 80,
-     "image": "https://lemmy.world/pictrs/image/c57a6410-dd97-4fe4-b929-be77f9d37c07.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "You gotta dial it just right",
-     "author": "Lemmy Shitpost",
-     "url": "https://lemmy.world/post/55131463",
-     "likes": 16,
-     "image": "https://lemmy.world/pictrs/image/19ed95bf-0066-42e5-bddc-6d8766a09524.jpeg"
+     "image": "https://lemmy.world/pictrs/image/dbbc6e64-d06e-4707-8791-65dd6e98468f.webp"
     },
     {
      "kind": "Lemmy post",
      "text": "English School Reports Teen to Anti-Terror Scheme for Singing Irish Rebel Song",
      "author": "Not The Onion",
      "url": "https://lemmy.ca/post/74697125",
-     "likes": 16,
+     "likes": 54,
      "image": "https://lemmy.world/pictrs/image/8797c738-47f1-4eb0-9297-507bee6875c6.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "You gotta dial it just right",
+     "author": "Lemmy Shitpost",
+     "url": "https://lemmy.world/post/55131463",
+     "likes": 44,
+     "image": "https://lemmy.world/pictrs/image/19ed95bf-0066-42e5-bddc-6d8766a09524.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "I won't even pirate US propaganda",
+     "author": "Memes",
+     "url": "https://lemmy.ml/post/56027353",
+     "likes": 14,
+     "image": "https://lemmy.world/pictrs/image/f77e2419-8225-4bcd-92f8-92611752321d.webp"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-02T19:32:04.015617+00:00",
+   "fetched_at": "2026-12-02T20:02:10.602422+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
+     "text": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
      "source": "Programming joke"
     },
     {
-     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
+     "text": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
      "source": "Programming joke"
     },
     {
@@ -329,36 +329,36 @@
      "source": "Programming joke"
     },
     {
-     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
+     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
      "source": "Programming joke"
     },
     {
-     "text": "// This line doesn't actually do anything, but the code stops working when I delete it.",
+     "text": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
      "source": "Programming joke"
     },
     {
-     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
+     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
      "source": "Programming joke"
     },
     {
-     "text": "I asked the surgeon if I could administer my own anesthetic, they said: go ahead, knock yourself out.",
+     "text": "What type of music do balloons hate? Pop music!",
      "source": "Dad joke"
     },
     {
-     "text": "What is the difference between ignorance and apathy?\r\n\r\nI don't know and I don't care.",
+     "text": "Is there a hole in your shoe? No\u2026 Then how\u2019d you get your foot in it?",
      "source": "Dad joke"
     },
     {
-     "text": "I used to work for a soft drink can crusher. It was soda pressing.",
+     "text": "Mountains aren't just funny, they are hill areas",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "Booked for excessive virality. No bail.",
-  "meme_stash": "Contraband humor, seized hourly.",
-  "elsewhere": "Witness reports from across the social streets.",
-  "interrogation": "We asked the jokes nicely. They confessed."
+  "most_wanted": "Caught red-handed farming engagement.",
+  "meme_stash": "The stash grows. Nobody snitches.",
+  "elsewhere": "They post there. The party, however, is on X.",
+  "interrogation": "No dad joke survives interrogation."
  }
 }
