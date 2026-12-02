@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:58:42.450989+00:00",
+ "generated_at": "2026-12-02T09:28:48.710638+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,50 +89,85 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-02T08:58:39.533139+00:00",
+   "fetched_at": "2026-12-02T09:28:45.328689+00:00",
    "stale": false,
    "items": [
     {
-     "title": "aiProductivity",
-     "image": "https://i.redd.it/zclx20rsh34i1.png",
-     "url": "https://redd.it/1y6lqcs",
+     "title": "versionControl",
+     "image": "https://i.redd.it/8oyh0yrg144i1.png",
+     "url": "https://redd.it/1y6nka4",
+     "ups": 1677,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "jobMarketRightNow",
+     "image": "https://i.redd.it/xgtpa27mkz2i1.png",
+     "url": "https://redd.it/1y200xx",
+     "ups": 590,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "doesPEqualNp",
+     "image": "https://i.redd.it/2ypi9rxyw74i1.png",
+     "url": "https://redd.it/1y73qx9",
+     "ups": 1302,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "theOfficialWebsiteOfGTA6UsesJSONasAReferenceToOneOfItsCharactersBeingNamedJason",
+     "image": "https://i.redd.it/q5z7xpv1yr3i1.png",
+     "url": "https://redd.it/1y59oah",
      "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "interestingTimes",
-     "image": "https://i.redd.it/6s2ekr7mut2i1.png",
-     "url": "https://redd.it/1y1dz0b",
-     "ups": 3857,
+     "title": "wakeupBeatsYouToSleep",
+     "image": "https://i.redd.it/rc1eh00g3w4i1.gif",
+     "url": "https://redd.it/1y9vq6e",
+     "ups": 51,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "heDiscoveredCoding",
-     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
-     "url": "https://redd.it/1y7dg1q",
-     "ups": 18555,
+     "title": "technicallyCorrect",
+     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
+     "url": "https://redd.it/1y5vntt",
+     "ups": 1688,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "iWantMyBrowserToBeAMemoryHog",
-     "image": "https://i.redd.it/kc0caqlcym3i1.png",
-     "url": "https://redd.it/1y4qogs",
-     "ups": 714,
-     "sub": "r/ProgrammerHumor"
+     "title": "Survived another \"end of the world\"",
+     "image": "https://i.redd.it/wmh443lpey4i1.png",
+     "url": "https://redd.it/1ya3x52",
+     "ups": 5765,
+     "sub": "r/memes"
     },
     {
-     "title": "yetAnotherJsonCommentsJoke",
-     "image": "https://i.redd.it/ipspl4jtve3i1.png",
-     "url": "https://redd.it/1y3r8ws",
-     "ups": 486,
-     "sub": "r/ProgrammerHumor"
+     "title": "movie of the year 3",
+     "image": "https://i.redd.it/814n699rm35i1.png",
+     "url": "https://redd.it/1yasdyg",
+     "ups": 0,
+     "sub": "r/memes"
     },
     {
-     "title": "polyglotProgrammers",
-     "image": "https://i.redd.it/l0d4dxnjf05i1.gif",
-     "url": "https://redd.it/1yaem7l",
-     "ups": 827,
-     "sub": "r/ProgrammerHumor"
+     "title": "Little known fact about a famous Olympian",
+     "image": "https://i.redd.it/t2houc1jx15i1.png",
+     "url": "https://redd.it/1yalrqz",
+     "ups": 51,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Suddenly everything tastes better..",
+     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
+     "url": "https://redd.it/1y98dqb",
+     "ups": 6223,
+     "sub": "r/memes"
+    },
+    {
+     "title": "If that movie existed, child me would love it.",
+     "image": "https://i.redd.it/tumib7bdy15i1.png",
+     "url": "https://redd.it/1yalvm8",
+     "ups": 14,
+     "sub": "r/memes"
     },
     {
      "title": "Reminder about your daily quest",
@@ -140,125 +175,26 @@
      "url": "https://redd.it/1y9bnlc",
      "ups": 311,
      "sub": "r/memes"
-    },
-    {
-     "title": "renters will understand",
-     "image": "https://i.redd.it/044bc9w6gz4i1.png",
-     "url": "https://redd.it/1ya9cnq",
-     "ups": 21,
-     "sub": "r/memes"
-    },
-    {
-     "title": "The position is highly preferable for guys",
-     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
-     "url": "https://redd.it/1y97kco",
-     "ups": 5754,
-     "sub": "r/memes"
-    },
-    {
-     "title": "It's all just boiling water",
-     "image": "https://i.redd.it/oa2djqod5s4i1.png",
-     "url": "https://redd.it/1y9d5r3",
-     "ups": 5497,
-     "sub": "r/memes"
-    },
-    {
-     "title": "*my inner Sarah Connor intensifies*",
-     "image": "https://i.redd.it/nt99lj2m3z4i1.png",
-     "url": "https://redd.it/1ya7gvf",
-     "ups": 6452,
-     "sub": "r/memes"
-    },
-    {
-     "title": "the real monsters of the outback",
-     "image": "https://i.redd.it/5t1ggsz2nu4i1.gif",
-     "url": "https://redd.it/1y9pths",
-     "ups": 62,
-     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-02T08:58:41.357143+00:00",
+   "fetched_at": "2026-12-02T09:28:47.599449+00:00",
    "stale": false,
    "items": [
+    {
+     "kind": "Bluesky trend",
+     "text": "ICE plans social media monitoring",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4478c87e2fc",
+     "likes": 0,
+     "image": ""
+    },
     {
      "kind": "Bluesky trend",
      "text": "Michael Caine dies",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/100e2bcf-4b4c-4726-8b69-c39c9449359d",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Russian strikes hit Kyiv",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Alice Huang-linked Nvidia chips",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "John Wayne's racist interview comments",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2833fe578505",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "First day of December",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Rat-boosting nut spreading in Chicago",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/abcd47158c3c",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Channel 4 pulls Edwards documentary",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/658416053524",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "GTA VI's Jason and Lucia",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Powerful storm hits Los Angeles",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "SpaceX and Nvidia reveal orbital chips",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/012619de1e5a",
      "likes": 0,
      "image": ""
     },
@@ -272,93 +208,157 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Congressional support for Israel",
+     "text": "First day of December",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6892efa81150",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Channel 4 pulls Edwards documentary",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/658416053524",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "This year's personal accomplishments",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Alice Huang-linked Nvidia chips",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Powerful storm hits Los Angeles",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "MLB signings before owners' lockout",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/59280b48390b",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Avengers: Doomsday surprise characters reported",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Russian strikes hit Kyiv",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Trump family crypto token crash",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Lemmy post",
-     "text": "AfD-Mitarbeiter bei Schie\u00dftraining in Russland",
-     "author": "DACH - Deutschsprachige Community f\u00fcr Deutschland, \u00d6sterreich, Schweiz",
-     "url": "https://feddit.org/post/38742841",
-     "likes": 22,
-     "image": "https://lemmy.world/pictrs/image/6a9f0d76-2f25-4dbe-a402-d5aa674165c9.jpeg"
+     "text": "All Sw problems solved, a flow chart",
+     "author": "Programmer Humor",
+     "url": "https://lemmy.zip/post/76037640",
+     "likes": 32,
+     "image": "https://lemmy.zip/pictrs/image/e4490c85-22e8-4d9d-a325-4c1b21d8ad5b.avif"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "School girls walking to school in my village, Sudan",
+     "author": "pics",
+     "url": "https://sh.itjust.works/post/70807412",
+     "likes": 12,
+     "image": "https://lemmy.world/pictrs/image/11c0799e-3288-4dfe-85fb-0d91c9c2fbb6.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "As someone who sucks at sports proud of those who don\u2019t",
+     "author": "Trans Memes",
+     "url": "https://quokk.au/c/transmemes/p/1391561/as-someone-who-sucks-at-sports-proud-of-those-who-dont",
+     "likes": 16,
+     "image": "https://lemmy.world/pictrs/image/951f20be-83bb-439d-8c41-6eafb0412c27.webp"
     },
     {
      "kind": "Lemmy post",
      "text": "Mobile Beratung - Verband: Rechtsextremismus so normalisiert wie seit 1945 nicht mehr",
      "author": "DACH - Deutschsprachige Community f\u00fcr Deutschland, \u00d6sterreich, Schweiz",
      "url": "https://feddit.org/post/38743278",
-     "likes": 8,
+     "likes": 16,
      "image": "https://lemmy.world/pictrs/image/db3b27c0-f4fc-4a99-a273-95e382f76184.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Out of the mouths of babes",
-     "author": "childfree",
-     "url": "https://lemmy.world/post/55110005",
-     "likes": 12,
-     "image": "https://lemmy.world/pictrs/image/5d64ef05-823b-466a-9e3b-951fccd81fa3.png"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Valve doesn't want to talk about it, but Steam's slop problem is obvious: AI disclosures are up nearly 500% in 2 years, and most games never crack 10 concurrent players",
-     "author": "PC Gaming",
-     "url": "https://lemmy.ca/post/74672104",
-     "likes": 32,
-     "image": "https://lemmy.world/pictrs/image/73a1570b-0c9f-4b13-be0a-cc0d1f3594df.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-02T08:58:41.791431+00:00",
+   "fetched_at": "2026-12-02T09:28:48.052377+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
+     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
      "source": "Programming joke"
     },
     {
-     "text": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
+     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
      "source": "Programming joke"
     },
     {
-     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
+     "text": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
      "source": "Programming joke"
     },
     {
-     "text": "Debugging: Removing the needles from the haystack.",
+     "text": "I've got a really good UDP joke to tell you but I don\u2019t know if you'll get it.",
      "source": "Programming joke"
     },
     {
-     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
+     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
      "source": "Programming joke"
     },
     {
-     "text": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
      "source": "Programming joke"
     },
     {
-     "text": "I was going to learn how to juggle, but I didn't have the balls.",
+     "text": "Two parrots are sitting on a perch. One turns to the other and asks, \"do you smell fish?\"",
      "source": "Dad joke"
     },
     {
-     "text": "What did the beaver say to the tree? It's been nice gnawing you.",
+     "text": "How many kids with ADD does it take to change a lightbulb? Let's go ride bikes!",
      "source": "Dad joke"
     },
     {
-     "text": "Why can't your nose be 12 inches long? Because then it'd be a foot!",
+     "text": "Doctor: Do you want to hear the good news or the bad news?\r\nPatient: Good news please.\r\nDoctor: we're naming a disease after you.",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "Caught red-handed farming engagement.",
-  "meme_stash": "The stash grows. Nobody snitches.",
-  "elsewhere": "They post there. The party, however, is on X.",
-  "interrogation": "No dad joke survives interrogation."
+  "most_wanted": "All suspects are trending until proven funny.",
+  "meme_stash": "Evidence bags full of memes. Again.",
+  "elsewhere": "Other platforms are talking. We listen so you don't have to.",
+  "interrogation": "Under the lamp, every joke talks."
  }
 }
