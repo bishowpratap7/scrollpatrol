@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:00:22.276918+00:00",
+ "generated_at": "2026-12-02T16:00:53.515335+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,21 +89,21 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-02T16:00:19.000491+00:00",
+   "fetched_at": "2026-12-02T16:00:49.524748+00:00",
    "stale": false,
    "items": [
     {
-     "title": "toShellOrNotToShell",
-     "image": "https://i.redd.it/b9vil1p6t44i1.png",
-     "url": "https://redd.it/1y6q0yt",
-     "ups": 1582,
+     "title": "doesPEqualNp",
+     "image": "https://i.redd.it/2ypi9rxyw74i1.png",
+     "url": "https://redd.it/1y73qx9",
+     "ups": 1308,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
-     "image": "https://i.redd.it/oc8vke7eel3i1.png",
-     "url": "https://redd.it/1y4ipsn",
-     "ups": 2953,
+     "title": "learnedTheHardWay",
+     "image": "https://i.redd.it/u5lcmze1m94i1.png",
+     "url": "https://redd.it/1y7aw01",
+     "ups": 360,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -114,10 +114,17 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "theNumberOfAiSlopAppsCloggingAppStoreIsTooDamnHigh",
-     "image": "https://i.redd.it/ivyre6s2xr3i1.png",
-     "url": "https://redd.it/1y59j8p",
-     "ups": 0,
+     "title": "yetAnotherJsonCommentsJoke",
+     "image": "https://i.redd.it/ipspl4jtve3i1.png",
+     "url": "https://redd.it/1y3r8ws",
+     "ups": 486,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "technicallyCorrect",
+     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
+     "url": "https://redd.it/1y5vntt",
+     "ups": 1700,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -128,45 +135,17 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "approvedLgtm",
-     "image": "https://i.redd.it/e3qxiueyus3i1.png",
-     "url": "https://redd.it/1y5ehbi",
-     "ups": 653,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "We survived NNN. Respect to all the fallen, and a massive salute to the soldiers who stayed strong",
-     "image": "https://i.redd.it/7vfa80bm4y4i1.gif",
-     "url": "https://redd.it/1ya2oe5",
-     "ups": 81,
+     "title": "renters will understand",
+     "image": "https://i.redd.it/044bc9w6gz4i1.png",
+     "url": "https://redd.it/1ya9cnq",
+     "ups": 21,
      "sub": "r/memes"
     },
     {
-     "title": "and feel free to throw in some groceries in my stockings!",
-     "image": "https://i.redd.it/w1gy175p3p4i1.png",
-     "url": "https://redd.it/1y917gi",
-     "ups": 4801,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Survived another \"end of the world\"",
-     "image": "https://i.redd.it/wmh443lpey4i1.png",
-     "url": "https://redd.it/1ya3x52",
-     "ups": 6460,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Suddenly everything tastes better..",
-     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
-     "url": "https://redd.it/1y98dqb",
-     "ups": 6306,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Honkin Bazongas",
-     "image": "https://i.redd.it/whusxpziuy4i1.png",
-     "url": "https://redd.it/1ya64iz",
-     "ups": 8149,
+     "title": "guys i solved it",
+     "image": "https://i.redd.it/1mlqj67drz4i1.gif",
+     "url": "https://redd.it/1yab1qe",
+     "ups": 10,
      "sub": "r/memes"
     },
     {
@@ -175,11 +154,32 @@
      "url": "https://redd.it/1yag2mx",
      "ups": 7,
      "sub": "r/memes"
+    },
+    {
+     "title": "Yes I understand the irony of this post",
+     "image": "https://i.redd.it/3z8vgj7s105i1.gif",
+     "url": "https://redd.it/1yacp37",
+     "ups": 66,
+     "sub": "r/memes"
+    },
+    {
+     "title": "*my inner Sarah Connor intensifies*",
+     "image": "https://i.redd.it/nt99lj2m3z4i1.png",
+     "url": "https://redd.it/1ya7gvf",
+     "ups": 7705,
+     "sub": "r/memes"
+    },
+    {
+     "title": "I just want to have fun :(",
+     "image": "https://i.redd.it/qflq3fmh9y4i1.png",
+     "url": "https://redd.it/1ya3ac4",
+     "ups": 383,
+     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-02T16:00:21.382948+00:00",
+   "fetched_at": "2026-12-02T16:00:51.707011+00:00",
    "stale": false,
    "items": [
     {
@@ -307,25 +307,33 @@
      "text": "What nice thing have you noticed recently?",
      "author": "NiceMemes",
      "url": "https://piefed.blahaj.zone/c/NiceMemes@sopuli.xyz/p/1102439/what-nice-thing-have-you-noticed-recently",
-     "likes": 39,
+     "likes": 40,
      "image": "https://lemmy.world/pictrs/image/aedc00ea-3656-48a4-a84a-ce3d469f9afe.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-02T16:00:21.660752+00:00",
+   "fetched_at": "2026-12-02T16:00:52.440077+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
+     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
      "source": "Programming joke"
     },
     {
-     "text": "Eight bytes walk into a bar.\nThe bartender asks, \"Can I get you anything?\"\n\"Yeah,\" reply the bytes.\n\"Make us a double.\"",
+     "text": "Have a great weekend!\nI hope your code behaves the same on Monday as it did on Friday.",
      "source": "Programming joke"
     },
     {
-     "text": "Debugging: Removing the needles from the haystack.",
+     "text": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Knock knock.\nWho's there?\nRecursion.\nRecursion who?\nKnock knock.",
      "source": "Programming joke"
     },
     {
@@ -333,23 +341,15 @@
      "source": "Programming joke"
     },
     {
-     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Cosmetic surgery used to be such a taboo subject.\r\nNow you can talk about Botox and nobody raises an eyebrow.",
+     "text": "Why are oranges the smartest fruit? Because they are made to concentrate. ",
      "source": "Dad joke"
     },
     {
-     "text": "\"Dad, do you think it's going to snow this winter?\" \"I dont know, its all up in the air\"",
+     "text": "I was thinking about moving to Moscow but there is no point Russian into things.",
      "source": "Dad joke"
     },
     {
-     "text": "What animal is always at a game of cricket? A bat.",
+     "text": "If you want a job in the moisturizer industry, the best advice I can give is to apply daily.",
      "source": "Dad joke"
     }
    ]
