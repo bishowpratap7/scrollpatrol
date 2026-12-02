@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T09:28:48.710638+00:00",
+ "generated_at": "2026-12-02T09:58:55.286560+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,42 +89,14 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-02T09:28:45.328689+00:00",
+   "fetched_at": "2026-12-02T09:58:51.649156+00:00",
    "stale": false,
    "items": [
     {
-     "title": "versionControl",
-     "image": "https://i.redd.it/8oyh0yrg144i1.png",
-     "url": "https://redd.it/1y6nka4",
-     "ups": 1677,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "jobMarketRightNow",
-     "image": "https://i.redd.it/xgtpa27mkz2i1.png",
-     "url": "https://redd.it/1y200xx",
-     "ups": 590,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "doesPEqualNp",
-     "image": "https://i.redd.it/2ypi9rxyw74i1.png",
-     "url": "https://redd.it/1y73qx9",
-     "ups": 1302,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "theOfficialWebsiteOfGTA6UsesJSONasAReferenceToOneOfItsCharactersBeingNamedJason",
-     "image": "https://i.redd.it/q5z7xpv1yr3i1.png",
-     "url": "https://redd.it/1y59oah",
-     "ups": 0,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "wakeupBeatsYouToSleep",
-     "image": "https://i.redd.it/rc1eh00g3w4i1.gif",
-     "url": "https://redd.it/1y9vq6e",
-     "ups": 51,
+     "title": "gitRestoreWorkLifeBalance",
+     "image": "https://i.redd.it/q1ikmmd7ju4i1.png",
+     "url": "https://redd.it/1y9pe5y",
+     "ups": 3591,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -135,31 +107,38 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "Survived another \"end of the world\"",
-     "image": "https://i.redd.it/wmh443lpey4i1.png",
-     "url": "https://redd.it/1ya3x52",
-     "ups": 5765,
-     "sub": "r/memes"
+     "title": "commentsInJson",
+     "image": "https://i.redd.it/qpbfr7yx6x2i1.png",
+     "url": "https://redd.it/1y1rd5z",
+     "ups": 5995,
+     "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "movie of the year 3",
-     "image": "https://i.redd.it/814n699rm35i1.png",
-     "url": "https://redd.it/1yasdyg",
+     "title": "gottaKeepThemComing",
+     "image": "https://i.redd.it/avumsv6c9r4i1.gif",
+     "url": "https://redd.it/1y98nnt",
+     "ups": 169,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "theNumberOfAiSlopAppsCloggingAppStoreIsTooDamnHigh",
+     "image": "https://i.redd.it/ivyre6s2xr3i1.png",
+     "url": "https://redd.it/1y59j8p",
      "ups": 0,
-     "sub": "r/memes"
+     "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "Little known fact about a famous Olympian",
-     "image": "https://i.redd.it/t2houc1jx15i1.png",
-     "url": "https://redd.it/1yalrqz",
-     "ups": 51,
-     "sub": "r/memes"
+     "title": "thesePeopleAnnoyMe",
+     "image": "https://i.redd.it/6obc3sa54l3i1.png",
+     "url": "https://redd.it/1y4h7t0",
+     "ups": 0,
+     "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "Suddenly everything tastes better..",
-     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
-     "url": "https://redd.it/1y98dqb",
-     "ups": 6223,
+     "title": "Reminder about your daily quest",
+     "image": "https://i.redd.it/ej2k9cf9vr4i1.png",
+     "url": "https://redd.it/1y9bnlc",
+     "ups": 311,
      "sub": "r/memes"
     },
     {
@@ -170,23 +149,44 @@
      "sub": "r/memes"
     },
     {
-     "title": "Reminder about your daily quest",
-     "image": "https://i.redd.it/ej2k9cf9vr4i1.png",
-     "url": "https://redd.it/1y9bnlc",
-     "ups": 311,
+     "title": "Survived another \"end of the world\"",
+     "image": "https://i.redd.it/wmh443lpey4i1.png",
+     "url": "https://redd.it/1ya3x52",
+     "ups": 5765,
+     "sub": "r/memes"
+    },
+    {
+     "title": "guys i solved it",
+     "image": "https://i.redd.it/1mlqj67drz4i1.gif",
+     "url": "https://redd.it/1yab1qe",
+     "ups": 6,
+     "sub": "r/memes"
+    },
+    {
+     "title": "I stand prepared",
+     "image": "https://i.redd.it/a45vtw0evt4i1.png",
+     "url": "https://redd.it/1y9m9l1",
+     "ups": 187,
+     "sub": "r/memes"
+    },
+    {
+     "title": "and feel free to throw in some groceries in my stockings!",
+     "image": "https://i.redd.it/w1gy175p3p4i1.png",
+     "url": "https://redd.it/1y917gi",
+     "ups": 4770,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-02T09:28:47.599449+00:00",
+   "fetched_at": "2026-12-02T09:58:53.891358+00:00",
    "stale": false,
    "items": [
     {
      "kind": "Bluesky trend",
-     "text": "ICE plans social media monitoring",
+     "text": "First day of December",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4478c87e2fc",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
      "likes": 0,
      "image": ""
     },
@@ -200,33 +200,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Calls to revive the Buffett Rule",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/be100b4545f9",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "First day of December",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
      "text": "Channel 4 pulls Edwards documentary",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/658416053524",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "This year's personal accomplishments",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5",
      "likes": 0,
      "image": ""
     },
@@ -240,17 +216,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Powerful storm hits Los Angeles",
+     "text": "Trump family crypto token crash",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "MLB signings before owners' lockout",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/59280b48390b",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
      "likes": 0,
      "image": ""
     },
@@ -264,6 +232,38 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "\"There were six of us\" Avengers meme",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3cb02f46b89d",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Pantone names Aqua Splash color of the year",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0b7ef2a7938a",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "SpaceX and Nvidia reveal orbital chips",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/012619de1e5a",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Rat-boosting nut spreading in Chicago",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/abcd47158c3c",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Russian strikes hit Kyiv",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
@@ -272,56 +272,56 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
+     "text": "Congressional support for Israel",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6892efa81150",
      "likes": 0,
      "image": ""
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "All Sw problems solved, a flow chart",
-     "author": "Programmer Humor",
-     "url": "https://lemmy.zip/post/76037640",
-     "likes": 32,
-     "image": "https://lemmy.zip/pictrs/image/e4490c85-22e8-4d9d-a325-4c1b21d8ad5b.avif"
     },
     {
      "kind": "Lemmy post",
      "text": "School girls walking to school in my village, Sudan",
      "author": "pics",
      "url": "https://sh.itjust.works/post/70807412",
-     "likes": 12,
+     "likes": 28,
      "image": "https://lemmy.world/pictrs/image/11c0799e-3288-4dfe-85fb-0d91c9c2fbb6.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "As someone who sucks at sports proud of those who don\u2019t",
-     "author": "Trans Memes",
-     "url": "https://quokk.au/c/transmemes/p/1391561/as-someone-who-sucks-at-sports-proud-of-those-who-dont",
-     "likes": 16,
-     "image": "https://lemmy.world/pictrs/image/951f20be-83bb-439d-8c41-6eafb0412c27.webp"
+     "text": "Rule",
+     "author": "196",
+     "url": "https://quokk.au/c/onehundredninetysix/p/1391682/rule",
+     "likes": 17,
+     "image": "https://lemmy.world/pictrs/image/80d67dd4-9062-47f9-9c9c-f3ee87c389a4.webp"
     },
     {
      "kind": "Lemmy post",
-     "text": "Mobile Beratung - Verband: Rechtsextremismus so normalisiert wie seit 1945 nicht mehr",
-     "author": "DACH - Deutschsprachige Community f\u00fcr Deutschland, \u00d6sterreich, Schweiz",
-     "url": "https://feddit.org/post/38743278",
-     "likes": 16,
-     "image": "https://lemmy.world/pictrs/image/db3b27c0-f4fc-4a99-a273-95e382f76184.jpeg"
+     "text": "All Sw problems solved, a flow chart",
+     "author": "Programmer Humor",
+     "url": "https://lemmy.zip/post/76037640",
+     "likes": 56,
+     "image": "https://lemmy.zip/pictrs/image/e4490c85-22e8-4d9d-a325-4c1b21d8ad5b.avif"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "\"Would you be able to breastfeed with your fake tits? Like, wouldn't that make the milk toxic?\" - my father-in-law",
+     "author": "Lemmy Shitpost",
+     "url": "https://lemmy.today/post/64206728",
+     "likes": 11,
+     "image": "https://lemmy.world/pictrs/image/a2edfb8b-5e5d-4170-bbfc-0933bed84601.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-02T09:28:48.052377+00:00",
+   "fetched_at": "2026-12-02T09:58:54.596393+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
+     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
      "source": "Programming joke"
     },
     {
-     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
+     "text": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
      "source": "Programming joke"
     },
     {
@@ -329,27 +329,27 @@
      "source": "Programming joke"
     },
     {
-     "text": "I've got a really good UDP joke to tell you but I don\u2019t know if you'll get it.",
-     "source": "Programming joke"
-    },
-    {
      "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
      "source": "Programming joke"
     },
     {
-     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
+     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
      "source": "Programming joke"
     },
     {
-     "text": "Two parrots are sitting on a perch. One turns to the other and asks, \"do you smell fish?\"",
+     "text": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Hear about the new restaurant called Karma? There\u2019s no menu: You get what you deserve.",
      "source": "Dad joke"
     },
     {
-     "text": "How many kids with ADD does it take to change a lightbulb? Let's go ride bikes!",
+     "text": "How do you make a water bed more bouncy. You use Spring Water",
      "source": "Dad joke"
     },
     {
-     "text": "Doctor: Do you want to hear the good news or the bad news?\r\nPatient: Good news please.\r\nDoctor: we're naming a disease after you.",
+     "text": "The best time on a clock is 6:30--hands down.",
      "source": "Dad joke"
     }
    ]
