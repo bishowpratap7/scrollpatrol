@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T04:27:30.619535+00:00",
+ "generated_at": "2026-12-02T04:57:35.639428+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,30 +89,9 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-02T04:27:27.547782+00:00",
+   "fetched_at": "2026-12-02T04:57:32.737442+00:00",
    "stale": false,
    "items": [
-    {
-     "title": "approvedLgtm",
-     "image": "https://i.redd.it/e3qxiueyus3i1.png",
-     "url": "https://redd.it/1y5ehbi",
-     "ups": 639,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "getsBetterEveryHourIRefresh",
-     "image": "https://i.redd.it/sj3zl7x8wq3i1.png",
-     "url": "https://redd.it/1y557cw",
-     "ups": 8939,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "toShellOrNotToShell",
-     "image": "https://i.redd.it/b9vil1p6t44i1.png",
-     "url": "https://redd.it/1y6q0yt",
-     "ups": 1559,
-     "sub": "r/ProgrammerHumor"
-    },
     {
      "title": "pythonSlow",
      "image": "https://i.redd.it/ry9x0ub1o43i1.png",
@@ -121,24 +100,52 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "yetAnotherJsonCommentsJoke",
-     "image": "https://i.redd.it/ipspl4jtve3i1.png",
-     "url": "https://redd.it/1y3r8ws",
-     "ups": 481,
+     "title": "riemannHypothesisSolved",
+     "image": "https://i.redd.it/7313n4ui5y2i1.png",
+     "url": "https://redd.it/1y1udm4",
+     "ups": 3711,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "wakeupBeatsYouToSleep",
-     "image": "https://i.redd.it/rc1eh00g3w4i1.gif",
-     "url": "https://redd.it/1y9vq6e",
-     "ups": 46,
+     "title": "theOfficialWebsiteOfGTA6UsesJSONasAReferenceToOneOfItsCharactersBeingNamedJason",
+     "image": "https://i.redd.it/q5z7xpv1yr3i1.png",
+     "url": "https://redd.it/1y59oah",
+     "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "and feel free to throw in some groceries in my stockings!",
-     "image": "https://i.redd.it/w1gy175p3p4i1.png",
-     "url": "https://redd.it/1y917gi",
-     "ups": 4745,
+     "title": "weAllHaveThisAbility",
+     "image": "https://i.redd.it/0t8l11pa053i1.png",
+     "url": "https://redd.it/1y2lttc",
+     "ups": 301,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
+     "image": "https://i.redd.it/oc8vke7eel3i1.png",
+     "url": "https://redd.it/1y4ipsn",
+     "ups": 2954,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "oOfOnePrimeChecker",
+     "image": "https://i.redd.it/dw8z1onwt73i1.png",
+     "url": "https://redd.it/1y2xogr",
+     "ups": 6377,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "I just want to have fun :(",
+     "image": "https://i.redd.it/qflq3fmh9y4i1.png",
+     "url": "https://redd.it/1ya3ac4",
+     "ups": 356,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Honkin Bazongas",
+     "image": "https://i.redd.it/whusxpziuy4i1.png",
+     "url": "https://redd.it/1ya64iz",
+     "ups": 6267,
      "sub": "r/memes"
     },
     {
@@ -149,24 +156,17 @@
      "sub": "r/memes"
     },
     {
-     "title": "Ghost....buster",
-     "image": "https://i.redd.it/3jbvyzafn05i1.png",
-     "url": "https://redd.it/1yafreo",
-     "ups": 13,
+     "title": "renters will understand",
+     "image": "https://i.redd.it/044bc9w6gz4i1.png",
+     "url": "https://redd.it/1ya9cnq",
+     "ups": 17,
      "sub": "r/memes"
     },
     {
-     "title": "Suddenly everything tastes better..",
-     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
-     "url": "https://redd.it/1y98dqb",
-     "ups": 6153,
-     "sub": "r/memes"
-    },
-    {
-     "title": "The position is highly preferable for guys",
-     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
-     "url": "https://redd.it/1y97kco",
-     "ups": 5634,
+     "title": "It's all just boiling water",
+     "image": "https://i.redd.it/oa2djqod5s4i1.png",
+     "url": "https://redd.it/1y9d5r3",
+     "ups": 5350,
      "sub": "r/memes"
     },
     {
@@ -179,22 +179,86 @@
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-02T04:27:29.722139+00:00",
+   "fetched_at": "2026-12-02T04:57:34.831954+00:00",
    "stale": false,
    "items": [
-    {
-     "kind": "Bluesky trend",
-     "text": "\"There were six of us\" Avengers meme",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3cb02f46b89d",
-     "likes": 0,
-     "image": ""
-    },
     {
      "kind": "Bluesky trend",
      "text": "Alice Huang-linked Nvidia chips",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Calls to revive the Buffett Rule",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/be100b4545f9",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Michael Caine dies",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/100e2bcf-4b4c-4726-8b69-c39c9449359d",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Rat-boosting nut spreading in Chicago",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/abcd47158c3c",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Avengers: Doomsday surprise characters reported",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "John Wayne's racist interview comments",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2833fe578505",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Possible MLB lockout",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/448761a872d2",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "First day of December",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "USWNT vs. Jamaica semifinal",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8a05f1519ff1",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Boreen daily trivia scores",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6d6ef12d751f",
      "likes": 0,
      "image": ""
     },
@@ -215,109 +279,49 @@
      "image": ""
     },
     {
-     "kind": "Bluesky trend",
-     "text": "Possible MLB lockout",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/448761a872d2",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "John Wayne's racist interview comments",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2833fe578505",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "First day of December",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Powerful storm hits Los Angeles",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Avengers: Doomsday surprise characters reported",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Possible Uncrustables shortage",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1198ba09841e",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Congress energy permitting overhaul vote",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8da15c7389a2",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Calls to revive the Buffett Rule",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/be100b4545f9",
-     "likes": 0,
-     "image": ""
-    },
-    {
      "kind": "Lemmy post",
-     "text": "This is Piper from Little Bit Wildlife Rescue",
-     "author": "Raccoons",
-     "url": "https://lemmy.world/post/55102580",
-     "likes": 26,
-     "image": "https://lemmy.world/pictrs/image/86a9de32-0515-4686-ae91-59d521e650be.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "This opossum mom was rescued after being injured by a train. She overcame a broken jaw and a tail amputation and ended up raising her 8 joeys and additional 5 foster joeys!",
-     "author": "Opossums",
-     "url": "https://lemmy.world/post/55102272",
-     "likes": 43,
-     "image": "https://lemmy.world/pictrs/image/1cbae785-5fd8-4bfb-a142-c2cf7dc8e53c.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Face diving into a bowl of fruit",
-     "author": "Bats",
-     "url": "https://lemmy.world/post/55102565",
-     "likes": 28,
-     "image": "https://lemmy.world/pictrs/image/c3229cb2-f7a9-456b-886f-5eca3c4279f2.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "He loves rubber bands",
-     "author": "cats",
-     "url": "https://lemmy.world/post/55102204",
+     "text": "The cat food spoon",
+     "author": "Funny",
+     "url": "https://lemmy.world/post/55102873",
      "likes": 49,
-     "image": "https://lemmy.world/pictrs/image/e3540cd8-c6a5-4b40-88a0-26a44f407eff.jpeg"
+     "image": "https://lemmy.world/pictrs/image/b55b1aff-15bf-45ba-b7e5-00ca55617690.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Trump basically confessed to lying to the Nvidia board",
+     "author": "TechTakes",
+     "url": "https://awful.systems/post/10550894",
+     "likes": 37,
+     "image": "https://lemmy.world/pictrs/image/1cdb2079-791c-43e1-9090-8bebfc02b076.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Anon finds the death note",
+     "author": "Greentext",
+     "url": "https://sh.itjust.works/post/70799087",
+     "likes": 16,
+     "image": "https://lemmy.world/pictrs/image/ea108e79-3313-4dc0-958e-7e160cc499c0.png"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "POV: You won a match.",
+     "author": "Memes",
+     "url": "https://lemmy.ml/post/56000238",
+     "likes": 13,
+     "image": "https://lemmy.world/pictrs/image/9233d7b4-a502-4a36-8028-a48e8a07fd48.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-02T04:27:30.265709+00:00",
+   "fetched_at": "2026-12-02T04:57:35.310310+00:00",
    "stale": false,
    "items": [
     {
-     "text": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
+     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
+     "source": "Programming joke"
+    },
+    {
+     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
      "source": "Programming joke"
     },
     {
@@ -325,31 +329,27 @@
      "source": "Programming joke"
     },
     {
-     "text": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
      "source": "Programming joke"
     },
     {
-     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
+     "text": "Debugging: Removing the needles from the haystack.",
      "source": "Programming joke"
     },
     {
-     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
+     "text": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
      "source": "Programming joke"
     },
     {
-     "text": "\"We messed up the keming again guys.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Don't buy flowers at a monastery. Because only you can prevent florist friars.",
+     "text": "I am so good at sleeping I can do it with my eyes closed!",
      "source": "Dad joke"
     },
     {
-     "text": "What did the piece of bread say to the knife? Butter me up.",
+     "text": "Did you hear the news? FedEx and UPS are merging. They\u2019re going to go by the name Fed-Up from now on.",
      "source": "Dad joke"
     },
     {
-     "text": "I thought about going on an all-almond diet. But that's just nuts.",
+     "text": "Bad at golf? Join the club.",
      "source": "Dad joke"
     }
    ]
