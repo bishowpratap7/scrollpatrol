@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:00:53.515335+00:00",
+ "generated_at": "2026-12-02T16:31:00.005693+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,14 +89,35 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-02T16:00:49.524748+00:00",
+   "fetched_at": "2026-12-02T16:30:56.586042+00:00",
    "stale": false,
    "items": [
     {
-     "title": "doesPEqualNp",
-     "image": "https://i.redd.it/2ypi9rxyw74i1.png",
-     "url": "https://redd.it/1y73qx9",
-     "ups": 1308,
+     "title": "notASingleCommentInSight",
+     "image": "https://i.redd.it/eonkabnxch3i1.png",
+     "url": "https://redd.it/1y42vx2",
+     "ups": 393,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
+     "image": "https://i.redd.it/oc8vke7eel3i1.png",
+     "url": "https://redd.it/1y4ipsn",
+     "ups": 2953,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "rewriteItInRustTitanicEdition",
+     "image": "https://i.redd.it/rhdgtrw8574i1.png",
+     "url": "https://redd.it/1y70278",
+     "ups": 2166,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "wakeupBeatsYouToSleep",
+     "image": "https://i.redd.it/rc1eh00g3w4i1.gif",
+     "url": "https://redd.it/1y9vq6e",
+     "ups": 56,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -107,79 +128,58 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "semiJoinHasCommitmentIssues",
-     "image": "https://i.redd.it/im1qh0ihzx3i1.png",
-     "url": "https://redd.it/1y5yyvz",
-     "ups": 0,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "yetAnotherJsonCommentsJoke",
-     "image": "https://i.redd.it/ipspl4jtve3i1.png",
-     "url": "https://redd.it/1y3r8ws",
-     "ups": 486,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "technicallyCorrect",
-     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
-     "url": "https://redd.it/1y5vntt",
-     "ups": 1700,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "commentsInJson",
-     "image": "https://i.redd.it/qpbfr7yx6x2i1.png",
-     "url": "https://redd.it/1y1rd5z",
-     "ups": 5990,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "renters will understand",
-     "image": "https://i.redd.it/044bc9w6gz4i1.png",
-     "url": "https://redd.it/1ya9cnq",
-     "ups": 21,
-     "sub": "r/memes"
-    },
-    {
-     "title": "guys i solved it",
-     "image": "https://i.redd.it/1mlqj67drz4i1.gif",
-     "url": "https://redd.it/1yab1qe",
-     "ups": 10,
-     "sub": "r/memes"
-    },
-    {
-     "title": "I can't multitask",
-     "image": "https://i.redd.it/f6izdfiop05i1.png",
-     "url": "https://redd.it/1yag2mx",
-     "ups": 7,
+     "title": "do married people watch gen z dating and feel like they caught the last chopper out of Nam",
+     "image": "https://i.redd.it/zk44xiziv05i1.gif",
+     "url": "https://redd.it/1yagw3p",
+     "ups": 1934,
      "sub": "r/memes"
     },
     {
      "title": "Yes I understand the irony of this post",
      "image": "https://i.redd.it/3z8vgj7s105i1.gif",
      "url": "https://redd.it/1yacp37",
-     "ups": 66,
+     "ups": 69,
      "sub": "r/memes"
     },
     {
-     "title": "*my inner Sarah Connor intensifies*",
-     "image": "https://i.redd.it/nt99lj2m3z4i1.png",
-     "url": "https://redd.it/1ya7gvf",
-     "ups": 7705,
+     "title": "The position is highly preferable for guys",
+     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
+     "url": "https://redd.it/1y97kco",
+     "ups": 5946,
      "sub": "r/memes"
     },
     {
-     "title": "I just want to have fun :(",
-     "image": "https://i.redd.it/qflq3fmh9y4i1.png",
-     "url": "https://redd.it/1ya3ac4",
-     "ups": 383,
+     "title": "We survived NNN. Respect to all the fallen, and a massive salute to the soldiers who stayed strong",
+     "image": "https://i.redd.it/7vfa80bm4y4i1.gif",
+     "url": "https://redd.it/1ya2oe5",
+     "ups": 79,
      "sub": "r/memes"
+    },
+    {
+     "title": "Survived another \"end of the world\"",
+     "image": "https://i.redd.it/wmh443lpey4i1.png",
+     "url": "https://redd.it/1ya3x52",
+     "ups": 6642,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Ghost....buster",
+     "image": "https://i.redd.it/3jbvyzafn05i1.png",
+     "url": "https://redd.it/1yafreo",
+     "ups": 21,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Title*",
+     "image": "https://i.redd.it/mx19gpysuv4i1.png",
+     "url": "https://redd.it/1y9utym",
+     "ups": 0,
+     "sub": "r/dankmemes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-02T16:00:51.707011+00:00",
+   "fetched_at": "2026-12-02T16:30:58.673325+00:00",
    "stale": false,
    "items": [
     {
@@ -195,14 +195,6 @@
      "text": "Rat-boosting nut spreading in Chicago",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/abcd47158c3c",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Israel's war in Gaza",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6c7dcd822349",
      "likes": 0,
      "image": ""
     },
@@ -224,9 +216,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Maceo Parker dies at 83",
+     "text": "Senate Democratic leadership vote",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f64f95ec033c",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cb82f17d9be4",
      "likes": 0,
      "image": ""
     },
@@ -240,22 +232,6 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Possible MLB lockout",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/448761a872d2",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "First day of December",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
      "text": "Avengers: Doomsday surprise characters reported",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
@@ -264,92 +240,116 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Senate Democratic leadership vote",
+     "text": "Maceo Parker dies at 83",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cb82f17d9be4",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f64f95ec033c",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Russian strikes hit Kyiv",
+     "text": "Possible MLB lockout",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/448761a872d2",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Spotify Wrapped returns",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/660b9ffdfeed",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Russian strikes hit Kharkiv and Kyiv",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
      "likes": 0,
      "image": ""
     },
     {
+     "kind": "Bluesky trend",
+     "text": "Nick Fuentes kicked out of Chicago restaurant",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b7a11c889bf7",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "I know which I prefer",
+     "author": "Memes",
+     "url": "https://reddthat.com/post/77596238",
+     "likes": 35,
+     "image": "https://lemmy.world/pictrs/image/874fc690-3880-462f-b146-22ac4580dc6c.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Arrest Warrants Urged for Trump, Rubio Over Gaza Genocide as They Try to 'End the ICC' | Common Dreams",
+     "author": "World News",
+     "url": "https://lemmy.world/post/55124948",
+     "likes": 17,
+     "image": "https://lemmy.world/pictrs/image/94e3fc50-f3ae-40f1-ad5f-f37ef7de1eac.png"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Depression OBLITERATED by facts and logic",
+     "author": "thebad.website",
+     "url": "https://jlai.lu/post/46962943",
+     "likes": 19,
+     "image": "https://lemmy.world/pictrs/image/b6cbf366-e882-4975-b513-5ffcf5f92f5e.png"
+    },
+    {
      "kind": "Lemmy post",
      "text": "They're not always enemies",
      "author": "Wholesome",
      "url": "https://piefed.blahaj.zone/c/wholesome@reddthat.com/p/1102465/they-re-not-always-enemies",
-     "likes": 29,
+     "likes": 73,
      "image": "https://lemmy.world/pictrs/image/8570aecf-db30-4dec-9d7b-81d58b97f137.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Bethlehem Steel Factory, \"the factory that built NYC\" (bumbling notes in post)",
-     "author": "AbandonedPorn",
-     "url": "https://piefed.social/c/abandonedporn@reddthat.com/p/2669354/bethlehem-steel-factory-the-factory-that-built-nyc-bumbling-notes-in-post",
-     "likes": 44,
-     "image": "https://lemmy.world/pictrs/image/f5306c31-89d4-4983-afb7-e7d4ed46bf99.webp"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time",
-     "author": "Technology",
-     "url": "https://lemmy.world/post/55121730",
-     "likes": 93,
-     "image": "https://lemmy.world/pictrs/image/5a574a85-1b46-4ea4-9bf8-df9f36981cc4.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "What nice thing have you noticed recently?",
-     "author": "NiceMemes",
-     "url": "https://piefed.blahaj.zone/c/NiceMemes@sopuli.xyz/p/1102439/what-nice-thing-have-you-noticed-recently",
-     "likes": 40,
-     "image": "https://lemmy.world/pictrs/image/aedc00ea-3656-48a4-a84a-ce3d469f9afe.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-02T16:00:52.440077+00:00",
+   "fetched_at": "2026-12-02T16:30:59.355561+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
+     "text": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
      "source": "Programming joke"
     },
     {
-     "text": "Have a great weekend!\nI hope your code behaves the same on Monday as it did on Friday.",
+     "text": "ASCII silly question, get a silly ANSI.",
      "source": "Programming joke"
     },
     {
-     "text": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
+     "text": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
      "source": "Programming joke"
     },
     {
-     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
+     "text": "The generation of random numbers is too important to be left to chance.",
      "source": "Programming joke"
     },
     {
-     "text": "Knock knock.\nWho's there?\nRecursion.\nRecursion who?\nKnock knock.",
+     "text": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
      "source": "Programming joke"
     },
     {
-     "text": "I've got a really good UDP joke to tell you but I don\u2019t know if you'll get it.",
+     "text": "Debugging: Removing the needles from the haystack.",
      "source": "Programming joke"
     },
     {
-     "text": "Why are oranges the smartest fruit? Because they are made to concentrate. ",
+     "text": "What is this movie about? It is about 2 hours long.",
      "source": "Dad joke"
     },
     {
-     "text": "I was thinking about moving to Moscow but there is no point Russian into things.",
+     "text": "What is a witch's favorite subject in school? Spelling!",
      "source": "Dad joke"
     },
     {
-     "text": "If you want a job in the moisturizer industry, the best advice I can give is to apply daily.",
+     "text": "\"I'll call you later.\" Don't call me later, call me Dad.",
      "source": "Dad joke"
     }
    ]
