@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T10:59:30.550137+00:00",
+ "generated_at": "2026-12-02T11:29:34.786854+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,63 +89,77 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-02T10:59:27.857197+00:00",
+   "fetched_at": "2026-12-02T11:29:32.276947+00:00",
    "stale": false,
    "items": [
     {
-     "title": "nothingIsMorePermanentThanATemporaryFix",
-     "image": "https://i.redd.it/unfdlds1sr3i1.png",
-     "url": "https://redd.it/1y58vju",
-     "ups": 1899,
+     "title": "wakeupBeatsYouToSleep",
+     "image": "https://i.redd.it/rc1eh00g3w4i1.gif",
+     "url": "https://redd.it/1y9vq6e",
+     "ups": 51,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "riemannHypothesisSolved",
+     "image": "https://i.redd.it/7313n4ui5y2i1.png",
+     "url": "https://redd.it/1y1udm4",
+     "ups": 3706,
      "sub": "r/ProgrammerHumor"
     },
     {
      "title": "approvedLgtm",
      "image": "https://i.redd.it/e3qxiueyus3i1.png",
      "url": "https://redd.it/1y5ehbi",
-     "ups": 638,
+     "ups": 640,
      "sub": "r/ProgrammerHumor"
     },
     {
      "title": "nonAIMeme",
      "image": "https://i.redd.it/y1m4ytaqyx3i1.png",
      "url": "https://redd.it/1y5ywa5",
-     "ups": 2492,
+     "ups": 2497,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "weAllHaveThisAbility",
-     "image": "https://i.redd.it/0t8l11pa053i1.png",
-     "url": "https://redd.it/1y2lttc",
-     "ups": 302,
+     "title": "versionControl",
+     "image": "https://i.redd.it/8oyh0yrg144i1.png",
+     "url": "https://redd.it/1y6nka4",
+     "ups": 1681,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "oOfOnePrimeChecker",
-     "image": "https://i.redd.it/dw8z1onwt73i1.png",
-     "url": "https://redd.it/1y2xogr",
-     "ups": 6381,
+     "title": "pythonSlow",
+     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
+     "url": "https://redd.it/1y2krvn",
+     "ups": 12108,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "theOfficialWebsiteOfGTA6UsesJSONasAReferenceToOneOfItsCharactersBeingNamedJason",
-     "image": "https://i.redd.it/q5z7xpv1yr3i1.png",
-     "url": "https://redd.it/1y59oah",
-     "ups": 0,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "Honkin Bazongas",
-     "image": "https://i.redd.it/whusxpziuy4i1.png",
-     "url": "https://redd.it/1ya64iz",
-     "ups": 7535,
+     "title": "I just want to have fun :(",
+     "image": "https://i.redd.it/qflq3fmh9y4i1.png",
+     "url": "https://redd.it/1ya3ac4",
+     "ups": 373,
      "sub": "r/memes"
     },
     {
-     "title": "We survived NNN. Respect to all the fallen, and a massive salute to the soldiers who stayed strong",
-     "image": "https://i.redd.it/7vfa80bm4y4i1.gif",
-     "url": "https://redd.it/1ya2oe5",
-     "ups": 79,
+     "title": "Ghost....buster",
+     "image": "https://i.redd.it/3jbvyzafn05i1.png",
+     "url": "https://redd.it/1yafreo",
+     "ups": 18,
+     "sub": "r/memes"
+    },
+    {
+     "title": "The position is highly preferable for guys",
+     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
+     "url": "https://redd.it/1y97kco",
+     "ups": 5810,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Survived another \"end of the world\"",
+     "image": "https://i.redd.it/wmh443lpey4i1.png",
+     "url": "https://redd.it/1ya3x52",
+     "ups": 6061,
      "sub": "r/memes"
     },
     {
@@ -156,109 +170,23 @@
      "sub": "r/memes"
     },
     {
-     "title": "I can't multitask",
-     "image": "https://i.redd.it/f6izdfiop05i1.png",
-     "url": "https://redd.it/1yag2mx",
-     "ups": 6,
-     "sub": "r/memes"
-    },
-    {
-     "title": "I just want to have fun :(",
-     "image": "https://i.redd.it/qflq3fmh9y4i1.png",
-     "url": "https://redd.it/1ya3ac4",
-     "ups": 373,
-     "sub": "r/memes"
-    },
-    {
-     "title": "the real monsters of the outback",
-     "image": "https://i.redd.it/5t1ggsz2nu4i1.gif",
-     "url": "https://redd.it/1y9pths",
-     "ups": 60,
+     "title": "and feel free to throw in some groceries in my stockings!",
+     "image": "https://i.redd.it/w1gy175p3p4i1.png",
+     "url": "https://redd.it/1y917gi",
+     "ups": 4786,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-02T10:59:29.727712+00:00",
+   "fetched_at": "2026-12-02T11:29:34.163947+00:00",
    "stale": false,
    "items": [
-    {
-     "kind": "Bluesky trend",
-     "text": "Russian strikes hit Kyiv",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
-     "likes": 0,
-     "image": ""
-    },
     {
      "kind": "Bluesky trend",
      "text": "Alice Huang-linked Nvidia chips",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Congressional support for Israel",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6892efa81150",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "First day of December",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Rat-boosting nut spreading in Chicago",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/abcd47158c3c",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "John Wayne's racist interview comments",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2833fe578505",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Channel 4 pulls Edwards documentary",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/658416053524",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "YouTube year-end recap",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c2b0e1d260ae",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Hotel sign mistranslates soy sauce",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a107650094ce",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "GTA VI's Jason and Lucia",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
      "likes": 0,
      "image": ""
     },
@@ -272,6 +200,70 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "Russian strikes hit Kyiv",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "First day of December",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Bird photography",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Baseball photos from this year",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a38126f2c38",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Avengers: Doomsday surprise characters reported",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Rat-boosting nut spreading in Chicago",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/abcd47158c3c",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Possible Uncrustables shortage",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1198ba09841e",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "November becomes first month above 2C",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/892aad2d4d59",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "ICE plans social media monitoring",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4478c87e2fc",
@@ -279,86 +271,94 @@
      "image": ""
     },
     {
-     "kind": "Lemmy post",
-     "text": "School boys walking to school in my village, Sudan",
-     "author": "pics",
-     "url": "https://sh.itjust.works/post/70809719",
-     "likes": 8,
-     "image": "https://lemmy.world/pictrs/image/63365e9e-4bb3-4077-91d4-6071073a34e1.jpeg"
+     "kind": "Bluesky trend",
+     "text": "Calls to revive the Buffett Rule",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/be100b4545f9",
+     "likes": 0,
+     "image": ""
     },
     {
      "kind": "Lemmy post",
-     "text": "Speaker Johnson forced to pull stock trading bill after GOP revolt",
-     "author": "politics ",
-     "url": "https://lemmy.world/post/55112916",
-     "likes": 9,
-     "image": "https://lemmy.world/pictrs/image/8fadc7fd-f5a0-4a22-9498-ffe0379d1149.jpeg"
+     "text": "EVs outsell petrol cars in EU over a full year for the first time",
+     "author": "Europe",
+     "url": "https://lemmy.zip/post/76041939",
+     "likes": 18,
+     "image": "https://lemmy.world/pictrs/image/fea866ea-0944-4af1-aa68-c7ff9e821be2.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "School girls walking to school in my village, Sudan",
-     "author": "pics",
-     "url": "https://sh.itjust.works/post/70807412",
-     "likes": 50,
-     "image": "https://lemmy.world/pictrs/image/11c0799e-3288-4dfe-85fb-0d91c9c2fbb6.jpeg"
+     "text": "OPEN - Owl of the Year 2026 - Round 1 - Short Eared vs Mottled Wood",
+     "author": "Superbowl",
+     "url": "https://lemmy.world/post/55113686",
+     "likes": 12,
+     "image": "https://lemmy.world/pictrs/image/47ef5d1e-e312-483c-a3d9-d4a02f015197.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Weihnachtsmarkt-Preisdeckel: \u201eDas Geld w\u00e4re schnell wieder reingeholt\u201c {Gl\u00fchwein Preisdeckel, Forderung von PdL}",
-     "author": "DACH - Deutschsprachige Community f\u00fcr Deutschland, \u00d6sterreich, Schweiz",
-     "url": "https://feddit.org/post/38745713",
-     "likes": 7,
-     "image": "https://lemmy.world/pictrs/image/7d507a7a-3268-41ad-8590-8b6b2839eb6f.jpeg"
+     "text": "What Do We Call the Opposite of a Void?",
+     "author": "Superbowl",
+     "url": "https://lemmy.world/post/55113803",
+     "likes": 14,
+     "image": "https://lemmy.world/pictrs/image/cf03e68a-8b9b-44f0-9707-a96983515706.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Owl of the Year 2026 - Round 2 - Great Horned vs Barred",
+     "author": "Superbowl",
+     "url": "https://lemmy.world/post/55113745",
+     "likes": 13,
+     "image": "https://lemmy.world/pictrs/image/bedac8e1-b374-4163-a63f-15a5d9930fa5.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-02T10:59:30.061640+00:00",
+   "fetched_at": "2026-12-02T11:29:34.505529+00:00",
    "stale": false,
    "items": [
-    {
-     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "I've got a really good UDP joke to tell you but I don\u2019t know if you'll get it.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
-     "source": "Programming joke"
-    },
     {
      "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
      "source": "Programming joke"
     },
     {
-     "text": "\"Can I tell you a TCP joke?\"\n\"Please tell me a TCP joke.\"\n\"OK, I'll tell you a TCP joke.\"",
+     "text": "// This line doesn't actually do anything, but the code stops working when I delete it.",
      "source": "Programming joke"
     },
     {
-     "text": "What do prisoners use to call each other? Cell phones.",
-     "source": "Dad joke"
+     "text": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
+     "source": "Programming joke"
     },
     {
-     "text": "I just got fired from a florist, apparently I took too many leaves.",
+     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Why do you never see elephants hiding in trees? Because they're so good at it.",
      "source": "Dad joke"
     },
     {
      "text": "You can't run through a camp site. You can only ran, because it's past tents.",
+     "source": "Dad joke"
+    },
+    {
+     "text": "Cosmetic surgery used to be such a taboo subject.\r\nNow you can talk about Botox and nobody raises an eyebrow.",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "Booked for excessive virality. No bail.",
-  "meme_stash": "Contraband humor, seized hourly.",
-  "elsewhere": "Witness reports from across the social streets.",
-  "interrogation": "We asked the jokes nicely. They confessed."
+  "most_wanted": "Caught red-handed farming engagement.",
+  "meme_stash": "The stash grows. Nobody snitches.",
+  "elsewhere": "They post there. The party, however, is on X.",
+  "interrogation": "No dad joke survives interrogation."
  }
 }
