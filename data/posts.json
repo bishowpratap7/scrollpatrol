@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T04:57:35.639428+00:00",
+ "generated_at": "2026-12-02T05:27:40.152741+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,21 +89,21 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-02T04:57:32.737442+00:00",
+   "fetched_at": "2026-12-02T05:27:37.344419+00:00",
    "stale": false,
    "items": [
     {
-     "title": "pythonSlow",
-     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
-     "url": "https://redd.it/1y2krvn",
-     "ups": 12113,
+     "title": "approvedLgtm",
+     "image": "https://i.redd.it/e3qxiueyus3i1.png",
+     "url": "https://redd.it/1y5ehbi",
+     "ups": 643,
      "sub": "r/ProgrammerHumor"
     },
     {
      "title": "riemannHypothesisSolved",
      "image": "https://i.redd.it/7313n4ui5y2i1.png",
      "url": "https://redd.it/1y1udm4",
-     "ups": 3711,
+     "ups": 3715,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -114,24 +114,24 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "weAllHaveThisAbility",
-     "image": "https://i.redd.it/0t8l11pa053i1.png",
-     "url": "https://redd.it/1y2lttc",
-     "ups": 301,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
      "title": "thisIsWhyWeDontReturnInFinallyBlocks",
      "image": "https://i.redd.it/oc8vke7eel3i1.png",
      "url": "https://redd.it/1y4ipsn",
-     "ups": 2954,
+     "ups": 2948,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "oOfOnePrimeChecker",
-     "image": "https://i.redd.it/dw8z1onwt73i1.png",
-     "url": "https://redd.it/1y2xogr",
-     "ups": 6377,
+     "title": "everySoftwareProjectEver",
+     "image": "https://i.redd.it/3r4d7hx80r4i1.png",
+     "url": "https://redd.it/1y97lqv",
+     "ups": 130,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "gottaKeepThemComing",
+     "image": "https://i.redd.it/avumsv6c9r4i1.gif",
+     "url": "https://redd.it/1y98nnt",
+     "ups": 163,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -142,6 +142,27 @@
      "sub": "r/memes"
     },
     {
+     "title": "Little known fact about a famous Olympian",
+     "image": "https://i.redd.it/t2houc1jx15i1.png",
+     "url": "https://redd.it/1yalrqz",
+     "ups": 47,
+     "sub": "r/memes"
+    },
+    {
+     "title": "If that movie existed, child me would love it.",
+     "image": "https://i.redd.it/tumib7bdy15i1.png",
+     "url": "https://redd.it/1yalvm8",
+     "ups": 11,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Flat Earthers when they realize their balls are round",
+     "image": "https://i.redd.it/nj3z9cf7f25i1.png",
+     "url": "https://redd.it/1yanv5b",
+     "ups": 76,
+     "sub": "r/memes"
+    },
+    {
      "title": "Honkin Bazongas",
      "image": "https://i.redd.it/whusxpziuy4i1.png",
      "url": "https://redd.it/1ya64iz",
@@ -149,60 +170,23 @@
      "sub": "r/memes"
     },
     {
-     "title": "We survived NNN. Respect to all the fallen, and a massive salute to the soldiers who stayed strong",
-     "image": "https://i.redd.it/7vfa80bm4y4i1.gif",
-     "url": "https://redd.it/1ya2oe5",
-     "ups": 82,
-     "sub": "r/memes"
-    },
-    {
-     "title": "renters will understand",
-     "image": "https://i.redd.it/044bc9w6gz4i1.png",
-     "url": "https://redd.it/1ya9cnq",
-     "ups": 17,
-     "sub": "r/memes"
-    },
-    {
-     "title": "It's all just boiling water",
-     "image": "https://i.redd.it/oa2djqod5s4i1.png",
-     "url": "https://redd.it/1y9d5r3",
-     "ups": 5350,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Yes I understand the irony of this post",
-     "image": "https://i.redd.it/3z8vgj7s105i1.gif",
-     "url": "https://redd.it/1yacp37",
-     "ups": 47,
+     "title": "The position is highly preferable for guys",
+     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
+     "url": "https://redd.it/1y97kco",
+     "ups": 5634,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-02T04:57:34.831954+00:00",
+   "fetched_at": "2026-12-02T05:27:39.295805+00:00",
    "stale": false,
    "items": [
     {
      "kind": "Bluesky trend",
-     "text": "Alice Huang-linked Nvidia chips",
+     "text": "Possible MLB lockout",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Calls to revive the Buffett Rule",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/be100b4545f9",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Michael Caine dies",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/100e2bcf-4b4c-4726-8b69-c39c9449359d",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/448761a872d2",
      "likes": 0,
      "image": ""
     },
@@ -216,9 +200,41 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Avengers: Doomsday surprise characters reported",
+     "text": "First day of December",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "\"There were six of us\" Avengers meme",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3cb02f46b89d",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "BAAJA bill vote",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b299c069831b",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Arson at West Bank churches",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e2a69c6a8630",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Alice Huang-linked Nvidia chips",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
      "likes": 0,
      "image": ""
     },
@@ -232,41 +248,25 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Possible MLB lockout",
+     "text": "Possible Uncrustables shortage",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/448761a872d2",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1198ba09841e",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "First day of December",
+     "text": "YouTube year-end recap",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c2b0e1d260ae",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "USWNT vs. Jamaica semifinal",
+     "text": "Michael Caine dies",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8a05f1519ff1",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Boreen daily trivia scores",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6d6ef12d751f",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Congressional support for Israel",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6892efa81150",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/100e2bcf-4b4c-4726-8b69-c39c9449359d",
      "likes": 0,
      "image": ""
     },
@@ -280,56 +280,52 @@
     },
     {
      "kind": "Lemmy post",
-     "text": "The cat food spoon",
-     "author": "Funny",
-     "url": "https://lemmy.world/post/55102873",
-     "likes": 49,
-     "image": "https://lemmy.world/pictrs/image/b55b1aff-15bf-45ba-b7e5-00ca55617690.jpeg"
+     "text": "Rulelite",
+     "author": "196",
+     "url": "https://lemmy.blahaj.zone/post/51193892",
+     "likes": 36,
+     "image": "https://lemmy.world/pictrs/image/0138cb73-67ba-48aa-b9d0-77723214880e.webp"
     },
     {
      "kind": "Lemmy post",
-     "text": "Trump basically confessed to lying to the Nvidia board",
-     "author": "TechTakes",
-     "url": "https://awful.systems/post/10550894",
-     "likes": 37,
-     "image": "https://lemmy.world/pictrs/image/1cdb2079-791c-43e1-9090-8bebfc02b076.jpeg"
+     "text": "Warren buffet death ruling",
+     "author": "196",
+     "url": "https://lemmy.blahaj.zone/post/51194107",
+     "likes": 17,
+     "image": "https://lemmy.world/pictrs/image/100cbfa1-48d1-4a7d-a553-b937227ebc1f.webp"
     },
     {
      "kind": "Lemmy post",
-     "text": "Anon finds the death note",
-     "author": "Greentext",
-     "url": "https://sh.itjust.works/post/70799087",
+     "text": "Is it a chicken? Is it a bunny? No! It's spiderman!",
+     "author": "Superbowl",
+     "url": "https://discuss.tchncs.de/post/71775862",
      "likes": 16,
-     "image": "https://lemmy.world/pictrs/image/ea108e79-3313-4dc0-958e-7e160cc499c0.png"
+     "image": "https://lemmy.world/pictrs/image/6eaca1e7-f8e8-44ad-8fba-1c9ef876b25d.png"
     },
     {
      "kind": "Lemmy post",
-     "text": "POV: You won a match.",
-     "author": "Memes",
-     "url": "https://lemmy.ml/post/56000238",
-     "likes": 13,
-     "image": "https://lemmy.world/pictrs/image/9233d7b4-a502-4a36-8028-a48e8a07fd48.jpeg"
+     "text": "How good are you at socialising?",
+     "author": "Autism",
+     "url": "https://piefed.blahaj.zone/c/autism@lemmy.world/p/1102427/how-good-are-you-at-socialising",
+     "likes": 10,
+     "image": "https://lemmy.world/pictrs/image/a646fc61-9233-45fc-aca2-400f21496803.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-02T04:57:35.310310+00:00",
+   "fetched_at": "2026-12-02T05:27:39.821449+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
+     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
      "source": "Programming joke"
     },
     {
-     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
+     "text": "Eight bytes walk into a bar.\nThe bartender asks, \"Can I get you anything?\"\n\"Yeah,\" reply the bytes.\n\"Make us a double.\"",
      "source": "Programming joke"
     },
     {
-     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "A SQL statement walks into a bar and sees two tables.\nIt approaches, and asks \"may I join you?\"",
+     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
      "source": "Programming joke"
     },
     {
@@ -337,28 +333,32 @@
      "source": "Programming joke"
     },
     {
+     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
+     "source": "Programming joke"
+    },
+    {
      "text": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
      "source": "Programming joke"
     },
     {
-     "text": "I am so good at sleeping I can do it with my eyes closed!",
+     "text": "What did the left eye say to the right eye? Between us, something smells!",
      "source": "Dad joke"
     },
     {
-     "text": "Did you hear the news? FedEx and UPS are merging. They\u2019re going to go by the name Fed-Up from now on.",
+     "text": "My boss told me that he was going to fire the person with the worst posture. I have a hunch, it might be me.",
      "source": "Dad joke"
     },
     {
-     "text": "Bad at golf? Join the club.",
+     "text": "There\u2019s a new type of broom out, it\u2019s sweeping the nation.",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "Booked for excessive virality. No bail.",
-  "meme_stash": "Contraband humor, seized hourly.",
-  "elsewhere": "Witness reports from across the social streets.",
-  "interrogation": "We asked the jokes nicely. They confessed."
+  "most_wanted": "Caught red-handed farming engagement.",
+  "meme_stash": "The stash grows. Nobody snitches.",
+  "elsewhere": "They post there. The party, however, is on X.",
+  "interrogation": "No dad joke survives interrogation."
  }
 }
