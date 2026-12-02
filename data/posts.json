@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T01:27:00.775997+00:00",
+ "generated_at": "2026-12-02T01:57:05.984763+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,63 +89,77 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-02T01:26:58.435999+00:00",
+   "fetched_at": "2026-12-02T01:57:02.827175+00:00",
    "stale": false,
    "items": [
     {
-     "title": "iWantMyBrowserToBeAMemoryHog",
-     "image": "https://i.redd.it/kc0caqlcym3i1.png",
-     "url": "https://redd.it/1y4qogs",
-     "ups": 717,
+     "title": "devAndProject",
+     "image": "https://i.redd.it/6necvnddcp3i1.png",
+     "url": "https://redd.it/1y507pk",
+     "ups": 7821,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "toShellOrNotToShell",
-     "image": "https://i.redd.it/b9vil1p6t44i1.png",
-     "url": "https://redd.it/1y6q0yt",
-     "ups": 1559,
+     "title": "technicallyCorrect",
+     "image": "https://i.redd.it/15jdh6vwyw3i1.png",
+     "url": "https://redd.it/1y5vntt",
+     "ups": 1670,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "diffVsCodeReviewNowadaysDotMD",
-     "image": "https://i.redd.it/ts8yatkr6r3i1.png",
-     "url": "https://redd.it/1y56a13",
-     "ups": 271,
+     "title": "polyglotProgrammers",
+     "image": "https://i.redd.it/l0d4dxnjf05i1.gif",
+     "url": "https://redd.it/1yaem7l",
+     "ups": 605,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "notASingleCommentInSight",
-     "image": "https://i.redd.it/eonkabnxch3i1.png",
-     "url": "https://redd.it/1y42vx2",
-     "ups": 394,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "versionControl",
-     "image": "https://i.redd.it/8oyh0yrg144i1.png",
-     "url": "https://redd.it/1y6nka4",
-     "ups": 1661,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "aiProductivity",
-     "image": "https://i.redd.it/zclx20rsh34i1.png",
-     "url": "https://redd.it/1y6lqcs",
+     "title": "compilersHateThisOneTrick",
+     "image": "https://i.redd.it/jmm944uup73i1.png",
+     "url": "https://redd.it/1y2x5i2",
      "ups": 0,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "Reminder about your daily quest",
-     "image": "https://i.redd.it/ej2k9cf9vr4i1.png",
-     "url": "https://redd.it/1y9bnlc",
-     "ups": 309,
+     "title": "everySoftwareProjectEver",
+     "image": "https://i.redd.it/3r4d7hx80r4i1.png",
+     "url": "https://redd.it/1y97lqv",
+     "ups": 121,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "heDiscoveredCoding",
+     "image": "https://i.redd.it/gzapu4hvaa4i1.png",
+     "url": "https://redd.it/1y7dg1q",
+     "ups": 18404,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "Proof that good engineering &amp; good maintenance go a long way.",
+     "image": "https://i.redd.it/3ykinhrfgw4i1.png",
+     "url": "https://redd.it/1y9wz59",
+     "ups": 264,
      "sub": "r/memes"
     },
     {
-     "title": "the real monsters of the outback",
-     "image": "https://i.redd.it/5t1ggsz2nu4i1.gif",
-     "url": "https://redd.it/1y9pths",
-     "ups": 57,
+     "title": "guys i solved it",
+     "image": "https://i.redd.it/1mlqj67drz4i1.gif",
+     "url": "https://redd.it/1yab1qe",
+     "ups": 9,
+     "sub": "r/memes"
+    },
+    {
+     "title": "The position is highly preferable for guys",
+     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
+     "url": "https://redd.it/1y97kco",
+     "ups": 5516,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Honkin Bazongas",
+     "image": "https://i.redd.it/whusxpziuy4i1.png",
+     "url": "https://redd.it/1ya64iz",
+     "ups": 5340,
      "sub": "r/memes"
     },
     {
@@ -156,61 +170,31 @@
      "sub": "r/memes"
     },
     {
-     "title": "Ok one more gone",
-     "image": "https://i.redd.it/eahis1mfnt4i1.gif",
-     "url": "https://redd.it/1y9l5kt",
-     "ups": 59,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Porsche \ud83d\ude08\ud83d\ude08",
-     "image": "https://i.redd.it/e1qy2i5jk05i1.png",
-     "url": "https://redd.it/1yafcbr",
-     "ups": 217,
-     "sub": "r/memes"
-    },
-    {
-     "title": "and feel free to throw in some groceries in my stockings!",
-     "image": "https://i.redd.it/w1gy175p3p4i1.png",
-     "url": "https://redd.it/1y917gi",
-     "ups": 4702,
+     "title": "renters will understand",
+     "image": "https://i.redd.it/044bc9w6gz4i1.png",
+     "url": "https://redd.it/1ya9cnq",
+     "ups": 14,
      "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-02T01:26:59.765776+00:00",
+   "fetched_at": "2026-12-02T01:57:04.999206+00:00",
    "stale": false,
    "items": [
+    {
+     "kind": "Bluesky trend",
+     "text": "Avengers: Doomsday surprise characters reported",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
+     "likes": 0,
+     "image": ""
+    },
     {
      "kind": "Bluesky trend",
      "text": "Calls to revive the Buffett Rule",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/be100b4545f9",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Michael Caine dies",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/100e2bcf-4b4c-4726-8b69-c39c9449359d",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "John Wayne's white supremacy quote resurfaces",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2833fe578505",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Powerful storm hits Los Angeles",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
      "likes": 0,
      "image": ""
     },
@@ -224,25 +208,25 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "ICE plans social media monitoring",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4478c87e2fc",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "John Wayne's racist interview comments",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2833fe578505",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Giving Tuesday donation appeals",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8ba284217058",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Alice Huang-linked Nvidia chips",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Avengers: Doomsday surprise characters reported",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
      "likes": 0,
      "image": ""
     },
@@ -256,6 +240,22 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "Powerful storm hits Los Angeles",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "YouTube year-end recap",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c2b0e1d260ae",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "MLB signings before owners' lockout",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/59280b48390b",
@@ -264,17 +264,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "ICE plans social media monitoring",
+     "text": "Trump library eyes Red Cross property",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4478c87e2fc",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/eb16e40f9e6c",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Congressional support for Israel",
+     "text": "House permitting reform vote",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6892efa81150",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8da15c7389a2",
      "likes": 0,
      "image": ""
     },
@@ -283,7 +283,7 @@
      "text": "Crane game",
      "author": "Lemmy Shitpost",
      "url": "https://lemmy.today/post/64187837",
-     "likes": 134,
+     "likes": 171,
      "image": "https://lemmy.world/pictrs/image/32ed67c8-2aa8-4c0e-b9ea-f6878141150a.jpeg"
     },
     {
@@ -291,7 +291,7 @@
      "text": "Everyone in the past was neurotypical",
      "author": "Autism",
      "url": "https://sh.itjust.works/post/70789508",
-     "likes": 150,
+     "likes": 187,
      "image": "https://lemmy.world/pictrs/image/ae31141c-9d27-4f33-97fe-9f6fb37f50f4.jpeg"
     },
     {
@@ -299,7 +299,7 @@
      "text": "OSHA does not approve!",
      "author": "Comic Strips",
      "url": "https://sh.itjust.works/post/70789357",
-     "likes": 127,
+     "likes": 152,
      "image": "https://lemmy.world/pictrs/image/ba56409a-202a-4217-99a0-8ab518e6a7b1.png"
     },
     {
@@ -307,49 +307,49 @@
      "text": "Roommates",
      "author": "Comic Strips",
      "url": "https://sh.itjust.works/post/70789153",
-     "likes": 189,
+     "likes": 226,
      "image": "https://lemmy.world/pictrs/image/7a16c527-3728-4a01-8f39-310f54f93767.png"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-02T01:27:00.340481+00:00",
+   "fetched_at": "2026-12-02T01:57:05.626423+00:00",
    "stale": false,
    "items": [
-    {
-     "text": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
-     "source": "Programming joke"
-    },
     {
      "text": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
      "source": "Programming joke"
     },
     {
-     "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
+     "text": "Hey Girl,\nRoses are #ff0000,\nViolets are #0000ff,\nI use hex codes,\nBut I'd use RGB for you.",
      "source": "Programming joke"
     },
     {
-     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
+     "text": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
      "source": "Programming joke"
     },
     {
-     "text": "What kind of pants do ghosts wear? Boo jeans.",
+     "text": "Eight bytes walk into a bar.\nThe bartender asks, \"Can I get you anything?\"\n\"Yeah,\" reply the bytes.\n\"Make us a double.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "I used to work for an origami company but they folded.",
      "source": "Dad joke"
     },
     {
-     "text": "Two peanuts were walking down the street. One was a salted.",
+     "text": "I\u2019m only familiar with 25 letters in the English language. I don\u2019t know why.",
      "source": "Dad joke"
     },
     {
-     "text": "The invention of the wheel was what got things rolling",
+     "text": "Is the pool safe for diving? It deep ends.",
      "source": "Dad joke"
     }
    ]
