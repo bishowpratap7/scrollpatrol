@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:30:16.652220+00:00",
+ "generated_at": "2026-12-02T16:00:22.276918+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,28 +89,21 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-02T15:30:14.093750+00:00",
+   "fetched_at": "2026-12-02T16:00:19.000491+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "toShellOrNotToShell",
+     "image": "https://i.redd.it/b9vil1p6t44i1.png",
+     "url": "https://redd.it/1y6q0yt",
+     "ups": 1582,
+     "sub": "r/ProgrammerHumor"
+    },
     {
      "title": "thisIsWhyWeDontReturnInFinallyBlocks",
      "image": "https://i.redd.it/oc8vke7eel3i1.png",
      "url": "https://redd.it/1y4ipsn",
      "ups": 2953,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "jobMarketRightNow",
-     "image": "https://i.redd.it/xgtpa27mkz2i1.png",
-     "url": "https://redd.it/1y200xx",
-     "ups": 587,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "polyglotProgrammers",
-     "image": "https://i.redd.it/l0d4dxnjf05i1.gif",
-     "url": "https://redd.it/1yaem7l",
-     "ups": 1169,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -121,10 +114,24 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "iWantMyBrowserToBeAMemoryHog",
-     "image": "https://i.redd.it/kc0caqlcym3i1.png",
-     "url": "https://redd.it/1y4qogs",
-     "ups": 719,
+     "title": "theNumberOfAiSlopAppsCloggingAppStoreIsTooDamnHigh",
+     "image": "https://i.redd.it/ivyre6s2xr3i1.png",
+     "url": "https://redd.it/1y59j8p",
+     "ups": 0,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "commentsInJson",
+     "image": "https://i.redd.it/qpbfr7yx6x2i1.png",
+     "url": "https://redd.it/1y1rd5z",
+     "ups": 5990,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "approvedLgtm",
+     "image": "https://i.redd.it/e3qxiueyus3i1.png",
+     "url": "https://redd.it/1y5ehbi",
+     "ups": 653,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -135,31 +142,10 @@
      "sub": "r/memes"
     },
     {
-     "title": "The position is highly preferable for guys",
-     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
-     "url": "https://redd.it/1y97kco",
-     "ups": 5905,
-     "sub": "r/memes"
-    },
-    {
-     "title": "It's all just boiling water",
-     "image": "https://i.redd.it/oa2djqod5s4i1.png",
-     "url": "https://redd.it/1y9d5r3",
-     "ups": 5786,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Yes I understand the irony of this post",
-     "image": "https://i.redd.it/3z8vgj7s105i1.gif",
-     "url": "https://redd.it/1yacp37",
-     "ups": 66,
-     "sub": "r/memes"
-    },
-    {
-     "title": "If that movie existed, child me would love it.",
-     "image": "https://i.redd.it/tumib7bdy15i1.png",
-     "url": "https://redd.it/1yalvm8",
-     "ups": 19,
+     "title": "and feel free to throw in some groceries in my stockings!",
+     "image": "https://i.redd.it/w1gy175p3p4i1.png",
+     "url": "https://redd.it/1y917gi",
+     "ups": 4801,
      "sub": "r/memes"
     },
     {
@@ -170,71 +156,37 @@
      "sub": "r/memes"
     },
     {
-     "title": "fictionalized for comedic effect",
-     "image": "https://i.redd.it/557gnsarjz4i1.png",
-     "url": "https://redd.it/1ya9wvn",
-     "ups": 0,
-     "sub": "r/dankmemes"
+     "title": "Suddenly everything tastes better..",
+     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
+     "url": "https://redd.it/1y98dqb",
+     "ups": 6306,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Honkin Bazongas",
+     "image": "https://i.redd.it/whusxpziuy4i1.png",
+     "url": "https://redd.it/1ya64iz",
+     "ups": 8149,
+     "sub": "r/memes"
+    },
+    {
+     "title": "I can't multitask",
+     "image": "https://i.redd.it/f6izdfiop05i1.png",
+     "url": "https://redd.it/1yag2mx",
+     "ups": 7,
+     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-02T15:30:15.276560+00:00",
+   "fetched_at": "2026-12-02T16:00:21.382948+00:00",
    "stale": false,
    "items": [
-    {
-     "kind": "Bluesky trend",
-     "text": "Maceo Parker dies at 83",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f64f95ec033c",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Russian strikes hit Kyiv",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Apple Watch AI listens to conversations",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e2a506d7a796",
-     "likes": 0,
-     "image": ""
-    },
     {
      "kind": "Bluesky trend",
      "text": "Supreme Court reviews assault weapon bans",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/60667ae5107b",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Alice Huang-linked Nvidia chips",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "\"There were six of us\" Avengers meme",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3cb02f46b89d",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "This year's personal accomplishments",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5",
      "likes": 0,
      "image": ""
     },
@@ -248,9 +200,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "First day of December",
+     "text": "Israel's war in Gaza",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6c7dcd822349",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Apple Watch AI listens to conversations",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e2a506d7a796",
      "likes": 0,
      "image": ""
     },
@@ -264,6 +224,46 @@
     },
     {
      "kind": "Bluesky trend",
+     "text": "Maceo Parker dies at 83",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f64f95ec033c",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Alice Huang-linked Nvidia chips",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Possible MLB lockout",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/448761a872d2",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "First day of December",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Avengers: Doomsday surprise characters reported",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
      "text": "Senate Democratic leadership vote",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cb82f17d9be4",
@@ -272,68 +272,56 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Nick Fuentes kicked out of Chicago restaurant",
+     "text": "Russian strikes hit Kyiv",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b7a11c889bf7",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
      "likes": 0,
      "image": ""
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "They're not always enemies",
+     "author": "Wholesome",
+     "url": "https://piefed.blahaj.zone/c/wholesome@reddthat.com/p/1102465/they-re-not-always-enemies",
+     "likes": 29,
+     "image": "https://lemmy.world/pictrs/image/8570aecf-db30-4dec-9d7b-81d58b97f137.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Bethlehem Steel Factory, \"the factory that built NYC\" (bumbling notes in post)",
+     "author": "AbandonedPorn",
+     "url": "https://piefed.social/c/abandonedporn@reddthat.com/p/2669354/bethlehem-steel-factory-the-factory-that-built-nyc-bumbling-notes-in-post",
+     "likes": 44,
+     "image": "https://lemmy.world/pictrs/image/f5306c31-89d4-4983-afb7-e7d4ed46bf99.webp"
     },
     {
      "kind": "Lemmy post",
      "text": "With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time",
      "author": "Technology",
      "url": "https://lemmy.world/post/55121730",
-     "likes": 47,
+     "likes": 93,
      "image": "https://lemmy.world/pictrs/image/5a574a85-1b46-4ea4-9bf8-df9f36981cc4.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Real Magic \ud83e\ude84",
-     "author": "Memes",
-     "url": "https://lemmy.dbzer0.com/post/79261188",
-     "likes": 48,
-     "image": "https://lemmy.world/pictrs/image/5ff7e82f-6881-49b6-9653-85fd0a356dc1.webp"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "cat rule",
-     "author": "196",
-     "url": "https://sh.itjust.works/post/70820673",
-     "likes": 34,
-     "image": "https://lemmy.world/pictrs/image/66899cb1-ce6d-4e9e-8920-d766f42fc438.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "The tailor's wisdom",
-     "author": "TenForward: Where Every Vulcan Knows Your Name",
-     "url": "https://lemmy.world/post/55122114",
-     "likes": 26,
-     "image": "https://lemmy.world/pictrs/image/8faa48ab-0f05-4759-931e-b6c2edeac120.png"
+     "text": "What nice thing have you noticed recently?",
+     "author": "NiceMemes",
+     "url": "https://piefed.blahaj.zone/c/NiceMemes@sopuli.xyz/p/1102439/what-nice-thing-have-you-noticed-recently",
+     "likes": 39,
+     "image": "https://lemmy.world/pictrs/image/aedc00ea-3656-48a4-a84a-ce3d469f9afe.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-02T15:30:15.805136+00:00",
+   "fetched_at": "2026-12-02T16:00:21.660752+00:00",
    "stale": false,
    "items": [
     {
-     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
+     "text": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
      "source": "Programming joke"
     },
     {
-     "text": "The generation of random numbers is too important to be left to chance.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "The six stages of debugging:\n1. That can't happen.\n2. That doesn't happen on my machine.\n3. That shouldn't happen.\n4. Why does that happen?\n5. Oh, I see.\n6. How did that ever work?",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Knock knock.\nWho's there?\nRecursion.\nRecursion who?\nKnock knock.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
+     "text": "Eight bytes walk into a bar.\nThe bartender asks, \"Can I get you anything?\"\n\"Yeah,\" reply the bytes.\n\"Make us a double.\"",
      "source": "Programming joke"
     },
     {
@@ -341,24 +329,36 @@
      "source": "Programming joke"
     },
     {
-     "text": "I really want to buy one of those supermarket checkout dividers, but the cashier keeps putting it back.",
+     "text": "I've got a really good UDP joke to tell you but I don\u2019t know if you'll get it.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Cosmetic surgery used to be such a taboo subject.\r\nNow you can talk about Botox and nobody raises an eyebrow.",
      "source": "Dad joke"
     },
     {
-     "text": "What has ears but cannot hear? A field of corn.",
+     "text": "\"Dad, do you think it's going to snow this winter?\" \"I dont know, its all up in the air\"",
      "source": "Dad joke"
     },
     {
-     "text": "How many South Americans does it take to change a lightbulb? A Brazilian",
+     "text": "What animal is always at a game of cricket? A bat.",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "All suspects are trending until proven funny.",
-  "meme_stash": "Evidence bags full of memes. Again.",
-  "elsewhere": "Other platforms are talking. We listen so you don't have to.",
-  "interrogation": "Under the lamp, every joke talks."
+  "most_wanted": "Booked for excessive virality. No bail.",
+  "meme_stash": "Contraband humor, seized hourly.",
+  "elsewhere": "Witness reports from across the social streets.",
+  "interrogation": "We asked the jokes nicely. They confessed."
  }
 }
