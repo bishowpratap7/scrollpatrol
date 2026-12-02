@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T12:29:45.004896+00:00",
+ "generated_at": "2026-12-02T12:59:49.861267+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,16 +89,9 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-02T12:29:41.735453+00:00",
+   "fetched_at": "2026-12-02T12:59:47.083508+00:00",
    "stale": false,
    "items": [
-    {
-     "title": "pythonSlow",
-     "image": "https://i.redd.it/ry9x0ub1o43i1.png",
-     "url": "https://redd.it/1y2krvn",
-     "ups": 12108,
-     "sub": "r/ProgrammerHumor"
-    },
     {
      "title": "rewriteItInRustTitanicEdition",
      "image": "https://i.redd.it/rhdgtrw8574i1.png",
@@ -107,17 +100,24 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "whenTheBottomSheetAndTheBugReportBothNeedToExpand",
-     "image": "https://i.redd.it/m4xn2pgrm34i1.png",
-     "url": "https://redd.it/1y6m8ms",
-     "ups": 8,
+     "title": "weAllHaveThisAbility",
+     "image": "https://i.redd.it/0t8l11pa053i1.png",
+     "url": "https://redd.it/1y2lttc",
+     "ups": 300,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "getsBetterEveryHourIRefresh",
-     "image": "https://i.redd.it/sj3zl7x8wq3i1.png",
-     "url": "https://redd.it/1y557cw",
-     "ups": 8950,
+     "title": "everySoftwareProjectEver",
+     "image": "https://i.redd.it/3r4d7hx80r4i1.png",
+     "url": "https://redd.it/1y97lqv",
+     "ups": 134,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "learnedTheHardWay",
+     "image": "https://i.redd.it/u5lcmze1m94i1.png",
+     "url": "https://redd.it/1y7aw01",
+     "ups": 351,
      "sub": "r/ProgrammerHumor"
     },
     {
@@ -128,11 +128,25 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
-     "image": "https://i.redd.it/oc8vke7eel3i1.png",
-     "url": "https://redd.it/1y4ipsn",
-     "ups": 2948,
+     "title": "approvedLgtm",
+     "image": "https://i.redd.it/e3qxiueyus3i1.png",
+     "url": "https://redd.it/1y5ehbi",
+     "ups": 640,
      "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "Now, it is brutal.",
+     "image": "https://i.redd.it/msntpo4g2m4i1.gif",
+     "url": "https://redd.it/1y8ok6o",
+     "ups": 19387,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Suddenly everything tastes better..",
+     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
+     "url": "https://redd.it/1y98dqb",
+     "ups": 6277,
+     "sub": "r/memes"
     },
     {
      "title": "the real monsters of the outback",
@@ -142,107 +156,53 @@
      "sub": "r/memes"
     },
     {
-     "title": "I stand prepared",
-     "image": "https://i.redd.it/a45vtw0evt4i1.png",
-     "url": "https://redd.it/1y9m9l1",
-     "ups": 187,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Ghost....buster",
-     "image": "https://i.redd.it/3jbvyzafn05i1.png",
-     "url": "https://redd.it/1yafreo",
-     "ups": 20,
-     "sub": "r/memes"
-    },
-    {
-     "title": "We survived NNN. Respect to all the fallen, and a massive salute to the soldiers who stayed strong",
-     "image": "https://i.redd.it/7vfa80bm4y4i1.gif",
-     "url": "https://redd.it/1ya2oe5",
-     "ups": 78,
-     "sub": "r/memes"
-    },
-    {
-     "title": "renters will understand",
-     "image": "https://i.redd.it/044bc9w6gz4i1.png",
-     "url": "https://redd.it/1ya9cnq",
-     "ups": 20,
-     "sub": "r/memes"
-    },
-    {
      "title": "do married people watch gen z dating and feel like they caught the last chopper out of Nam",
      "image": "https://i.redd.it/zk44xiziv05i1.gif",
      "url": "https://redd.it/1yagw3p",
      "ups": 1292,
      "sub": "r/memes"
+    },
+    {
+     "title": "I just want to have fun :(",
+     "image": "https://i.redd.it/qflq3fmh9y4i1.png",
+     "url": "https://redd.it/1ya3ac4",
+     "ups": 370,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Yes I understand the irony of this post",
+     "image": "https://i.redd.it/3z8vgj7s105i1.gif",
+     "url": "https://redd.it/1yacp37",
+     "ups": 58,
+     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-02T12:29:44.186880+00:00",
+   "fetched_at": "2026-12-02T12:59:49.006415+00:00",
    "stale": false,
    "items": [
+    {
+     "kind": "Bluesky trend",
+     "text": "Supreme Court reviews assault weapon bans",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/60667ae5107b",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Congressional support for Israel",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6892efa81150",
+     "likes": 0,
+     "image": ""
+    },
     {
      "kind": "Bluesky trend",
      "text": "Alice Huang-linked Nvidia chips",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "ICE plans social media monitoring",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4478c87e2fc",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Michael Caine dies",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/100e2bcf-4b4c-4726-8b69-c39c9449359d",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "November becomes first month above 2C",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/892aad2d4d59",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "UK Christmas Day TV schedule",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/479a18fac223",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "First day of December",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "John Wayne's racist interview comments",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2833fe578505",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "\"There were six of us\" Avengers meme",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3cb02f46b89d",
      "likes": 0,
      "image": ""
     },
@@ -256,84 +216,108 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Baseball photos from this year",
+     "text": "First day of December",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a38126f2c38",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Calls to revive the Buffett Rule",
+     "text": "Possible MLB lockout",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/be100b4545f9",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/448761a872d2",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Bluesky trend",
-     "text": "Trump family crypto token crash",
+     "text": "Possible Uncrustables shortage",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1198ba09841e",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "New Kirby game uses key card",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d414efb58246",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "November becomes first month above 2C",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/892aad2d4d59",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Bird photography",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Senate Democratic leadership vote",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cb82f17d9be4",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Michael Caine dies",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/100e2bcf-4b4c-4726-8b69-c39c9449359d",
      "likes": 0,
      "image": ""
     },
     {
      "kind": "Lemmy post",
-     "text": "Climate protesters block Hakeem Jeffries\u2019 office over fossil fuel bill: \u2018No New Data Centers\u2019",
-     "author": "politics ",
-     "url": "https://lemmy.world/post/55115530",
-     "likes": 18,
-     "image": "https://lemmy.world/pictrs/image/8636b7d0-e8f7-479b-907a-abef79052e3d.jpeg"
+     "text": "Advent calendar",
+     "author": "memes",
+     "url": "https://lemmy.ca/post/74679923",
+     "likes": 35,
+     "image": "https://lemmy.world/pictrs/image/aa6fe014-bad3-4120-8a27-bc3ff53a6301.png"
     },
     {
      "kind": "Lemmy post",
-     "text": "Party rule",
-     "author": "196",
-     "url": "https://lemmy.zip/post/76043076",
-     "likes": 34,
-     "image": "https://lemmy.zip/pictrs/image/8880e7e7-4a30-4a3c-b015-7020132e5388.avif"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "Tusk says Israeli spyware firm had \u2018full access\u2019 to Polish surveillance data",
+     "text": "US parents sue Google to \u2018eliminate\u2019 Gemini AI technology from schools",
      "author": "Technology",
-     "url": "https://lemmy.world/post/55114949",
-     "likes": 50,
-     "image": "https://lemmy.world/pictrs/image/ba3b5d1c-f8e8-40a2-a6d0-8fdc642383cb.jpeg"
+     "url": "https://programming.dev/post/60219705",
+     "likes": 33,
+     "image": "https://lemmy.world/pictrs/image/38f6e978-24c8-4592-96d5-6a84647f7313.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Old but gold",
-     "author": "Lemmy Shitpost",
-     "url": "https://lemmy.zip/post/76043071",
-     "likes": 31,
-     "image": "https://lemmy.zip/pictrs/image/a47f8b38-3fef-43d6-8b03-22dacbc36fc7.avif"
+     "text": "No Christmas list",
+     "author": "Comic Strips",
+     "url": "https://lemmy.ca/post/74680021",
+     "likes": 33,
+     "image": "https://lemmy.world/pictrs/image/e1b2aa89-5a1f-40e1-95c3-c586708ee252.png"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Another Jelly kitty kubby pic.",
+     "author": "cats",
+     "url": "https://lemmy.world/post/55116672",
+     "likes": 19,
+     "image": "https://lemmy.world/pictrs/image/4f1b862e-745b-4195-a068-33181f6d1b34.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-02T12:29:44.712445+00:00",
+   "fetched_at": "2026-12-02T12:59:49.465302+00:00",
    "stale": false,
    "items": [
     {
-     "text": "ASCII silly question, get a silly ANSI.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "A man is smoking a cigarette and blowing smoke rings into the air. His girlfriend becomes irritated with the smoke and says \"Can't you see the warning on the cigarette pack? Smoking is hazardous to your health!\" to which the man replies, \"I am a programmer.  We don't worry about warnings; we only worry about errors.\"",
-     "source": "Programming joke"
-    },
-    {
-     "text": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
+     "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
      "source": "Programming joke"
     },
     {
@@ -341,15 +325,31 @@
      "source": "Programming joke"
     },
     {
-     "text": "Never Trust Someone With Graph Paper...\r\n\r\nThey're always plotting something.",
+     "text": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "\"We messed up the keming again guys.\"",
+     "source": "Programming joke"
+    },
+    {
+     "text": "The generation of random numbers is too important to be left to chance.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "I got an A on my origami assignment when I turned my paper into my teacher",
      "source": "Dad joke"
     },
     {
-     "text": "What did the doctor say to the gingerbread man who broke his leg? Try icing it.",
+     "text": "Why do trees seem suspicious on sunny days? Dunno, they're just a bit shady.",
      "source": "Dad joke"
     },
     {
-     "text": "I\u2019m on a whiskey diet. I\u2019ve lost three days already.",
+     "text": "Why can\u2019t you hear a pterodactyl go to the bathroom? The p is silent.",
      "source": "Dad joke"
     }
    ]
