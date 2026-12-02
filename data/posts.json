@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T17:31:12.907925+00:00",
+ "generated_at": "2026-12-02T18:01:19.163289+00:00",
  "sections": {
   "most_wanted": {
    "fetched_at": "2026-11-17T17:22:55.945826+00:00",
@@ -89,30 +89,9 @@
    ]
   },
   "meme_stash": {
-   "fetched_at": "2026-12-02T17:31:09.083283+00:00",
+   "fetched_at": "2026-12-02T18:01:16.211322+00:00",
    "stale": false,
    "items": [
-    {
-     "title": "jobMarketRightNow",
-     "image": "https://i.redd.it/xgtpa27mkz2i1.png",
-     "url": "https://redd.it/1y200xx",
-     "ups": 591,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "thisIsWhyWeDontReturnInFinallyBlocks",
-     "image": "https://i.redd.it/oc8vke7eel3i1.png",
-     "url": "https://redd.it/1y4ipsn",
-     "ups": 2952,
-     "sub": "r/ProgrammerHumor"
-    },
-    {
-     "title": "semiJoinHasCommitmentIssues",
-     "image": "https://i.redd.it/im1qh0ihzx3i1.png",
-     "url": "https://redd.it/1y5yyvz",
-     "ups": 0,
-     "sub": "r/ProgrammerHumor"
-    },
     {
      "title": "learnedTheHardWay",
      "image": "https://i.redd.it/u5lcmze1m94i1.png",
@@ -121,45 +100,59 @@
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "approvedLgtm",
-     "image": "https://i.redd.it/e3qxiueyus3i1.png",
-     "url": "https://redd.it/1y5ehbi",
-     "ups": 649,
+     "title": "riemannHypothesisSolved",
+     "image": "https://i.redd.it/7313n4ui5y2i1.png",
+     "url": "https://redd.it/1y1udm4",
+     "ups": 3709,
      "sub": "r/ProgrammerHumor"
     },
     {
-     "title": "We'll never know the answer",
-     "image": "https://i.redd.it/gcx5jllap55i1.png",
-     "url": "https://redd.it/1yazzpj",
-     "ups": 21,
+     "title": "gottaKeepThemComing",
+     "image": "https://i.redd.it/avumsv6c9r4i1.gif",
+     "url": "https://redd.it/1y98nnt",
+     "ups": 197,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "aiProductivity",
+     "image": "https://i.redd.it/zclx20rsh34i1.png",
+     "url": "https://redd.it/1y6lqcs",
+     "ups": 0,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "notASingleCommentInSight",
+     "image": "https://i.redd.it/eonkabnxch3i1.png",
+     "url": "https://redd.it/1y42vx2",
+     "ups": 395,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "toShellOrNotToShell",
+     "image": "https://i.redd.it/b9vil1p6t44i1.png",
+     "url": "https://redd.it/1y6q0yt",
+     "ups": 1580,
+     "sub": "r/ProgrammerHumor"
+    },
+    {
+     "title": "Suddenly everything tastes better..",
+     "image": "https://i.redd.it/etr2iqw27r4i1.gif",
+     "url": "https://redd.it/1y98dqb",
+     "ups": 6334,
      "sub": "r/memes"
     },
     {
-     "title": "The position is highly preferable for guys",
-     "image": "https://i.redd.it/h2pt7sw30r4i1.gif",
-     "url": "https://redd.it/1y97kco",
-     "ups": 5946,
+     "title": "do married people watch gen z dating and feel like they caught the last chopper out of Nam",
+     "image": "https://i.redd.it/zk44xiziv05i1.gif",
+     "url": "https://redd.it/1yagw3p",
+     "ups": 1934,
      "sub": "r/memes"
     },
     {
-     "title": "Honkin Bazongas",
-     "image": "https://i.redd.it/whusxpziuy4i1.png",
-     "url": "https://redd.it/1ya64iz",
-     "ups": 8393,
-     "sub": "r/memes"
-    },
-    {
-     "title": "Survived another \"end of the world\"",
-     "image": "https://i.redd.it/wmh443lpey4i1.png",
-     "url": "https://redd.it/1ya3x52",
-     "ups": 6642,
-     "sub": "r/memes"
-    },
-    {
-     "title": "renters will understand",
-     "image": "https://i.redd.it/044bc9w6gz4i1.png",
-     "url": "https://redd.it/1ya9cnq",
-     "ups": 22,
+     "title": "It's all just boiling water",
+     "image": "https://i.redd.it/oa2djqod5s4i1.png",
+     "url": "https://redd.it/1y9d5r3",
+     "ups": 5857,
      "sub": "r/memes"
     },
     {
@@ -170,23 +163,30 @@
      "sub": "r/memes"
     },
     {
-     "title": "We knew where tech was headed",
-     "image": "https://i.redd.it/dhkch8tecy3i1.png",
-     "url": "https://redd.it/1y6084c",
-     "ups": 6331,
-     "sub": "r/dankmemes"
+     "title": "I just want to have fun :(",
+     "image": "https://i.redd.it/qflq3fmh9y4i1.png",
+     "url": "https://redd.it/1ya3ac4",
+     "ups": 386,
+     "sub": "r/memes"
+    },
+    {
+     "title": "Survived another \"end of the world\"",
+     "image": "https://i.redd.it/wmh443lpey4i1.png",
+     "url": "https://redd.it/1ya3x52",
+     "ups": 6642,
+     "sub": "r/memes"
     }
    ]
   },
   "elsewhere": {
-   "fetched_at": "2026-12-02T17:31:11.773639+00:00",
+   "fetched_at": "2026-12-02T18:01:17.656912+00:00",
    "stale": false,
    "items": [
     {
      "kind": "Bluesky trend",
-     "text": "Alice Huang-linked Nvidia chips",
+     "text": "Alito questions AR-15 ban",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3fcb8ae7b873",
      "likes": 0,
      "image": ""
     },
@@ -200,9 +200,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Israel's war in Gaza",
+     "text": "This year's personal accomplishments",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6c7dcd822349",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5",
      "likes": 0,
      "image": ""
     },
@@ -216,17 +216,9 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "John Wayne's racist interview comments",
+     "text": "Alice Huang-linked Nvidia chips",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2833fe578505",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "First day of December",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
      "likes": 0,
      "image": ""
     },
@@ -240,9 +232,25 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "This year's personal accomplishments",
+     "text": "AEW Revolution heads to SoFi Stadium",
      "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/46314c224906",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "John Wayne's racist interview comments",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2833fe578505",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Michael Caine dies",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/100e2bcf-4b4c-4726-8b69-c39c9449359d",
      "likes": 0,
      "image": ""
     },
@@ -256,25 +264,17 @@
     },
     {
      "kind": "Bluesky trend",
-     "text": "Possible MLB lockout",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/448761a872d2",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
-     "text": "Senate Democratic leadership vote",
-     "author": "",
-     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cb82f17d9be4",
-     "likes": 0,
-     "image": ""
-    },
-    {
-     "kind": "Bluesky trend",
      "text": "ICE plans social media monitoring",
      "author": "",
      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4478c87e2fc",
+     "likes": 0,
+     "image": ""
+    },
+    {
+     "kind": "Bluesky trend",
+     "text": "Russian strikes hit Kharkiv and Kyiv",
+     "author": "",
+     "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
      "likes": 0,
      "image": ""
     },
@@ -283,53 +283,53 @@
      "text": "Iran threatens to attack US datacenters; US residents reply with a list of addresses",
      "author": "Technology",
      "url": "https://piefed.zip/c/technology@lemmy.world/p/2053664/iran-threatens-to-attack-us-datacenters-us-residents-reply-with-a-list-of-addresses",
-     "likes": 52,
+     "likes": 135,
      "image": "https://lemmy.world/pictrs/image/9b28b000-c347-47c1-843a-947a816be7b6.jpeg"
-    },
-    {
-     "kind": "Lemmy post",
-     "text": "My politics are highly controversial",
-     "author": "Political Memes",
-     "url": "https://lemmy.world/post/55125907",
-     "likes": 92,
-     "image": "https://lemmy.world/pictrs/image/ec0370b6-6ec7-41f2-b39e-ae7da43c5692.jpeg"
     },
     {
      "kind": "Lemmy post",
      "text": "New Evidence [War and Peas]",
      "author": "Comic Strips",
      "url": "https://lemmus.org/post/27340733",
-     "likes": 32,
+     "likes": 76,
      "image": "https://lemmy.world/pictrs/image/4ba70f9b-5ca1-4eb9-8ee1-142db343e90a.jpeg"
     },
     {
      "kind": "Lemmy post",
-     "text": "Color swatch",
-     "author": "Lemmy Shitpost",
-     "url": "https://lemmy.world/post/55125797",
-     "likes": 66,
-     "image": "https://lemmy.world/pictrs/image/89fb625f-5832-4397-8e12-3e0e27a8d6b8.jpeg"
+     "text": "My politics are highly controversial",
+     "author": "Political Memes",
+     "url": "https://lemmy.world/post/55125907",
+     "likes": 170,
+     "image": "https://lemmy.world/pictrs/image/ec0370b6-6ec7-41f2-b39e-ae7da43c5692.jpeg"
+    },
+    {
+     "kind": "Lemmy post",
+     "text": "Trump\u2019s Entire \u201cDrug Boat\u201d Story Collapses Thanks to His Own Evidence",
+     "author": "politics ",
+     "url": "https://lemmy.world/post/55126302",
+     "likes": 61,
+     "image": "https://lemmy.world/pictrs/image/39059b58-2531-48fe-a34a-ceaddb017eb7.jpeg"
     }
    ]
   },
   "interrogation": {
-   "fetched_at": "2026-12-02T17:31:12.240013+00:00",
+   "fetched_at": "2026-12-02T18:01:18.340361+00:00",
    "stale": false,
    "items": [
-    {
-     "text": "Have a great weekend!\nI hope your code behaves the same on Monday as it did on Friday.",
-     "source": "Programming joke"
-    },
-    {
-     "text": "\"We messed up the keming again guys.\"",
-     "source": "Programming joke"
-    },
     {
      "text": "I'd tell you a joke about NAT but I would have to translate.",
      "source": "Programming joke"
     },
     {
-     "text": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
+     "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
+     "source": "Programming joke"
+    },
+    {
+     "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
+     "source": "Programming joke"
+    },
+    {
+     "text": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
      "source": "Programming joke"
     },
     {
@@ -337,28 +337,28 @@
      "source": "Programming joke"
     },
     {
-     "text": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
+     "text": "A guy walks into a bar and asks for 1.4 root beers.\nThe bartender says \"I'll have to charge you extra, that's a root beer float\".\nThe guy says \"In that case, better make it a double.\"",
      "source": "Programming joke"
     },
     {
-     "text": "How many kids with ADD does it take to change a lightbulb? Let's go ride bikes!",
+     "text": "There's not really any training for garbagemen. They just pick things up as they go.",
      "source": "Dad joke"
     },
     {
-     "text": "I heard there was a new store called Moderation. They have everything there",
+     "text": "Why did Sweden start painting barcodes on the sides of their battleships? So they could Scandinavian.",
      "source": "Dad joke"
     },
     {
-     "text": "Dermatologists are always in a hurry. They spend all day making rash decisions. ",
+     "text": "Bought a new jacket suit the other day and it burst into flames. Well, it was a blazer",
      "source": "Dad joke"
     }
    ]
   }
  },
  "quips": {
-  "most_wanted": "Caught red-handed farming engagement.",
-  "meme_stash": "The stash grows. Nobody snitches.",
-  "elsewhere": "They post there. The party, however, is on X.",
-  "interrogation": "No dad joke survives interrogation."
+  "most_wanted": "All suspects are trending until proven funny.",
+  "meme_stash": "Evidence bags full of memes. Again.",
+  "elsewhere": "Other platforms are talking. We listen so you don't have to.",
+  "interrogation": "Under the lamp, every joke talks."
  }
 }
